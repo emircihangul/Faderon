@@ -15,3 +15,45 @@ enum GoalType {
 
 /// Hedefin geçerli olduğu gün türü (antrenman gününe göre beslenme için).
 enum DayType { all, training, rest }
+
+// ---------- Antrenman ----------
+
+/// Egzersizin ana kas grubu (kütüphane filtresi).
+enum MuscleGroup {
+  chest,
+  back,
+  shoulders,
+  biceps,
+  triceps,
+  forearms,
+  abs,
+  quads,
+  hamstrings,
+  glutes,
+  adductors,
+  calves,
+  fullBody,
+  cardio,
+}
+
+enum Equipment {
+  barbell,
+  dumbbell,
+  machine,
+  cable,
+  kettlebell,
+  ezBar,
+  smithMachine,
+  band,
+  none, // ekipmansız / vücut ağırlığı
+  other,
+}
+
+/// Bir sette ne kaydedileceği. Ağırlık her türde isteğe bağlı eklenebilir
+/// (ör. ağırlıklı barfiks, dambılla farmer's walk).
+enum ExerciseTracking {
+  weightReps, // ağırlık × tekrar
+  reps, // vücut ağırlığı × tekrar
+  duration, // süre (plank)
+  distanceDuration, // mesafe + süre (koşu)
+}

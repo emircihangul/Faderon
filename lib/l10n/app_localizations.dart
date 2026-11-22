@@ -175,6 +175,264 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Imperial (lb, in)'**
   String get unitsImperial;
+
+  /// No description provided for @exerciseLibrary.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercise library'**
+  String get exerciseLibrary;
+
+  /// No description provided for @exerciseLibrarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse exercises or add your own'**
+  String get exerciseLibrarySubtitle;
+
+  /// No description provided for @searchExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'Search exercises'**
+  String get searchExercises;
+
+  /// No description provided for @filterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get filterAll;
+
+  /// No description provided for @noExercisesFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No exercises found'**
+  String get noExercisesFound;
+
+  /// No description provided for @newExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'New exercise'**
+  String get newExercise;
+
+  /// No description provided for @customExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom exercise'**
+  String get customExercise;
+
+  /// No description provided for @exerciseName.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercise name'**
+  String get exerciseName;
+
+  /// No description provided for @muscleGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Muscle group'**
+  String get muscleGroup;
+
+  /// No description provided for @equipment.
+  ///
+  /// In en, this message translates to:
+  /// **'Equipment'**
+  String get equipment;
+
+  /// No description provided for @trackingType.
+  ///
+  /// In en, this message translates to:
+  /// **'What to log'**
+  String get trackingType;
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @archive.
+  ///
+  /// In en, this message translates to:
+  /// **'Archive'**
+  String get archive;
+
+  /// No description provided for @archiveExerciseQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Archive \"{name}\"? It stays in your past workouts.'**
+  String archiveExerciseQuestion(String name);
+
+  /// No description provided for @muscleChest.
+  ///
+  /// In en, this message translates to:
+  /// **'Chest'**
+  String get muscleChest;
+
+  /// No description provided for @muscleBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get muscleBack;
+
+  /// No description provided for @muscleShoulders.
+  ///
+  /// In en, this message translates to:
+  /// **'Shoulders'**
+  String get muscleShoulders;
+
+  /// No description provided for @muscleBiceps.
+  ///
+  /// In en, this message translates to:
+  /// **'Biceps'**
+  String get muscleBiceps;
+
+  /// No description provided for @muscleTriceps.
+  ///
+  /// In en, this message translates to:
+  /// **'Triceps'**
+  String get muscleTriceps;
+
+  /// No description provided for @muscleForearms.
+  ///
+  /// In en, this message translates to:
+  /// **'Forearms'**
+  String get muscleForearms;
+
+  /// No description provided for @muscleAbs.
+  ///
+  /// In en, this message translates to:
+  /// **'Abs'**
+  String get muscleAbs;
+
+  /// No description provided for @muscleQuads.
+  ///
+  /// In en, this message translates to:
+  /// **'Quads'**
+  String get muscleQuads;
+
+  /// No description provided for @muscleHamstrings.
+  ///
+  /// In en, this message translates to:
+  /// **'Hamstrings'**
+  String get muscleHamstrings;
+
+  /// No description provided for @muscleGlutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Glutes'**
+  String get muscleGlutes;
+
+  /// No description provided for @muscleAdductors.
+  ///
+  /// In en, this message translates to:
+  /// **'Adductors'**
+  String get muscleAdductors;
+
+  /// No description provided for @muscleCalves.
+  ///
+  /// In en, this message translates to:
+  /// **'Calves'**
+  String get muscleCalves;
+
+  /// No description provided for @muscleFullBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Full body'**
+  String get muscleFullBody;
+
+  /// No description provided for @muscleCardio.
+  ///
+  /// In en, this message translates to:
+  /// **'Cardio'**
+  String get muscleCardio;
+
+  /// No description provided for @equipmentBarbell.
+  ///
+  /// In en, this message translates to:
+  /// **'Barbell'**
+  String get equipmentBarbell;
+
+  /// No description provided for @equipmentDumbbell.
+  ///
+  /// In en, this message translates to:
+  /// **'Dumbbell'**
+  String get equipmentDumbbell;
+
+  /// No description provided for @equipmentMachine.
+  ///
+  /// In en, this message translates to:
+  /// **'Machine'**
+  String get equipmentMachine;
+
+  /// No description provided for @equipmentCable.
+  ///
+  /// In en, this message translates to:
+  /// **'Cable'**
+  String get equipmentCable;
+
+  /// No description provided for @equipmentKettlebell.
+  ///
+  /// In en, this message translates to:
+  /// **'Kettlebell'**
+  String get equipmentKettlebell;
+
+  /// No description provided for @equipmentEzBar.
+  ///
+  /// In en, this message translates to:
+  /// **'EZ bar'**
+  String get equipmentEzBar;
+
+  /// No description provided for @equipmentSmithMachine.
+  ///
+  /// In en, this message translates to:
+  /// **'Smith machine'**
+  String get equipmentSmithMachine;
+
+  /// No description provided for @equipmentBand.
+  ///
+  /// In en, this message translates to:
+  /// **'Resistance band'**
+  String get equipmentBand;
+
+  /// No description provided for @equipmentNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No equipment'**
+  String get equipmentNone;
+
+  /// No description provided for @equipmentOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get equipmentOther;
+
+  /// No description provided for @trackingWeightReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight × reps'**
+  String get trackingWeightReps;
+
+  /// No description provided for @trackingReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Reps (bodyweight)'**
+  String get trackingReps;
+
+  /// No description provided for @trackingDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get trackingDuration;
+
+  /// No description provided for @trackingDistanceDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance + time'**
+  String get trackingDistanceDuration;
 }
 
 class _AppLocalizationsDelegate

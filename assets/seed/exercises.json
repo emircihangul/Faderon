@@ -1,0 +1,4748 @@
+{
+ "version": 2,
+ "exercises": [
+  {
+   "id": "44be477a-1584-5bc2-b724-c72367552a41",
+   "key": "bench_press_barbell",
+   "muscle": "chest",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bench Press (Barbell)",
+     "aliases": "flat bench"
+    },
+    "tr": {
+     "name": "Bench Press (Halter)",
+     "aliases": "düz bench, göğüs press, Bench Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "e1edfdf8-3cc5-5546-8a81-90eac9028851",
+   "key": "incline_bench_press_barbell",
+   "muscle": "chest",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Bench Press (Barbell)",
+     "aliases": "upper chest"
+    },
+    "tr": {
+     "name": "Incline Bench Press (Halter)",
+     "aliases": "eğimli bench, üst göğüs, Incline Bench Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "e14994e9-4de2-564c-a8f0-5f391cb036a1",
+   "key": "decline_bench_press_barbell",
+   "muscle": "chest",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Decline Bench Press (Barbell)",
+     "aliases": "lower chest"
+    },
+    "tr": {
+     "name": "Decline Bench Press (Halter)",
+     "aliases": "ters eğimli bench, alt göğüs, Decline Bench Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "32c5e188-c52d-56d4-9750-d2fdbd23c36e",
+   "key": "bench_press_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bench Press (Dumbbell)",
+     "aliases": "flat dumbbell press"
+    },
+    "tr": {
+     "name": "Bench Press (Dambıl)",
+     "aliases": "düz bench, dambıl press, Bench Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "8e572d4c-4039-5a10-b4a9-a30067459782",
+   "key": "incline_bench_press_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Bench Press (Dumbbell)",
+     "aliases": "incline dumbbell press"
+    },
+    "tr": {
+     "name": "Incline Bench Press (Dambıl)",
+     "aliases": "eğimli bench, üst göğüs, Incline Bench Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "4c61428d-237c-5de7-8fa3-b499d615ea64",
+   "key": "bench_press_smith",
+   "muscle": "chest",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bench Press (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bench Press (Smith Makinesi)",
+     "aliases": "düz bench, Bench Press (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "8aba2a6c-4a89-50b9-8c78-8abdf42dfc0b",
+   "key": "chest_fly_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Chest Fly (Dumbbell)",
+     "aliases": "flye"
+    },
+    "tr": {
+     "name": "Göğüs Fly (Dambıl)",
+     "aliases": "açış, fly, Chest Fly (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "94848e5e-e809-5505-9cc4-db761f7170a5",
+   "key": "incline_chest_fly_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Chest Fly (Dumbbell)",
+     "aliases": "flye"
+    },
+    "tr": {
+     "name": "Eğimli Göğüs Fly (Dambıl)",
+     "aliases": "açış, üst göğüs, Incline Chest Fly (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "3008925d-a968-5907-8e24-5bba1af772aa",
+   "key": "cable_crossover",
+   "muscle": "chest",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Cable Crossover",
+     "aliases": "cable fly"
+    },
+    "tr": {
+     "name": "Kablo Crossover",
+     "aliases": "kablo fly, çapraz, Cable Crossover"
+    }
+   }
+  },
+  {
+   "id": "93e2fb83-784b-5524-a4c4-9c7cb3879c50",
+   "key": "pec_deck",
+   "muscle": "chest",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pec Deck (Machine)",
+     "aliases": "butterfly, machine fly"
+    },
+    "tr": {
+     "name": "Pec Deck (Makine)",
+     "aliases": "kelebek, makine fly, Pec Deck (Machine)"
+    }
+   }
+  },
+  {
+   "id": "d8d81f92-29e5-5727-8d62-32c8790bd9bd",
+   "key": "chest_press_machine",
+   "muscle": "chest",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Chest Press (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Göğüs Press (Makine)",
+     "aliases": "Chest Press (Machine)"
+    }
+   }
+  },
+  {
+   "id": "3a2ae4cb-1813-5369-9d3a-7f9daf067415",
+   "key": "pullover_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pullover (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pullover (Dambıl)",
+     "aliases": "Pullover (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "6655d33e-d1dc-5c24-81a9-02b92b7d1f84",
+   "key": "push_up",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Push-Up",
+     "aliases": "pushup, press up"
+    },
+    "tr": {
+     "name": "Şınav",
+     "aliases": "push up, Push-Up"
+    }
+   }
+  },
+  {
+   "id": "e760fcdc-4556-50ab-b800-40d7a07f731f",
+   "key": "chest_dip",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Chest Dip",
+     "aliases": "dips, parallel bars"
+    },
+    "tr": {
+     "name": "Göğüs Dips",
+     "aliases": "paralel, dips, Chest Dip"
+    }
+   }
+  },
+  {
+   "id": "52c24cf4-5930-5140-9a1b-6cc6277af4b4",
+   "key": "deadlift_barbell",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Deadlift (Barbell)",
+     "aliases": "conventional deadlift"
+    },
+    "tr": {
+     "name": "Deadlift (Halter)",
+     "aliases": "ölü kaldırış, Deadlift (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "81832b83-0d08-5725-9b9e-2e71e7f5a55b",
+   "key": "pull_up",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Pull-Up",
+     "aliases": "pullup"
+    },
+    "tr": {
+     "name": "Barfiks",
+     "aliases": "pull up, Pull-Up"
+    }
+   }
+  },
+  {
+   "id": "bb8ec3a6-52d3-5c6d-ba43-de9005664445",
+   "key": "chin_up",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Chin-Up",
+     "aliases": "chinup"
+    },
+    "tr": {
+     "name": "Ters Tutuş Barfiks",
+     "aliases": "chin up, Chin-Up"
+    }
+   }
+  },
+  {
+   "id": "271a78bf-ae39-5848-b08b-7ed74e45f2a4",
+   "key": "lat_pulldown",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lat Pulldown (Cable)",
+     "aliases": "wide grip pulldown"
+    },
+    "tr": {
+     "name": "Lat Pulldown (Kablo)",
+     "aliases": "sırt çekiş, lat çekiş, Lat Pulldown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "fe6814dd-7f94-569d-b4e6-cbd758fa5620",
+   "key": "lat_pulldown_close_grip",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Close-Grip Lat Pulldown (Cable)",
+     "aliases": "v-bar pulldown"
+    },
+    "tr": {
+     "name": "Dar Tutuş Lat Pulldown (Kablo)",
+     "aliases": "sırt çekiş, v bar, Close-Grip Lat Pulldown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "218ca5ca-afc9-5e47-a2a0-01e4f07660c5",
+   "key": "barbell_row",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bent-Over Row (Barbell)",
+     "aliases": "barbell row"
+    },
+    "tr": {
+     "name": "Barbell Row (Halter)",
+     "aliases": "eğilerek çekiş, bent over, Bent-Over Row (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "48e567a1-5fdb-5432-8017-c37201ac734b",
+   "key": "dumbbell_row",
+   "muscle": "back",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "One-Arm Row (Dumbbell)",
+     "aliases": "single arm row"
+    },
+    "tr": {
+     "name": "Tek Kol Row (Dambıl)",
+     "aliases": "tek kol çekiş, One-Arm Row (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "805a518d-37a6-5b3d-adac-4355a8d9073d",
+   "key": "seated_cable_row",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Seated Cable Row",
+     "aliases": "low row"
+    },
+    "tr": {
+     "name": "Oturarak Kablo Row",
+     "aliases": "oturarak çekiş, kürek, Seated Cable Row"
+    }
+   }
+  },
+  {
+   "id": "6e4fd90d-de97-517a-aa88-7c6c9a50d8ce",
+   "key": "t_bar_row",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "T-Bar Row",
+     "aliases": null
+    },
+    "tr": {
+     "name": "T-Bar Row",
+     "aliases": "t bar çekiş, T-Bar Row"
+    }
+   }
+  },
+  {
+   "id": "a1bd8c0b-907e-5437-8133-0a54a31beed9",
+   "key": "machine_row",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Row (Machine)",
+     "aliases": "seated row machine"
+    },
+    "tr": {
+     "name": "Row (Makine)",
+     "aliases": "makine çekiş, Row (Machine)"
+    }
+   }
+  },
+  {
+   "id": "5d59158e-f25c-5801-ba58-eaefc20afac6",
+   "key": "straight_arm_pulldown",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Straight-Arm Pulldown (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Düz Kol Pulldown (Kablo)",
+     "aliases": "Straight-Arm Pulldown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "cb84db4e-fd9e-58a8-becb-faaa39a75a97",
+   "key": "inverted_row",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Inverted Row",
+     "aliases": "australian pull-up"
+    },
+    "tr": {
+     "name": "Ters Row",
+     "aliases": "vücut ağırlığıyla çekiş, Inverted Row"
+    }
+   }
+  },
+  {
+   "id": "bdf72bea-c3a1-535b-ab16-000ccb72f8c5",
+   "key": "back_extension",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Back Extension",
+     "aliases": "hyperextension, lower back"
+    },
+    "tr": {
+     "name": "Back Extension",
+     "aliases": "hiperekstansiyon, bel, Back Extension"
+    }
+   }
+  },
+  {
+   "id": "ea5d3899-9b01-5bd1-b4ee-de699ea91f50",
+   "key": "shrug_barbell",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shrug (Barbell)",
+     "aliases": "traps"
+    },
+    "tr": {
+     "name": "Shrug (Halter)",
+     "aliases": "trapez, omuz silkme, Shrug (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "ee9c6ec3-3d2c-50fe-a19a-d752c51a1063",
+   "key": "shrug_dumbbell",
+   "muscle": "back",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shrug (Dumbbell)",
+     "aliases": "traps"
+    },
+    "tr": {
+     "name": "Shrug (Dambıl)",
+     "aliases": "trapez, omuz silkme, Shrug (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "89eeb1ab-90ec-5b08-9375-aab4926777b5",
+   "key": "overhead_press_barbell",
+   "muscle": "shoulders",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Press (Barbell)",
+     "aliases": "ohp, military press"
+    },
+    "tr": {
+     "name": "Omuz Press (Halter)",
+     "aliases": "military press, ohp, Overhead Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "269146ec-18d0-5c40-a4da-c01829f2b816",
+   "key": "shoulder_press_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shoulder Press (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Omuz Press (Dambıl)",
+     "aliases": "Shoulder Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "51fd22b8-d4b5-5fbb-94aa-34722229b902",
+   "key": "arnold_press",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Arnold Press (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Arnold Press (Dambıl)",
+     "aliases": "Arnold Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "bf096b72-56b5-5ab2-a4d9-4e0a625a4d5c",
+   "key": "shoulder_press_machine",
+   "muscle": "shoulders",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shoulder Press (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Omuz Press (Makine)",
+     "aliases": "Shoulder Press (Machine)"
+    }
+   }
+  },
+  {
+   "id": "17ff10f7-eb1c-534c-b528-bcdabdaa51ea",
+   "key": "lateral_raise_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lateral Raise (Dumbbell)",
+     "aliases": "side raise, side delt"
+    },
+    "tr": {
+     "name": "Yana Açış (Dambıl)",
+     "aliases": "lateral raise, yan omuz, Lateral Raise (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "c8e69ffe-3ad9-5763-9cc5-039abecd8207",
+   "key": "lateral_raise_cable",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lateral Raise (Cable)",
+     "aliases": "side raise"
+    },
+    "tr": {
+     "name": "Yana Açış (Kablo)",
+     "aliases": "lateral raise, yan omuz, Lateral Raise (Cable)"
+    }
+   }
+  },
+  {
+   "id": "15a164ff-706f-5698-9ea0-ffdff632805c",
+   "key": "lateral_raise_machine",
+   "muscle": "shoulders",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lateral Raise (Machine)",
+     "aliases": "side raise"
+    },
+    "tr": {
+     "name": "Yana Açış (Makine)",
+     "aliases": "lateral raise, yan omuz, Lateral Raise (Machine)"
+    }
+   }
+  },
+  {
+   "id": "ec0ab160-0dc8-53c6-94cb-0fb294162b05",
+   "key": "front_raise_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Front Raise (Dumbbell)",
+     "aliases": "front delt"
+    },
+    "tr": {
+     "name": "Öne Kaldırma (Dambıl)",
+     "aliases": "front raise, ön omuz, Front Raise (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "991e791a-3d02-5d75-9c61-67103fa45163",
+   "key": "rear_delt_fly_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Rear Delt Fly (Dumbbell)",
+     "aliases": "reverse fly"
+    },
+    "tr": {
+     "name": "Arka Omuz Açış (Dambıl)",
+     "aliases": "rear delt, arka omuz, Rear Delt Fly (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "5e11a605-5e24-5e55-9049-28637af0f9f3",
+   "key": "reverse_pec_deck",
+   "muscle": "shoulders",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Pec Deck (Machine)",
+     "aliases": "rear delt machine"
+    },
+    "tr": {
+     "name": "Ters Pec Deck (Makine)",
+     "aliases": "arka omuz, ters kelebek, Reverse Pec Deck (Machine)"
+    }
+   }
+  },
+  {
+   "id": "295bee91-2c6a-5428-9f72-6aac0c9d2b09",
+   "key": "face_pull",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Face Pull (Cable)",
+     "aliases": "rear delt"
+    },
+    "tr": {
+     "name": "Face Pull (Kablo)",
+     "aliases": "arka omuz, halat, Face Pull (Cable)"
+    }
+   }
+  },
+  {
+   "id": "79e29b66-d435-5e84-b1e8-b316be219248",
+   "key": "upright_row",
+   "muscle": "shoulders",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Upright Row (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dik Çekiş (Halter)",
+     "aliases": "upright row, Upright Row (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "73e30f50-92e8-5d8d-ad1c-fd451ed3422f",
+   "key": "biceps_curl_barbell",
+   "muscle": "biceps",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Halter)",
+     "aliases": "pazu, Biceps Curl (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "10ac92b7-392a-5092-b4a1-6e7c64fa6e6a",
+   "key": "biceps_curl_dumbbell",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Dambıl)",
+     "aliases": "pazu, Biceps Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "3bb223c8-c49b-5d8d-ad22-b0dca0610222",
+   "key": "hammer_curl",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hammer Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hammer Curl (Dambıl)",
+     "aliases": "çekiç curl, pazu, Hammer Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "6a5ece83-7c5a-5f9b-9cd7-56b910011d97",
+   "key": "biceps_curl_ez_bar",
+   "muscle": "biceps",
+   "equipment": "ezBar",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (EZ Bar)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (EZ Bar)",
+     "aliases": "pazu, Biceps Curl (EZ Bar)"
+    }
+   }
+  },
+  {
+   "id": "4d77988e-2097-5917-b196-92b1442e52dc",
+   "key": "preacher_curl_ez_bar",
+   "muscle": "biceps",
+   "equipment": "ezBar",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Preacher Curl (EZ Bar)",
+     "aliases": "scott curl"
+    },
+    "tr": {
+     "name": "Scott Curl (EZ Bar)",
+     "aliases": "preacher curl, pazu, Preacher Curl (EZ Bar)"
+    }
+   }
+  },
+  {
+   "id": "4a7928a5-8c44-5930-8ce4-a88d8c5e4ea8",
+   "key": "preacher_curl_machine",
+   "muscle": "biceps",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Preacher Curl (Machine)",
+     "aliases": "scott curl"
+    },
+    "tr": {
+     "name": "Scott Curl (Makine)",
+     "aliases": "preacher curl, pazu, Preacher Curl (Machine)"
+    }
+   }
+  },
+  {
+   "id": "7a8ef4d7-9f2f-5e02-8653-a17984b75c95",
+   "key": "incline_curl_dumbbell",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Eğimli Curl (Dambıl)",
+     "aliases": "incline curl, pazu, Incline Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "7502521b-4cb7-59f8-9043-b758ba88c891",
+   "key": "biceps_curl_cable",
+   "muscle": "biceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Kablo)",
+     "aliases": "pazu, Biceps Curl (Cable)"
+    }
+   }
+  },
+  {
+   "id": "dcd96be0-01b3-5c06-a351-ae20ae348585",
+   "key": "concentration_curl",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Concentration Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Konsantrasyon Curl (Dambıl)",
+     "aliases": "concentration curl, pazu, Concentration Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "a3dcabaa-e8c9-5f04-96b0-5ef43af2403f",
+   "key": "triceps_pushdown",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Pushdown (Cable)",
+     "aliases": "pushdown, bar"
+    },
+    "tr": {
+     "name": "Triceps Pushdown (Kablo)",
+     "aliases": "push down, pushdown, Triceps Pushdown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "db4964b7-50cf-56f3-964c-e01515ea3c25",
+   "key": "triceps_rope_pushdown",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Rope Pushdown (Cable)",
+     "aliases": "rope"
+    },
+    "tr": {
+     "name": "Halatla Triceps Pushdown (Kablo)",
+     "aliases": "halat, push down, Triceps Rope Pushdown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "f1147f70-fb26-56b1-9ff1-b334fda22451",
+   "key": "skull_crusher",
+   "muscle": "triceps",
+   "equipment": "ezBar",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Skull Crusher (EZ Bar)",
+     "aliases": "lying triceps extension"
+    },
+    "tr": {
+     "name": "Skull Crusher (EZ Bar)",
+     "aliases": "yatarak triceps, alından, Skull Crusher (EZ Bar)"
+    }
+   }
+  },
+  {
+   "id": "f64e3d47-de54-54c3-997e-c5f2168d8002",
+   "key": "overhead_triceps_extension_dumbbell",
+   "muscle": "triceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Triceps Extension (Dumbbell)",
+     "aliases": "french press"
+    },
+    "tr": {
+     "name": "Baş Üstü Triceps Extension (Dambıl)",
+     "aliases": "french press, Overhead Triceps Extension (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "83bc4f55-a442-5d0d-8fa7-fa77598b7953",
+   "key": "overhead_triceps_extension_cable",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Triceps Extension (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Baş Üstü Triceps Extension (Kablo)",
+     "aliases": "halat, Overhead Triceps Extension (Cable)"
+    }
+   }
+  },
+  {
+   "id": "d54081d4-6f43-5aa6-8897-3e4fd31b63ec",
+   "key": "close_grip_bench_press",
+   "muscle": "triceps",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Close-Grip Bench Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dar Tutuş Bench Press (Halter)",
+     "aliases": "close grip, Close-Grip Bench Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "875a4252-5997-5506-aa8c-df5e493de514",
+   "key": "triceps_dip",
+   "muscle": "triceps",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Triceps Dip",
+     "aliases": "dips, parallel bars"
+    },
+    "tr": {
+     "name": "Triceps Dips",
+     "aliases": "paralel, dips, Triceps Dip"
+    }
+   }
+  },
+  {
+   "id": "4e4f1874-a65c-5867-9e9a-91c3ff81e8d4",
+   "key": "bench_dip",
+   "muscle": "triceps",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Bench Dip",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Sehpada Dips",
+     "aliases": "bench dips, Bench Dip"
+    }
+   }
+  },
+  {
+   "id": "b122d220-ea42-5ecc-a084-334386d1a0c3",
+   "key": "triceps_kickback",
+   "muscle": "triceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Kickback (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Triceps Kickback (Dambıl)",
+     "aliases": "Triceps Kickback (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "fd0c1b9c-dcfc-53c1-ac8c-f766ef538cdb",
+   "key": "wrist_curl",
+   "muscle": "forearms",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Wrist Curl (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bilek Curl (Halter)",
+     "aliases": "wrist curl, ön kol, Wrist Curl (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "03f60323-0701-570c-8810-fb86ca74476b",
+   "key": "reverse_curl",
+   "muscle": "forearms",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Curl (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ters Tutuş Curl (Halter)",
+     "aliases": "reverse curl, ön kol, Reverse Curl (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "6edbefe1-9754-566d-98df-f9e950939803",
+   "key": "farmers_walk",
+   "muscle": "forearms",
+   "equipment": "dumbbell",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Farmer's Walk",
+     "aliases": "farmers carry, grip"
+    },
+    "tr": {
+     "name": "Farmer's Walk",
+     "aliases": "çiftçi yürüyüşü, kavrama, Farmer's Walk"
+    }
+   }
+  },
+  {
+   "id": "398449c5-bc62-5495-aca7-e27a909b2f0c",
+   "key": "dead_hang",
+   "muscle": "forearms",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Dead Hang",
+     "aliases": "grip"
+    },
+    "tr": {
+     "name": "Barda Asılı Durma",
+     "aliases": "dead hang, kavrama, Dead Hang"
+    }
+   }
+  },
+  {
+   "id": "7691f86f-267c-5ce8-b7a1-a0b3103635ed",
+   "key": "crunch",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Crunch",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Mekik",
+     "aliases": "crunch, Crunch"
+    }
+   }
+  },
+  {
+   "id": "151c87a3-21d4-593e-ac7b-2c4222a62d31",
+   "key": "sit_up",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Sit-Up",
+     "aliases": "situp"
+    },
+    "tr": {
+     "name": "Tam Mekik",
+     "aliases": "sit up, Sit-Up"
+    }
+   }
+  },
+  {
+   "id": "4786522a-438d-5163-99dc-750317a5b8c3",
+   "key": "bicycle_crunch",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Bicycle Crunch",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bisiklet Mekik",
+     "aliases": "bicycle crunch, Bicycle Crunch"
+    }
+   }
+  },
+  {
+   "id": "eb7402f1-4757-50f1-a2c3-ff63786e15e6",
+   "key": "plank",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Plank",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Plank",
+     "aliases": "Plank"
+    }
+   }
+  },
+  {
+   "id": "02860104-bb1d-50f7-b56d-c858c4ca5354",
+   "key": "side_plank",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Side Plank",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yan Plank",
+     "aliases": "side plank, Side Plank"
+    }
+   }
+  },
+  {
+   "id": "1af7df46-f494-5327-a6fe-b9c6d10927eb",
+   "key": "hanging_leg_raise",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Hanging Leg Raise",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Asılı Bacak Kaldırma",
+     "aliases": "hanging leg raise, Hanging Leg Raise"
+    }
+   }
+  },
+  {
+   "id": "b0a1e694-1527-526f-8f80-9c975273abf8",
+   "key": "lying_leg_raise",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Lying Leg Raise",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yerde Bacak Kaldırma",
+     "aliases": "leg raise, Lying Leg Raise"
+    }
+   }
+  },
+  {
+   "id": "0b0937e9-6d99-52d9-a53e-864dcaac64e5",
+   "key": "cable_crunch",
+   "muscle": "abs",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Cable Crunch",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kablo Crunch",
+     "aliases": "kablo mekik, Cable Crunch"
+    }
+   }
+  },
+  {
+   "id": "0f4110ee-a37a-5959-ae13-cbd932ad9666",
+   "key": "russian_twist",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Russian Twist",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Russian Twist",
+     "aliases": "yan karın, Russian Twist"
+    }
+   }
+  },
+  {
+   "id": "548a021b-d717-5567-b701-6029574b6656",
+   "key": "ab_wheel_rollout",
+   "muscle": "abs",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Ab Wheel Rollout",
+     "aliases": "ab roller"
+    },
+    "tr": {
+     "name": "Ab Wheel",
+     "aliases": "karın tekerleği, Ab Wheel Rollout"
+    }
+   }
+  },
+  {
+   "id": "d4037f1f-a8c1-5b20-96b6-02bdba99ab6e",
+   "key": "mountain_climber",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Mountain Climber",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Mountain Climber",
+     "aliases": "dağ tırmanıcısı, Mountain Climber"
+    }
+   }
+  },
+  {
+   "id": "59d2b1c6-7c84-5072-bdeb-481d8ad9d6dd",
+   "key": "back_squat",
+   "muscle": "quads",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Squat (Barbell)",
+     "aliases": "back squat"
+    },
+    "tr": {
+     "name": "Squat (Halter)",
+     "aliases": "çömelme, back squat, Squat (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "7e3d93ef-4808-557f-8f52-f35f12124d4c",
+   "key": "front_squat",
+   "muscle": "quads",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Front Squat (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Front Squat (Halter)",
+     "aliases": "ön squat, Front Squat (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "352534f6-f340-595d-ba13-b0717274953c",
+   "key": "squat_smith",
+   "muscle": "quads",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Squat (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Squat (Smith Makinesi)",
+     "aliases": "çömelme, Squat (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "bd183bbe-3834-596e-b6a6-53ecefce2511",
+   "key": "goblet_squat",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Goblet Squat (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Goblet Squat (Dambıl)",
+     "aliases": "çömelme, Goblet Squat (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "93383e49-5c61-5a4a-9628-aea3eaa2cfb3",
+   "key": "bodyweight_squat",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Bodyweight Squat",
+     "aliases": "air squat"
+    },
+    "tr": {
+     "name": "Vücut Ağırlığıyla Squat",
+     "aliases": "çömelme, air squat, Bodyweight Squat"
+    }
+   }
+  },
+  {
+   "id": "c0e1939c-46c2-50ac-8ea7-fba8bdda7869",
+   "key": "leg_press",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Leg Press (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Leg Press (Makine)",
+     "aliases": "bacak press, Leg Press (Machine)"
+    }
+   }
+  },
+  {
+   "id": "a4a30029-2e92-5f63-86e5-4ee25f8c027f",
+   "key": "hack_squat",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hack Squat (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hack Squat (Makine)",
+     "aliases": "Hack Squat (Machine)"
+    }
+   }
+  },
+  {
+   "id": "f8dd30f9-4a0c-596d-b98e-f59a006cc47c",
+   "key": "leg_extension",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Leg Extension (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Leg Extension (Makine)",
+     "aliases": "ön bacak, bacak açma, Leg Extension (Machine)"
+    }
+   }
+  },
+  {
+   "id": "657372c2-6f10-5972-a0d8-774e2055f6a9",
+   "key": "bulgarian_split_squat",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bulgarian Split Squat (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bulgarian Split Squat (Dambıl)",
+     "aliases": "bulgar squat, Bulgarian Split Squat (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "b37a4f76-aff2-5706-a3e8-d9c255da1efc",
+   "key": "lunge_dumbbell",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lunge (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Lunge (Dambıl)",
+     "aliases": "hamle, Lunge (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "a70540fd-7a3b-59cd-9be1-8e36ab2127d2",
+   "key": "walking_lunge_dumbbell",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Walking Lunge (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yürüyerek Lunge (Dambıl)",
+     "aliases": "hamle, Walking Lunge (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "57e331ce-97ec-5d8f-a824-1989270f5bee",
+   "key": "step_up_dumbbell",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Step-Up (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Step-Up (Dambıl)",
+     "aliases": "basamak, Step-Up (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "124374f8-b390-5a7c-b20e-b0dca73dfb0b",
+   "key": "wall_sit",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Wall Sit",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Duvarda Oturma",
+     "aliases": "wall sit, Wall Sit"
+    }
+   }
+  },
+  {
+   "id": "f4b0944d-113b-5b41-a227-485d5ad3bc67",
+   "key": "romanian_deadlift_barbell",
+   "muscle": "hamstrings",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Romanian Deadlift (Barbell)",
+     "aliases": "rdl"
+    },
+    "tr": {
+     "name": "Romanian Deadlift (Halter)",
+     "aliases": "rdl, Romanian Deadlift (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "26e03c19-e07b-57b3-a51d-13340c4fe58b",
+   "key": "romanian_deadlift_dumbbell",
+   "muscle": "hamstrings",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Romanian Deadlift (Dumbbell)",
+     "aliases": "rdl"
+    },
+    "tr": {
+     "name": "Romanian Deadlift (Dambıl)",
+     "aliases": "rdl, Romanian Deadlift (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "756f9885-6ece-5943-9a4d-64915f22c4c3",
+   "key": "lying_leg_curl",
+   "muscle": "hamstrings",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lying Leg Curl (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yüzüstü Leg Curl (Makine)",
+     "aliases": "arka bacak, leg curl, Lying Leg Curl (Machine)"
+    }
+   }
+  },
+  {
+   "id": "b2b6522c-bd8d-5e63-95fb-813e4ac9c530",
+   "key": "seated_leg_curl",
+   "muscle": "hamstrings",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Seated Leg Curl (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Oturarak Leg Curl (Makine)",
+     "aliases": "arka bacak, leg curl, Seated Leg Curl (Machine)"
+    }
+   }
+  },
+  {
+   "id": "dc49f82f-6d3e-5d64-bb9b-4400b0f65764",
+   "key": "good_morning",
+   "muscle": "hamstrings",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Good Morning (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Good Morning (Halter)",
+     "aliases": "Good Morning (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "1a4138bc-1ef1-5166-9296-0aca131dbfd4",
+   "key": "nordic_hamstring_curl",
+   "muscle": "hamstrings",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Nordic Hamstring Curl",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Nordic Hamstring Curl",
+     "aliases": "arka bacak, Nordic Hamstring Curl"
+    }
+   }
+  },
+  {
+   "id": "5c2f2b1d-6290-5b5d-a983-7c4c79f15f0a",
+   "key": "hip_thrust_barbell",
+   "muscle": "glutes",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Thrust (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hip Thrust (Halter)",
+     "aliases": "kalça itiş, Hip Thrust (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "d78c5b14-8221-5846-87e5-af607b8ac21c",
+   "key": "hip_thrust_machine",
+   "muscle": "glutes",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Thrust (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hip Thrust (Makine)",
+     "aliases": "kalça itiş, Hip Thrust (Machine)"
+    }
+   }
+  },
+  {
+   "id": "6c660a7e-bec8-5e0b-8ae3-45624e015ae4",
+   "key": "glute_bridge",
+   "muscle": "glutes",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Glute Bridge",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kalça Köprüsü",
+     "aliases": "glute bridge, Glute Bridge"
+    }
+   }
+  },
+  {
+   "id": "02fe4b7d-cdb4-5078-afbb-797cf4678ccd",
+   "key": "glute_kickback_cable",
+   "muscle": "glutes",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Glute Kickback (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kalça Kickback (Kablo)",
+     "aliases": "glute kickback, Glute Kickback (Cable)"
+    }
+   }
+  },
+  {
+   "id": "ecc4ce58-0f17-5ab1-8e4d-8812d069e95d",
+   "key": "hip_abduction_machine",
+   "muscle": "glutes",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Abduction (Machine)",
+     "aliases": "outer thigh"
+    },
+    "tr": {
+     "name": "Hip Abduction (Makine)",
+     "aliases": "dış bacak, bacak açma, Hip Abduction (Machine)"
+    }
+   }
+  },
+  {
+   "id": "46bc0a9e-38f6-54f6-8d4b-b7d3e7385f03",
+   "key": "sumo_deadlift",
+   "muscle": "glutes",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Sumo Deadlift (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Sumo Deadlift (Halter)",
+     "aliases": "Sumo Deadlift (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "aefe6097-7934-5943-8c85-e1790d891f8a",
+   "key": "hip_adduction_machine",
+   "muscle": "adductors",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Adduction (Machine)",
+     "aliases": "inner thigh"
+    },
+    "tr": {
+     "name": "Hip Adduction (Makine)",
+     "aliases": "iç bacak, bacak kapama, Hip Adduction (Machine)"
+    }
+   }
+  },
+  {
+   "id": "9a548931-4985-5b71-8e6e-f036cf1bdd41",
+   "key": "copenhagen_plank",
+   "muscle": "adductors",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Copenhagen Plank",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kopenhag Plank",
+     "aliases": "copenhagen plank, iç bacak, Copenhagen Plank"
+    }
+   }
+  },
+  {
+   "id": "46033479-1796-51a7-87bf-56607d90bcfa",
+   "key": "standing_calf_raise_machine",
+   "muscle": "calves",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Standing Calf Raise (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ayakta Calf Raise (Makine)",
+     "aliases": "baldır, kalf, Standing Calf Raise (Machine)"
+    }
+   }
+  },
+  {
+   "id": "ddf24bb3-7dcc-57ce-98d2-bce2bf634886",
+   "key": "seated_calf_raise_machine",
+   "muscle": "calves",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Seated Calf Raise (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Oturarak Calf Raise (Makine)",
+     "aliases": "baldır, kalf, Seated Calf Raise (Machine)"
+    }
+   }
+  },
+  {
+   "id": "449e3a62-20aa-59d8-be15-8143a08daf02",
+   "key": "calf_raise_smith",
+   "muscle": "calves",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Calf Raise (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Calf Raise (Smith Makinesi)",
+     "aliases": "baldır, kalf, Calf Raise (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "a2c67d5d-0272-5acd-b16c-806e2f3ada0b",
+   "key": "calf_raise_leg_press",
+   "muscle": "calves",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Calf Press (Leg Press)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Leg Press'te Calf Raise",
+     "aliases": "baldır, kalf, Calf Press (Leg Press)"
+    }
+   }
+  },
+  {
+   "id": "b35c5587-5334-594c-bcd4-2aa4456963a9",
+   "key": "power_clean",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Power Clean (Barbell)",
+     "aliases": "olympic lift"
+    },
+    "tr": {
+     "name": "Power Clean (Halter)",
+     "aliases": "olimpik, Power Clean (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "2044e81e-bac8-5115-b91c-02d0b01e01b1",
+   "key": "thruster_barbell",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Thruster (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Thruster (Halter)",
+     "aliases": "Thruster (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "12bfbb00-04ca-56de-9f35-73d616378e35",
+   "key": "kettlebell_swing",
+   "muscle": "fullBody",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Kettlebell Swing",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kettlebell Swing",
+     "aliases": "Kettlebell Swing"
+    }
+   }
+  },
+  {
+   "id": "7b8b6146-f7e7-5ae4-a7d3-4975150f8bb9",
+   "key": "burpee",
+   "muscle": "fullBody",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Burpee",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Burpee",
+     "aliases": "Burpee"
+    }
+   }
+  },
+  {
+   "id": "386ce3c3-050c-5c35-a883-b871953d2f36",
+   "key": "running_treadmill",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Running (Treadmill)",
+     "aliases": "run, jog"
+    },
+    "tr": {
+     "name": "Koşu (Koşu Bandı)",
+     "aliases": "koşu bandı, treadmill, Running (Treadmill)"
+    }
+   }
+  },
+  {
+   "id": "c470074d-c3b4-560e-8d49-3bbbc1245061",
+   "key": "incline_walk_treadmill",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Incline Walk (Treadmill)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Eğimli Yürüyüş (Koşu Bandı)",
+     "aliases": "koşu bandı, treadmill, Incline Walk (Treadmill)"
+    }
+   }
+  },
+  {
+   "id": "60a19911-96dd-5c87-977f-0862b3233b14",
+   "key": "running_outdoor",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Running (Outdoor)",
+     "aliases": "run, jog"
+    },
+    "tr": {
+     "name": "Koşu (Açık Hava)",
+     "aliases": "koşu, Running (Outdoor)"
+    }
+   }
+  },
+  {
+   "id": "a667f763-b455-5e22-a9e0-02ac102cc7ef",
+   "key": "walking",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Walking",
+     "aliases": "walk"
+    },
+    "tr": {
+     "name": "Yürüyüş",
+     "aliases": "yürüyüş, Walking"
+    }
+   }
+  },
+  {
+   "id": "27038035-c8c1-5b05-8e81-eca28cc238be",
+   "key": "cycling_stationary",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Cycling (Stationary Bike)",
+     "aliases": "exercise bike"
+    },
+    "tr": {
+     "name": "Bisiklet (Kondisyon Bisikleti)",
+     "aliases": "kondisyon bisikleti, Cycling (Stationary Bike)"
+    }
+   }
+  },
+  {
+   "id": "2785b662-f0d4-571a-a878-038e4950fbb5",
+   "key": "cycling_outdoor",
+   "muscle": "cardio",
+   "equipment": "other",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Cycling (Outdoor)",
+     "aliases": "bike"
+    },
+    "tr": {
+     "name": "Bisiklet (Açık Hava)",
+     "aliases": "bisiklet, Cycling (Outdoor)"
+    }
+   }
+  },
+  {
+   "id": "c054b5b6-ae3d-525d-8929-01dd6dc09487",
+   "key": "elliptical",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Elliptical",
+     "aliases": "cross trainer"
+    },
+    "tr": {
+     "name": "Eliptik Bisiklet",
+     "aliases": "elliptical, Elliptical"
+    }
+   }
+  },
+  {
+   "id": "df8d4d1e-26bc-50ad-bb7c-f842dcd2506f",
+   "key": "rowing_machine",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Rowing Machine",
+     "aliases": "rower, erg"
+    },
+    "tr": {
+     "name": "Kürek Makinesi",
+     "aliases": "rowing, Rowing Machine"
+    }
+   }
+  },
+  {
+   "id": "753956e2-662a-5380-9cb4-bb8479c15095",
+   "key": "stair_climber",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Stair Climber",
+     "aliases": "stairmaster"
+    },
+    "tr": {
+     "name": "Merdiven Makinesi",
+     "aliases": "stair climber, Stair Climber"
+    }
+   }
+  },
+  {
+   "id": "524ffdbb-679a-54c4-a00a-0d5ef0af9fb0",
+   "key": "jump_rope",
+   "muscle": "cardio",
+   "equipment": "other",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Jump Rope",
+     "aliases": "skipping"
+    },
+    "tr": {
+     "name": "İp Atlama",
+     "aliases": "jump rope, Jump Rope"
+    }
+   }
+  },
+  {
+   "id": "948a993e-b737-57ac-8a24-543fae01f82a",
+   "key": "swimming",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Swimming",
+     "aliases": "swim"
+    },
+    "tr": {
+     "name": "Yüzme",
+     "aliases": "yüzme, Swimming"
+    }
+   }
+  },
+  {
+   "id": "3d97740e-0f4d-5cb1-92e8-a108409dcfa8",
+   "key": "decline_bench_press_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Decline Bench Press (Dumbbell)",
+     "aliases": "lower chest"
+    },
+    "tr": {
+     "name": "Decline Bench Press (Dambıl)",
+     "aliases": "ters eğimli bench, alt göğüs, Decline Bench Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "3320c39d-e92c-5ce5-9705-38f63cacb3bd",
+   "key": "incline_bench_press_smith",
+   "muscle": "chest",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Bench Press (Smith Machine)",
+     "aliases": "upper chest"
+    },
+    "tr": {
+     "name": "Incline Bench Press (Smith Makinesi)",
+     "aliases": "eğimli bench, üst göğüs, Incline Bench Press (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "81e6c46f-6f49-5ea7-b4f6-5a9766bd2b52",
+   "key": "incline_chest_press_machine",
+   "muscle": "chest",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Incline Chest Press (Machine)",
+     "aliases": "upper chest"
+    },
+    "tr": {
+     "name": "Eğimli Göğüs Press (Makine)",
+     "aliases": "üst göğüs, Incline Chest Press (Machine)"
+    }
+   }
+  },
+  {
+   "id": "8df517c4-6c46-53a6-bb9d-0a81ea43e2df",
+   "key": "floor_press_barbell",
+   "muscle": "chest",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Floor Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yerde Press (Halter)",
+     "aliases": "floor press, Floor Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "ff2e7541-1239-52ea-900a-7320b310a592",
+   "key": "floor_press_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Floor Press (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yerde Press (Dambıl)",
+     "aliases": "floor press, Floor Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "42778ee1-7299-54ca-b4b2-500f3f91cd61",
+   "key": "squeeze_press_dumbbell",
+   "muscle": "chest",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Squeeze Press (Dumbbell)",
+     "aliases": "hex press"
+    },
+    "tr": {
+     "name": "Squeeze Press (Dambıl)",
+     "aliases": "hex press, Squeeze Press (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "2853779b-8897-5eef-b315-a47c259629aa",
+   "key": "low_to_high_cable_fly",
+   "muscle": "chest",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Low-to-High Cable Fly",
+     "aliases": "upper chest"
+    },
+    "tr": {
+     "name": "Aşağıdan Yukarı Kablo Fly",
+     "aliases": "üst göğüs, crossover, Low-to-High Cable Fly"
+    }
+   }
+  },
+  {
+   "id": "0984edbe-bac1-54df-81bc-51f8cf336423",
+   "key": "high_to_low_cable_fly",
+   "muscle": "chest",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "High-to-Low Cable Fly",
+     "aliases": "lower chest"
+    },
+    "tr": {
+     "name": "Yukarıdan Aşağı Kablo Fly",
+     "aliases": "alt göğüs, crossover, High-to-Low Cable Fly"
+    }
+   }
+  },
+  {
+   "id": "cc28576e-0394-544b-b987-745b43c547c1",
+   "key": "svend_press",
+   "muscle": "chest",
+   "equipment": "other",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Svend Press (Plate)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Svend Press (Plaka)",
+     "aliases": "plaka press, Svend Press (Plate)"
+    }
+   }
+  },
+  {
+   "id": "09d419b1-32c0-59a4-8f76-c476189434b3",
+   "key": "incline_push_up",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Incline Push-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Eğimli Şınav",
+     "aliases": "incline push up, kolay şınav, Incline Push-Up"
+    }
+   }
+  },
+  {
+   "id": "32bae0b6-de02-5fa1-a08c-b867beff0406",
+   "key": "decline_push_up",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Decline Push-Up",
+     "aliases": "feet elevated"
+    },
+    "tr": {
+     "name": "Ayaklar Yüksekte Şınav",
+     "aliases": "decline push up, Decline Push-Up"
+    }
+   }
+  },
+  {
+   "id": "1782f5c2-19de-5e99-a72f-48d5e790fdd4",
+   "key": "wide_push_up",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Wide Push-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Geniş Şınav",
+     "aliases": "wide push up, Wide Push-Up"
+    }
+   }
+  },
+  {
+   "id": "70f19428-1ed3-5eab-bd27-7e8c368023c0",
+   "key": "knee_push_up",
+   "muscle": "chest",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Knee Push-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dizüstü Şınav",
+     "aliases": "knee push up, kolay şınav, Knee Push-Up"
+    }
+   }
+  },
+  {
+   "id": "19eba195-9798-5913-afc0-08bbaa8dbf80",
+   "key": "chest_dip_machine",
+   "muscle": "chest",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Chest Dip (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Göğüs Dips (Makine)",
+     "aliases": "dips, Chest Dip (Machine)"
+    }
+   }
+  },
+  {
+   "id": "c290583b-1a35-5243-8cea-7558b5470465",
+   "key": "deadlift_dumbbell",
+   "muscle": "back",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Deadlift (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Deadlift (Dambıl)",
+     "aliases": "ölü kaldırış, Deadlift (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "91ffac14-49de-533b-9b1b-b15b34872a6a",
+   "key": "trap_bar_deadlift",
+   "muscle": "back",
+   "equipment": "other",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Trap Bar Deadlift",
+     "aliases": "hex bar"
+    },
+    "tr": {
+     "name": "Trap Bar Deadlift",
+     "aliases": "hex bar, altıgen bar, Trap Bar Deadlift"
+    }
+   }
+  },
+  {
+   "id": "21952305-188d-50d7-9c0f-0dbe20e96c74",
+   "key": "rack_pull",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Rack Pull (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Rack Pull (Halter)",
+     "aliases": "Rack Pull (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "f95973d8-2d6b-584d-81e9-87cdd8dd2853",
+   "key": "pendlay_row",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pendlay Row (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pendlay Row (Halter)",
+     "aliases": "Pendlay Row (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "9c345333-7a69-5a62-b750-36f5549c5c60",
+   "key": "reverse_grip_barbell_row",
+   "muscle": "back",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse-Grip Row (Barbell)",
+     "aliases": "yates row, underhand"
+    },
+    "tr": {
+     "name": "Ters Tutuş Row (Halter)",
+     "aliases": "yates row, Reverse-Grip Row (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "3b7ca721-ac42-5920-a6ab-189b156b3937",
+   "key": "chest_supported_row_dumbbell",
+   "muscle": "back",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Chest-Supported Row (Dumbbell)",
+     "aliases": "incline row"
+    },
+    "tr": {
+     "name": "Göğüs Destekli Row (Dambıl)",
+     "aliases": "incline row, Chest-Supported Row (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "87454512-47b4-5c96-9533-2ad04769964d",
+   "key": "t_bar_row_machine",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "T-Bar Row (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "T-Bar Row (Makine)",
+     "aliases": "t bar çekiş, T-Bar Row (Machine)"
+    }
+   }
+  },
+  {
+   "id": "14ef918a-65c5-5e5e-89b1-5f45c86793d8",
+   "key": "high_row_machine",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "High Row (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yüksek Row (Makine)",
+     "aliases": "High Row (Machine)"
+    }
+   }
+  },
+  {
+   "id": "9a18b64d-a9c4-5452-99c7-0d2be26e6813",
+   "key": "one_arm_cable_row",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "One-Arm Cable Row",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Kol Kablo Row",
+     "aliases": "tek kol çekiş, One-Arm Cable Row"
+    }
+   }
+  },
+  {
+   "id": "6c1b26d2-920f-55ef-b2b8-fb282103bfbb",
+   "key": "renegade_row",
+   "muscle": "back",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Renegade Row (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Renegade Row (Dambıl)",
+     "aliases": "Renegade Row (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "c35d9b15-835a-5795-bca7-32574dbb01bc",
+   "key": "lat_pulldown_machine",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lat Pulldown (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Lat Pulldown (Makine)",
+     "aliases": "sırt çekiş, Lat Pulldown (Machine)"
+    }
+   }
+  },
+  {
+   "id": "67b5aed4-ac5f-5a80-94ca-5b7844c6c40d",
+   "key": "lat_pulldown_reverse_grip",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse-Grip Lat Pulldown (Cable)",
+     "aliases": "underhand pulldown"
+    },
+    "tr": {
+     "name": "Ters Tutuş Lat Pulldown (Kablo)",
+     "aliases": "sırt çekiş, Reverse-Grip Lat Pulldown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "46849a09-dc0f-5332-9d19-48c1fe89db5f",
+   "key": "lat_pulldown_one_arm",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "One-Arm Lat Pulldown (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Kol Lat Pulldown (Kablo)",
+     "aliases": "sırt çekiş, One-Arm Lat Pulldown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "9d8c49a2-7922-5711-a578-2493edef61bf",
+   "key": "wide_grip_pull_up",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Wide-Grip Pull-Up",
+     "aliases": "pullup"
+    },
+    "tr": {
+     "name": "Geniş Tutuş Barfiks",
+     "aliases": "pull up, Wide-Grip Pull-Up"
+    }
+   }
+  },
+  {
+   "id": "2ef7ac57-c5e6-5eb3-a41c-5baef649f13a",
+   "key": "neutral_grip_pull_up",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Neutral-Grip Pull-Up",
+     "aliases": "hammer grip pullup"
+    },
+    "tr": {
+     "name": "Paralel Tutuş Barfiks",
+     "aliases": "pull up, Neutral-Grip Pull-Up"
+    }
+   }
+  },
+  {
+   "id": "972ffbfe-e672-5e02-ab4e-56e0118774b4",
+   "key": "assisted_pull_up_machine",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Assisted Pull-Up (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Destekli Barfiks (Makine)",
+     "aliases": "assisted pull up, Assisted Pull-Up (Machine)"
+    }
+   }
+  },
+  {
+   "id": "ff2cc7c5-d94a-579b-b39f-f78a13bd5973",
+   "key": "band_assisted_pull_up",
+   "muscle": "back",
+   "equipment": "band",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Band-Assisted Pull-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bant Destekli Barfiks",
+     "aliases": "assisted pull up, Band-Assisted Pull-Up"
+    }
+   }
+  },
+  {
+   "id": "9f01605d-392f-5650-92d3-96a7d9253b6b",
+   "key": "rope_pullover_cable",
+   "muscle": "back",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Rope Pullover (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Halatla Pullover (Kablo)",
+     "aliases": "pullover, Rope Pullover (Cable)"
+    }
+   }
+  },
+  {
+   "id": "64e2df74-7e3d-576d-923d-579ae76c9da8",
+   "key": "superman",
+   "muscle": "back",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Superman",
+     "aliases": "lower back"
+    },
+    "tr": {
+     "name": "Superman",
+     "aliases": "bel, Superman"
+    }
+   }
+  },
+  {
+   "id": "92fbb690-35fd-5f66-ad1c-369562e5b366",
+   "key": "shrug_machine",
+   "muscle": "back",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shrug (Machine)",
+     "aliases": "traps"
+    },
+    "tr": {
+     "name": "Shrug (Makine)",
+     "aliases": "trapez, omuz silkme, Shrug (Machine)"
+    }
+   }
+  },
+  {
+   "id": "4fb8f5af-41d5-5302-a857-3b51a0c6e67e",
+   "key": "shrug_smith",
+   "muscle": "back",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shrug (Smith Machine)",
+     "aliases": "traps"
+    },
+    "tr": {
+     "name": "Shrug (Smith Makinesi)",
+     "aliases": "trapez, omuz silkme, Shrug (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "8ee0bad4-6961-58fc-8d3b-d74abc18605e",
+   "key": "seated_overhead_press_barbell",
+   "muscle": "shoulders",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Seated Overhead Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Oturarak Omuz Press (Halter)",
+     "aliases": "military press, Seated Overhead Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "372099fd-e38b-56af-8256-cce78c3f9642",
+   "key": "shoulder_press_smith",
+   "muscle": "shoulders",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Shoulder Press (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Omuz Press (Smith Makinesi)",
+     "aliases": "Shoulder Press (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "58004d33-b79a-58ab-801f-db0c8411cb14",
+   "key": "push_press",
+   "muscle": "shoulders",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Push Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Push Press (Halter)",
+     "aliases": "Push Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "c38196aa-a382-5ab6-9b34-1ca9454fae30",
+   "key": "landmine_press",
+   "muscle": "shoulders",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Landmine Press",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Landmine Press",
+     "aliases": "Landmine Press"
+    }
+   }
+  },
+  {
+   "id": "7e122665-d18e-5260-bdca-fea8f02738f1",
+   "key": "overhead_press_kettlebell",
+   "muscle": "shoulders",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Press (Kettlebell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Omuz Press (Kettlebell)",
+     "aliases": "Overhead Press (Kettlebell)"
+    }
+   }
+  },
+  {
+   "id": "5bd8ccbe-b096-514f-a275-01e5f6dc2861",
+   "key": "front_raise_cable",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Front Raise (Cable)",
+     "aliases": "front delt"
+    },
+    "tr": {
+     "name": "Öne Kaldırma (Kablo)",
+     "aliases": "front raise, ön omuz, Front Raise (Cable)"
+    }
+   }
+  },
+  {
+   "id": "943842b6-3a17-533f-8d83-52d745123913",
+   "key": "front_raise_plate",
+   "muscle": "shoulders",
+   "equipment": "other",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Front Raise (Plate)",
+     "aliases": "front delt"
+    },
+    "tr": {
+     "name": "Öne Kaldırma (Plaka)",
+     "aliases": "front raise, ön omuz, Front Raise (Plate)"
+    }
+   }
+  },
+  {
+   "id": "c50ceffa-7963-5d35-91b9-0fa478b9c53e",
+   "key": "rear_delt_fly_cable",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Rear Delt Fly (Cable)",
+     "aliases": "reverse fly"
+    },
+    "tr": {
+     "name": "Arka Omuz Açış (Kablo)",
+     "aliases": "rear delt, arka omuz, Rear Delt Fly (Cable)"
+    }
+   }
+  },
+  {
+   "id": "ff4105c6-39ef-583b-860d-8565544bb50b",
+   "key": "upright_row_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Upright Row (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dik Çekiş (Dambıl)",
+     "aliases": "upright row, Upright Row (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "426600f8-a13a-5ffb-ba6c-211546d33f47",
+   "key": "upright_row_cable",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Upright Row (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dik Çekiş (Kablo)",
+     "aliases": "upright row, Upright Row (Cable)"
+    }
+   }
+  },
+  {
+   "id": "40aa74d6-34f1-5052-bcba-14e73f7a430a",
+   "key": "y_raise_dumbbell",
+   "muscle": "shoulders",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Y-Raise (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Y Kaldırma (Dambıl)",
+     "aliases": "y raise, Y-Raise (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "4cce5348-17cb-5f6f-afda-7399ccf833aa",
+   "key": "external_rotation_cable",
+   "muscle": "shoulders",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "External Rotation (Cable)",
+     "aliases": "rotator cuff"
+    },
+    "tr": {
+     "name": "Dış Rotasyon (Kablo)",
+     "aliases": "rotator cuff, External Rotation (Cable)"
+    }
+   }
+  },
+  {
+   "id": "c791cbc4-bd41-5d0d-a272-6fcc368596a4",
+   "key": "band_pull_apart",
+   "muscle": "shoulders",
+   "equipment": "band",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Band Pull-Apart",
+     "aliases": "rear delt"
+    },
+    "tr": {
+     "name": "Bant Açma",
+     "aliases": "band pull apart, arka omuz, Band Pull-Apart"
+    }
+   }
+  },
+  {
+   "id": "a88586f4-d377-5e23-88fc-7ca95e468009",
+   "key": "pike_push_up",
+   "muscle": "shoulders",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Pike Push-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pike Şınav",
+     "aliases": "pike push up, Pike Push-Up"
+    }
+   }
+  },
+  {
+   "id": "d8b9b3ff-bba2-595f-8ba3-335801d9356a",
+   "key": "handstand_push_up",
+   "muscle": "shoulders",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Handstand Push-Up",
+     "aliases": "hspu"
+    },
+    "tr": {
+     "name": "Amuda Kalkarak Şınav",
+     "aliases": "handstand push up, Handstand Push-Up"
+    }
+   }
+  },
+  {
+   "id": "940f2a72-cc5c-56ee-b2cc-72dee7452212",
+   "key": "preacher_curl_dumbbell",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Preacher Curl (Dumbbell)",
+     "aliases": "scott curl"
+    },
+    "tr": {
+     "name": "Scott Curl (Dambıl)",
+     "aliases": "preacher curl, pazu, Preacher Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "ee6460cd-93c5-5dd6-892c-7e7e4f323fdf",
+   "key": "spider_curl",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Spider Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Spider Curl (Dambıl)",
+     "aliases": "pazu, Spider Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "46ccf033-49b9-5f07-a740-0d92a9bce5e2",
+   "key": "bayesian_curl",
+   "muscle": "biceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Bayesian Curl (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bayesian Curl (Kablo)",
+     "aliases": "pazu, Bayesian Curl (Cable)"
+    }
+   }
+  },
+  {
+   "id": "1cab7981-5a8e-5230-9e59-77f2f9f05b85",
+   "key": "overhead_cable_curl",
+   "muscle": "biceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Cable Curl",
+     "aliases": "high cable curl"
+    },
+    "tr": {
+     "name": "Baş Üstü Kablo Curl",
+     "aliases": "pazu, Overhead Cable Curl"
+    }
+   }
+  },
+  {
+   "id": "8f486d0a-f732-5e12-b82b-797b576651be",
+   "key": "hammer_curl_rope",
+   "muscle": "biceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hammer Curl (Cable Rope)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Halatla Hammer Curl (Kablo)",
+     "aliases": "çekiç curl, pazu, Hammer Curl (Cable Rope)"
+    }
+   }
+  },
+  {
+   "id": "cfe18137-b524-5717-b613-5797aedcf534",
+   "key": "cross_body_hammer_curl",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Cross-Body Hammer Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Çapraz Hammer Curl (Dambıl)",
+     "aliases": "çekiç curl, pazu, Cross-Body Hammer Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "1b1912c8-2bdb-543a-845d-fbcbd92f6147",
+   "key": "drag_curl",
+   "muscle": "biceps",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Drag Curl (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Drag Curl (Halter)",
+     "aliases": "pazu, Drag Curl (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "773c49e7-8489-52e1-abb5-51bc8c2e43ca",
+   "key": "zottman_curl",
+   "muscle": "biceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Zottman Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Zottman Curl (Dambıl)",
+     "aliases": "pazu, ön kol, Zottman Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "529e9302-0412-5794-b68e-fa49818f16b7",
+   "key": "biceps_curl_machine",
+   "muscle": "biceps",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Makine)",
+     "aliases": "pazu, Biceps Curl (Machine)"
+    }
+   }
+  },
+  {
+   "id": "2fa3a85d-a695-56c7-a254-986f4e9b8b15",
+   "key": "biceps_curl_band",
+   "muscle": "biceps",
+   "equipment": "band",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Band)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Direnç Bandı)",
+     "aliases": "pazu, Biceps Curl (Band)"
+    }
+   }
+  },
+  {
+   "id": "7cd18439-6bdb-59ee-a46c-73350592ab96",
+   "key": "biceps_curl_kettlebell",
+   "muscle": "biceps",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Biceps Curl (Kettlebell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Biceps Curl (Kettlebell)",
+     "aliases": "pazu, Biceps Curl (Kettlebell)"
+    }
+   }
+  },
+  {
+   "id": "28c8e34e-e4d8-5a6e-8f8d-ae642b3660a4",
+   "key": "skull_crusher_dumbbell",
+   "muscle": "triceps",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Skull Crusher (Dumbbell)",
+     "aliases": "lying triceps extension"
+    },
+    "tr": {
+     "name": "Skull Crusher (Dambıl)",
+     "aliases": "yatarak triceps, Skull Crusher (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "d932010e-fc74-57af-846e-7d3c29b238a0",
+   "key": "overhead_triceps_extension_ez",
+   "muscle": "triceps",
+   "equipment": "ezBar",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Overhead Triceps Extension (EZ Bar)",
+     "aliases": "french press"
+    },
+    "tr": {
+     "name": "Baş Üstü Triceps Extension (EZ Bar)",
+     "aliases": "french press, Overhead Triceps Extension (EZ Bar)"
+    }
+   }
+  },
+  {
+   "id": "a60c0bdb-14ce-51e3-b253-cb225634121c",
+   "key": "jm_press",
+   "muscle": "triceps",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "JM Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "JM Press (Halter)",
+     "aliases": "JM Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "1292127b-dac3-5c61-ba9f-c86b7e06398c",
+   "key": "one_arm_pushdown",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "One-Arm Pushdown (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Kol Pushdown (Kablo)",
+     "aliases": "push down, One-Arm Pushdown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "a96c59cb-c740-5528-8579-58655905f194",
+   "key": "reverse_grip_pushdown",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse-Grip Pushdown (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ters Tutuş Pushdown (Kablo)",
+     "aliases": "push down, Reverse-Grip Pushdown (Cable)"
+    }
+   }
+  },
+  {
+   "id": "8e2ec520-cd52-5fca-80ae-79c9c3e0b4c3",
+   "key": "triceps_kickback_cable",
+   "muscle": "triceps",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Kickback (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Triceps Kickback (Kablo)",
+     "aliases": "Triceps Kickback (Cable)"
+    }
+   }
+  },
+  {
+   "id": "d3988143-37cf-58ac-8620-bc7ab1446a42",
+   "key": "triceps_extension_machine",
+   "muscle": "triceps",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Extension (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Triceps Extension (Makine)",
+     "aliases": "Triceps Extension (Machine)"
+    }
+   }
+  },
+  {
+   "id": "f28fbc9f-5a4b-5e60-a722-51619bd7cdb9",
+   "key": "dip_machine",
+   "muscle": "triceps",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Triceps Dip (Machine)",
+     "aliases": "seated dip"
+    },
+    "tr": {
+     "name": "Triceps Dips (Makine)",
+     "aliases": "dips, Triceps Dip (Machine)"
+    }
+   }
+  },
+  {
+   "id": "60fc5c22-ef0b-5d8d-9015-877cdb7097df",
+   "key": "diamond_push_up",
+   "muscle": "triceps",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Diamond Push-Up",
+     "aliases": "close grip push up"
+    },
+    "tr": {
+     "name": "Elmas Şınav",
+     "aliases": "diamond push up, dar şınav, Diamond Push-Up"
+    }
+   }
+  },
+  {
+   "id": "67f79c22-fa93-50b2-8fe9-98be164146b5",
+   "key": "reverse_wrist_curl",
+   "muscle": "forearms",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Wrist Curl (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ters Bilek Curl (Halter)",
+     "aliases": "ön kol, Reverse Wrist Curl (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "5cbe5ad7-6dc7-5ac5-8157-e1906a4e2579",
+   "key": "wrist_curl_dumbbell",
+   "muscle": "forearms",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Wrist Curl (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bilek Curl (Dambıl)",
+     "aliases": "wrist curl, ön kol, Wrist Curl (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "9837a7c2-2375-5fa7-84d6-07e81cc183fc",
+   "key": "reverse_curl_ez_bar",
+   "muscle": "forearms",
+   "equipment": "ezBar",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Curl (EZ Bar)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ters Tutuş Curl (EZ Bar)",
+     "aliases": "reverse curl, ön kol, Reverse Curl (EZ Bar)"
+    }
+   }
+  },
+  {
+   "id": "14ad54d2-faf9-5503-a6b0-f2a109ed0ed1",
+   "key": "wrist_roller",
+   "muscle": "forearms",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Wrist Roller",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bilek Silindiri",
+     "aliases": "wrist roller, ön kol, Wrist Roller"
+    }
+   }
+  },
+  {
+   "id": "eb254418-d8fd-55d8-946a-8f63bdf47620",
+   "key": "plate_pinch",
+   "muscle": "forearms",
+   "equipment": "other",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Plate Pinch",
+     "aliases": "grip"
+    },
+    "tr": {
+     "name": "Plaka Sıkıştırma",
+     "aliases": "plate pinch, kavrama, Plate Pinch"
+    }
+   }
+  },
+  {
+   "id": "cb99960d-6a8c-5666-a03d-238249108795",
+   "key": "hand_gripper",
+   "muscle": "forearms",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Hand Gripper",
+     "aliases": "grip"
+    },
+    "tr": {
+     "name": "El Yayı",
+     "aliases": "kavrama, Hand Gripper"
+    }
+   }
+  },
+  {
+   "id": "44be9c38-1a74-5ea8-aedc-ed10c6106b53",
+   "key": "crunch_machine",
+   "muscle": "abs",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Crunch (Machine)",
+     "aliases": "ab machine"
+    },
+    "tr": {
+     "name": "Mekik (Makine)",
+     "aliases": "karın makinesi, Crunch (Machine)"
+    }
+   }
+  },
+  {
+   "id": "b2f98f58-1d6a-5cc3-90f3-fbda83f821ca",
+   "key": "decline_crunch",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Decline Crunch",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Eğimli Mekik",
+     "aliases": "decline crunch, Decline Crunch"
+    }
+   }
+  },
+  {
+   "id": "e609f360-6720-5b7f-ba75-e85edb3974db",
+   "key": "reverse_crunch",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Reverse Crunch",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ters Mekik",
+     "aliases": "reverse crunch, alt karın, Reverse Crunch"
+    }
+   }
+  },
+  {
+   "id": "d571adfc-a4f9-53ad-b855-db09adfbbe2e",
+   "key": "hanging_knee_raise",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Hanging Knee Raise",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Asılı Diz Çekme",
+     "aliases": "knee raise, alt karın, Hanging Knee Raise"
+    }
+   }
+  },
+  {
+   "id": "2c395873-8c7b-56c1-8da1-a8306bdcad0c",
+   "key": "captains_chair_knee_raise",
+   "muscle": "abs",
+   "equipment": "machine",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Knee Raise (Captain's Chair)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Paralelde Diz Çekme",
+     "aliases": "knee raise, alt karın, Knee Raise (Captain's Chair)"
+    }
+   }
+  },
+  {
+   "id": "204d832e-d954-5ff8-8e6d-5d60c0b588b5",
+   "key": "toes_to_bar",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Toes to Bar",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ayakları Bara Değdirme",
+     "aliases": "toes to bar, Toes to Bar"
+    }
+   }
+  },
+  {
+   "id": "657cc7a2-a1f2-5d3c-9037-66df83dddef2",
+   "key": "v_up",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "V-Up",
+     "aliases": null
+    },
+    "tr": {
+     "name": "V Mekik",
+     "aliases": "v up, V-Up"
+    }
+   }
+  },
+  {
+   "id": "69cef2dd-f603-5e11-805b-c5e1fbf54a1c",
+   "key": "dead_bug",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Dead Bug",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dead Bug",
+     "aliases": "ölü böcek, Dead Bug"
+    }
+   }
+  },
+  {
+   "id": "afaf4a99-c6e3-538b-9c27-fd029013ba6e",
+   "key": "bird_dog",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Bird Dog",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Bird Dog",
+     "aliases": "kuş köpek, Bird Dog"
+    }
+   }
+  },
+  {
+   "id": "5fa78656-1996-56b4-b4fa-5adb3abaf52f",
+   "key": "hollow_hold",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Hollow Hold",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hollow Hold",
+     "aliases": "Hollow Hold"
+    }
+   }
+  },
+  {
+   "id": "da024d3b-4634-5b5d-9abd-a1cafb38ad9b",
+   "key": "l_sit",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "L-Sit",
+     "aliases": null
+    },
+    "tr": {
+     "name": "L Oturuşu",
+     "aliases": "l sit, L-Sit"
+    }
+   }
+  },
+  {
+   "id": "8b2019a3-ae9d-5bc0-9153-4263ba97db47",
+   "key": "pallof_press",
+   "muscle": "abs",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pallof Press (Cable)",
+     "aliases": "anti-rotation"
+    },
+    "tr": {
+     "name": "Pallof Press (Kablo)",
+     "aliases": "Pallof Press (Cable)"
+    }
+   }
+  },
+  {
+   "id": "336923dd-b1f4-5e19-8e4c-13ea18207277",
+   "key": "woodchopper_cable",
+   "muscle": "abs",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Woodchopper (Cable)",
+     "aliases": "woodchop"
+    },
+    "tr": {
+     "name": "Oduncu (Kablo)",
+     "aliases": "woodchopper, yan karın, Woodchopper (Cable)"
+    }
+   }
+  },
+  {
+   "id": "92b97a04-5ee6-56c0-b8f8-358193ea5753",
+   "key": "flutter_kicks",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Flutter Kicks",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Makas",
+     "aliases": "flutter kick, alt karın, Flutter Kicks"
+    }
+   }
+  },
+  {
+   "id": "b31e1ff8-5d79-5302-899c-25217d7c0e07",
+   "key": "heel_touch",
+   "muscle": "abs",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Heel Touch",
+     "aliases": "obliques"
+    },
+    "tr": {
+     "name": "Topuk Dokunma",
+     "aliases": "heel touch, yan karın, Heel Touch"
+    }
+   }
+  },
+  {
+   "id": "4d5c8b82-81a2-55c2-bbfe-1e47625da80d",
+   "key": "side_bend_dumbbell",
+   "muscle": "abs",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Side Bend (Dumbbell)",
+     "aliases": "obliques"
+    },
+    "tr": {
+     "name": "Yana Eğilme (Dambıl)",
+     "aliases": "yan karın, Side Bend (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "d73ec667-244d-5097-b9e5-6e7b0104143c",
+   "key": "pause_squat",
+   "muscle": "quads",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pause Squat (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Duraklamalı Squat (Halter)",
+     "aliases": "çömelme, Pause Squat (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "9f246a21-0c70-5cc0-937c-b8a02622d6df",
+   "key": "box_squat",
+   "muscle": "quads",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Box Squat (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kutuya Squat (Halter)",
+     "aliases": "çömelme, Box Squat (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "89c6efd8-07aa-55d2-9b22-7e0b3d2b1eca",
+   "key": "squat_dumbbell",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Squat (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Squat (Dambıl)",
+     "aliases": "çömelme, Squat (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "5312e9b3-1389-578b-9fdb-264e9a163529",
+   "key": "goblet_squat_kettlebell",
+   "muscle": "quads",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Goblet Squat (Kettlebell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Goblet Squat (Kettlebell)",
+     "aliases": "çömelme, Goblet Squat (Kettlebell)"
+    }
+   }
+  },
+  {
+   "id": "06aa2f46-f282-516b-bbf0-fefdbe4099f6",
+   "key": "belt_squat",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Belt Squat (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Belt Squat (Makine)",
+     "aliases": "Belt Squat (Machine)"
+    }
+   }
+  },
+  {
+   "id": "3f34f07c-4ccb-5e3c-9b9d-e503ead4af37",
+   "key": "pendulum_squat",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pendulum Squat (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pendulum Squat (Makine)",
+     "aliases": "Pendulum Squat (Machine)"
+    }
+   }
+  },
+  {
+   "id": "91e5d869-993b-5ae8-b7a1-4e1da80bc060",
+   "key": "single_leg_press",
+   "muscle": "quads",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Single-Leg Press (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Bacak Leg Press (Makine)",
+     "aliases": "bacak press, Single-Leg Press (Machine)"
+    }
+   }
+  },
+  {
+   "id": "8c364cbb-deed-51ac-bce7-93b599126477",
+   "key": "sissy_squat",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Sissy Squat",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Sissy Squat",
+     "aliases": "Sissy Squat"
+    }
+   }
+  },
+  {
+   "id": "2500e1f1-641c-5519-9010-1767f462fca8",
+   "key": "pistol_squat",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Pistol Squat",
+     "aliases": "single leg squat"
+    },
+    "tr": {
+     "name": "Tek Bacak Squat (Pistol)",
+     "aliases": "pistol squat, Pistol Squat"
+    }
+   }
+  },
+  {
+   "id": "80cc3b55-3be9-5454-821f-21dac17c9eee",
+   "key": "jump_squat",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Jump Squat",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Zıplamalı Squat",
+     "aliases": "jump squat, Jump Squat"
+    }
+   }
+  },
+  {
+   "id": "374a5a07-c3c5-5c99-985c-f1b24f00708d",
+   "key": "box_jump",
+   "muscle": "quads",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Box Jump",
+     "aliases": "plyo"
+    },
+    "tr": {
+     "name": "Kutuya Sıçrama",
+     "aliases": "box jump, pliometrik, Box Jump"
+    }
+   }
+  },
+  {
+   "id": "612f3414-1477-50d5-8b6e-9a8289971075",
+   "key": "lunge_barbell",
+   "muscle": "quads",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Lunge (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Lunge (Halter)",
+     "aliases": "hamle, Lunge (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "b2c6bc4a-5bf3-5e88-8564-7cb83f0ba8c8",
+   "key": "reverse_lunge_dumbbell",
+   "muscle": "quads",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Lunge (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Geri Lunge (Dambıl)",
+     "aliases": "hamle, Reverse Lunge (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "05e8435e-6062-5e4c-9b1d-877c270fa270",
+   "key": "lunge_bodyweight",
+   "muscle": "quads",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Lunge (Bodyweight)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Lunge (Vücut Ağırlığı)",
+     "aliases": "hamle, Lunge (Bodyweight)"
+    }
+   }
+  },
+  {
+   "id": "27ef3db0-4857-5ece-8c79-d37ad0f31c40",
+   "key": "split_squat_smith",
+   "muscle": "quads",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Split Squat (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Split Squat (Smith Makinesi)",
+     "aliases": "Split Squat (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "0df6afdd-5379-5089-ac5b-84cf6f776488",
+   "key": "stiff_leg_deadlift",
+   "muscle": "hamstrings",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Stiff-Leg Deadlift (Barbell)",
+     "aliases": "sldl"
+    },
+    "tr": {
+     "name": "Düz Bacak Deadlift (Halter)",
+     "aliases": "stiff leg, Stiff-Leg Deadlift (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "477577c7-f962-5dae-880f-7064c802c741",
+   "key": "single_leg_rdl_dumbbell",
+   "muscle": "hamstrings",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Single-Leg Romanian Deadlift (Dumbbell)",
+     "aliases": "single leg rdl"
+    },
+    "tr": {
+     "name": "Tek Bacak Romanian Deadlift (Dambıl)",
+     "aliases": "rdl, Single-Leg Romanian Deadlift (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "4056b357-2d31-5eaf-874d-9dcdb667dc16",
+   "key": "romanian_deadlift_kettlebell",
+   "muscle": "hamstrings",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Romanian Deadlift (Kettlebell)",
+     "aliases": "rdl"
+    },
+    "tr": {
+     "name": "Romanian Deadlift (Kettlebell)",
+     "aliases": "rdl, Romanian Deadlift (Kettlebell)"
+    }
+   }
+  },
+  {
+   "id": "ea6e8c8f-b95a-5a6c-8f71-2802dc4cb5f2",
+   "key": "standing_leg_curl",
+   "muscle": "hamstrings",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Standing Leg Curl (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ayakta Leg Curl (Makine)",
+     "aliases": "arka bacak, leg curl, Standing Leg Curl (Machine)"
+    }
+   }
+  },
+  {
+   "id": "4bd58713-80ce-53c9-9fe4-64c7ebd4f95c",
+   "key": "glute_ham_raise",
+   "muscle": "hamstrings",
+   "equipment": "machine",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Glute-Ham Raise",
+     "aliases": "ghr"
+    },
+    "tr": {
+     "name": "Glute-Ham Raise",
+     "aliases": "arka bacak, Glute-Ham Raise"
+    }
+   }
+  },
+  {
+   "id": "d9f80edc-3660-5291-bdd5-df5a5a491369",
+   "key": "swiss_ball_leg_curl",
+   "muscle": "hamstrings",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Leg Curl (Swiss Ball)",
+     "aliases": "stability ball"
+    },
+    "tr": {
+     "name": "Pilates Topuyla Leg Curl",
+     "aliases": "arka bacak, Leg Curl (Swiss Ball)"
+    }
+   }
+  },
+  {
+   "id": "04ed772d-1650-5c36-a126-7d7914bd6b9b",
+   "key": "hip_thrust_dumbbell",
+   "muscle": "glutes",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Thrust (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hip Thrust (Dambıl)",
+     "aliases": "kalça itiş, Hip Thrust (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "03ce3985-4f37-5b19-9570-ed49c1d06296",
+   "key": "hip_thrust_smith",
+   "muscle": "glutes",
+   "equipment": "smithMachine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Thrust (Smith Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hip Thrust (Smith Makinesi)",
+     "aliases": "kalça itiş, Hip Thrust (Smith Machine)"
+    }
+   }
+  },
+  {
+   "id": "beae171e-77ad-5703-8ec0-57a67d5683e6",
+   "key": "single_leg_hip_thrust",
+   "muscle": "glutes",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Single-Leg Hip Thrust",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Bacak Hip Thrust",
+     "aliases": "kalça itiş, Single-Leg Hip Thrust"
+    }
+   }
+  },
+  {
+   "id": "55c722d3-a923-5f71-972e-58a3d0d24fea",
+   "key": "glute_bridge_barbell",
+   "muscle": "glutes",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Glute Bridge (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kalça Köprüsü (Halter)",
+     "aliases": "glute bridge, Glute Bridge (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "ea788858-7eb7-52ef-9a45-8dc0d52569c5",
+   "key": "glute_kickback_machine",
+   "muscle": "glutes",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Glute Kickback (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Kalça Kickback (Makine)",
+     "aliases": "glute kickback, Glute Kickback (Machine)"
+    }
+   }
+  },
+  {
+   "id": "ca1a7282-7390-5941-a9c5-b04f920741b8",
+   "key": "pull_through_cable",
+   "muscle": "glutes",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Pull-Through (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pull-Through (Kablo)",
+     "aliases": "Pull-Through (Cable)"
+    }
+   }
+  },
+  {
+   "id": "249f1b04-1f13-5c15-90b3-eefb0a56b537",
+   "key": "reverse_hyperextension",
+   "muscle": "glutes",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Reverse Hyperextension",
+     "aliases": "reverse hyper"
+    },
+    "tr": {
+     "name": "Ters Hiperekstansiyon",
+     "aliases": "reverse hyper, Reverse Hyperextension"
+    }
+   }
+  },
+  {
+   "id": "05e46d68-0840-5f1b-b7af-1b2d154ad112",
+   "key": "sumo_squat_dumbbell",
+   "muscle": "glutes",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Sumo Squat (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Sumo Squat (Dambıl)",
+     "aliases": "çömelme, Sumo Squat (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "da201406-136b-5ab2-b764-55f9c32f242d",
+   "key": "hip_abduction_cable",
+   "muscle": "glutes",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Abduction (Cable)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Hip Abduction (Kablo)",
+     "aliases": "dış bacak, Hip Abduction (Cable)"
+    }
+   }
+  },
+  {
+   "id": "17d1bcc5-355b-5b03-8df1-185912a72735",
+   "key": "lateral_band_walk",
+   "muscle": "glutes",
+   "equipment": "band",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Lateral Band Walk",
+     "aliases": "monster walk"
+    },
+    "tr": {
+     "name": "Bantla Yan Yürüyüş",
+     "aliases": "band walk, Lateral Band Walk"
+    }
+   }
+  },
+  {
+   "id": "d269ec6f-5cc8-54c1-9da0-3db52d939e92",
+   "key": "clamshell",
+   "muscle": "glutes",
+   "equipment": "band",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Clamshell",
+     "aliases": null
+    },
+    "tr": {
+     "name": "İstiridye (Clamshell)",
+     "aliases": "clamshell, Clamshell"
+    }
+   }
+  },
+  {
+   "id": "232411cb-d8d9-5bb6-a486-90f07eb39709",
+   "key": "donkey_kick",
+   "muscle": "glutes",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Donkey Kick",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Donkey Kick",
+     "aliases": "eşek tekmesi, Donkey Kick"
+    }
+   }
+  },
+  {
+   "id": "c7a62270-2bed-564d-87d6-28a9f62b4f88",
+   "key": "fire_hydrant",
+   "muscle": "glutes",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Fire Hydrant",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Fire Hydrant",
+     "aliases": "Fire Hydrant"
+    }
+   }
+  },
+  {
+   "id": "07375847-7b10-5ecc-9120-99ee4c1f857f",
+   "key": "hip_adduction_cable",
+   "muscle": "adductors",
+   "equipment": "cable",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hip Adduction (Cable)",
+     "aliases": "inner thigh"
+    },
+    "tr": {
+     "name": "Hip Adduction (Kablo)",
+     "aliases": "iç bacak, Hip Adduction (Cable)"
+    }
+   }
+  },
+  {
+   "id": "8b516ea0-4ce5-50d0-8116-47b8e2e4f639",
+   "key": "cossack_squat",
+   "muscle": "adductors",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Cossack Squat",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Cossack Squat",
+     "aliases": "kazak squat, Cossack Squat"
+    }
+   }
+  },
+  {
+   "id": "04090ce7-f81a-5ebd-96c1-a8eac58cd756",
+   "key": "side_lunge_dumbbell",
+   "muscle": "adductors",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Side Lunge (Dumbbell)",
+     "aliases": "lateral lunge"
+    },
+    "tr": {
+     "name": "Yan Lunge (Dambıl)",
+     "aliases": "hamle, Side Lunge (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "02ebb98b-511f-55c7-9d7b-825acbd0c59d",
+   "key": "calf_raise_dumbbell",
+   "muscle": "calves",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Calf Raise (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Calf Raise (Dambıl)",
+     "aliases": "baldır, kalf, Calf Raise (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "5a2f17d2-cd05-5a91-a899-02908b3fa027",
+   "key": "calf_raise_bodyweight",
+   "muscle": "calves",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Calf Raise (Bodyweight)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Calf Raise (Vücut Ağırlığı)",
+     "aliases": "baldır, kalf, Calf Raise (Bodyweight)"
+    }
+   }
+  },
+  {
+   "id": "8a283639-0165-50e1-8d54-efef28613228",
+   "key": "single_leg_calf_raise",
+   "muscle": "calves",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Single-Leg Calf Raise",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tek Bacak Calf Raise",
+     "aliases": "baldır, kalf, Single-Leg Calf Raise"
+    }
+   }
+  },
+  {
+   "id": "55e1bda1-e8df-5270-a677-21808563f063",
+   "key": "donkey_calf_raise",
+   "muscle": "calves",
+   "equipment": "machine",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Donkey Calf Raise (Machine)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Donkey Calf Raise (Makine)",
+     "aliases": "baldır, kalf, Donkey Calf Raise (Machine)"
+    }
+   }
+  },
+  {
+   "id": "e25791c9-66ea-5418-a104-a94a53837d9d",
+   "key": "tibialis_raise",
+   "muscle": "calves",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Tibialis Raise",
+     "aliases": "shin"
+    },
+    "tr": {
+     "name": "Tibialis Kaldırma",
+     "aliases": "kaval kemiği, tibialis, Tibialis Raise"
+    }
+   }
+  },
+  {
+   "id": "4f6bb844-0f45-56b6-b8cd-c4b930ec89d0",
+   "key": "clean_and_jerk",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Clean and Jerk (Barbell)",
+     "aliases": "olympic lift"
+    },
+    "tr": {
+     "name": "Silkme (Halter)",
+     "aliases": "clean and jerk, olimpik, Clean and Jerk (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "ace70309-3674-5c6e-84d6-9210e3041b6e",
+   "key": "snatch",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Snatch (Barbell)",
+     "aliases": "olympic lift"
+    },
+    "tr": {
+     "name": "Koparma (Halter)",
+     "aliases": "snatch, olimpik, Snatch (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "9f306936-4fee-52fc-bbf8-99f0c2b77c13",
+   "key": "hang_clean",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Hang Clean (Barbell)",
+     "aliases": "olympic lift"
+    },
+    "tr": {
+     "name": "Hang Clean (Halter)",
+     "aliases": "olimpik, Hang Clean (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "564454b2-4b9a-5adb-84a3-155b891dac4e",
+   "key": "clean_and_press",
+   "muscle": "fullBody",
+   "equipment": "barbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Clean and Press (Barbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Clean and Press (Halter)",
+     "aliases": "Clean and Press (Barbell)"
+    }
+   }
+  },
+  {
+   "id": "b62a7f4f-421c-54b2-a521-099ddeb31618",
+   "key": "thruster_dumbbell",
+   "muscle": "fullBody",
+   "equipment": "dumbbell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Thruster (Dumbbell)",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Thruster (Dambıl)",
+     "aliases": "Thruster (Dumbbell)"
+    }
+   }
+  },
+  {
+   "id": "3159897c-c9b6-5ec0-9c37-d28030ee0ef3",
+   "key": "turkish_get_up",
+   "muscle": "fullBody",
+   "equipment": "kettlebell",
+   "tracking": "weightReps",
+   "names": {
+    "en": {
+     "name": "Turkish Get-Up (Kettlebell)",
+     "aliases": "tgu"
+    },
+    "tr": {
+     "name": "Türk Kalkışı (Kettlebell)",
+     "aliases": "turkish get up, Turkish Get-Up (Kettlebell)"
+    }
+   }
+  },
+  {
+   "id": "0977ccc6-1822-5a5c-a089-a2e895315c19",
+   "key": "wall_ball",
+   "muscle": "fullBody",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Wall Ball",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Duvara Top Atma",
+     "aliases": "wall ball, sağlık topu, Wall Ball"
+    }
+   }
+  },
+  {
+   "id": "f095aac8-287b-57a2-92c8-aae3da708794",
+   "key": "ball_slam",
+   "muscle": "fullBody",
+   "equipment": "other",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Ball Slam",
+     "aliases": "medicine ball slam"
+    },
+    "tr": {
+     "name": "Top Fırlatma (Slam)",
+     "aliases": "sağlık topu, Ball Slam"
+    }
+   }
+  },
+  {
+   "id": "c5ecf493-9deb-5473-8108-a24e2afd6457",
+   "key": "sled_push",
+   "muscle": "fullBody",
+   "equipment": "other",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Sled Push",
+     "aliases": "prowler"
+    },
+    "tr": {
+     "name": "Kızak İtme",
+     "aliases": "sled push, Sled Push"
+    }
+   }
+  },
+  {
+   "id": "b3522782-d0e5-5467-b1ef-2fafb327b4ad",
+   "key": "bear_crawl",
+   "muscle": "fullBody",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Bear Crawl",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ayı Yürüyüşü",
+     "aliases": "bear crawl, Bear Crawl"
+    }
+   }
+  },
+  {
+   "id": "809ab791-98a7-517b-968d-0567b5cef518",
+   "key": "yoga",
+   "muscle": "fullBody",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Yoga",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yoga",
+     "aliases": "Yoga"
+    }
+   }
+  },
+  {
+   "id": "bfca1e75-504d-51f9-985c-a425c395878a",
+   "key": "pilates",
+   "muscle": "fullBody",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Pilates",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Pilates",
+     "aliases": "Pilates"
+    }
+   }
+  },
+  {
+   "id": "d1caa6f3-80e4-55ca-8f4a-695e70703a8b",
+   "key": "stretching",
+   "muscle": "fullBody",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Stretching",
+     "aliases": "mobility, flexibility"
+    },
+    "tr": {
+     "name": "Esneme",
+     "aliases": "stretching, mobilite, Stretching"
+    }
+   }
+  },
+  {
+   "id": "ecdda3fd-bb58-5b67-a134-ccee6bdf5bde",
+   "key": "hiit",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Interval Training (HIIT)",
+     "aliases": "hiit"
+    },
+    "tr": {
+     "name": "Aralıklı Antrenman (HIIT)",
+     "aliases": "hiit, interval, Interval Training (HIIT)"
+    }
+   }
+  },
+  {
+   "id": "7b2ef345-0281-5da0-9a41-9f5edb7af063",
+   "key": "air_bike",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Air Bike",
+     "aliases": "assault bike, fan bike"
+    },
+    "tr": {
+     "name": "Air Bike",
+     "aliases": "assault bike, Air Bike"
+    }
+   }
+  },
+  {
+   "id": "f40f6737-551e-5214-912e-45ae0b6cf3d0",
+   "key": "ski_erg",
+   "muscle": "cardio",
+   "equipment": "machine",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Ski Erg",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Ski Erg",
+     "aliases": "Ski Erg"
+    }
+   }
+  },
+  {
+   "id": "060391bd-547e-5ae6-ad60-17e6722d6555",
+   "key": "battle_ropes",
+   "muscle": "cardio",
+   "equipment": "other",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Battle Ropes",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Savaş Halatı",
+     "aliases": "battle rope, Battle Ropes"
+    }
+   }
+  },
+  {
+   "id": "1c8f68de-d7d1-56df-aa9f-31e6d550ad2d",
+   "key": "jumping_jack",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "reps",
+   "names": {
+    "en": {
+     "name": "Jumping Jack",
+     "aliases": "star jump"
+    },
+    "tr": {
+     "name": "Jumping Jack",
+     "aliases": "zıpla aç kapa, Jumping Jack"
+    }
+   }
+  },
+  {
+   "id": "477fef99-afa4-59b5-a93d-d9ac5fa19523",
+   "key": "high_knees",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "High Knees",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Yüksek Diz",
+     "aliases": "high knees, High Knees"
+    }
+   }
+  },
+  {
+   "id": "81d6a84e-2aed-57c9-ba4d-b2fc0b121448",
+   "key": "hiking",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "distanceDuration",
+   "names": {
+    "en": {
+     "name": "Hiking",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Doğa Yürüyüşü",
+     "aliases": "trekking, Hiking"
+    }
+   }
+  },
+  {
+   "id": "23b0a147-1968-583f-ad2f-b4a21191ea5d",
+   "key": "boxing",
+   "muscle": "cardio",
+   "equipment": "other",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Boxing",
+     "aliases": "kickboxing, bag work"
+    },
+    "tr": {
+     "name": "Boks",
+     "aliases": "kick boks, kum torbası, Boxing"
+    }
+   }
+  },
+  {
+   "id": "dda86990-efc4-5f61-9cb9-85d2d471dcae",
+   "key": "dance",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Dance",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Dans",
+     "aliases": "Dance"
+    }
+   }
+  },
+  {
+   "id": "6399b450-8760-5925-bfd5-d2a43ae6756f",
+   "key": "football",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Football (Soccer)",
+     "aliases": "soccer"
+    },
+    "tr": {
+     "name": "Futbol",
+     "aliases": "halı saha, Football (Soccer)"
+    }
+   }
+  },
+  {
+   "id": "ccab50a0-ed68-5d8d-a302-c024428d85da",
+   "key": "basketball",
+   "muscle": "cardio",
+   "equipment": "none",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Basketball",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Basketbol",
+     "aliases": "Basketball"
+    }
+   }
+  },
+  {
+   "id": "d5b47cba-c5d8-5322-87d7-75f234be99d3",
+   "key": "tennis",
+   "muscle": "cardio",
+   "equipment": "other",
+   "tracking": "duration",
+   "names": {
+    "en": {
+     "name": "Tennis",
+     "aliases": null
+    },
+    "tr": {
+     "name": "Tenis",
+     "aliases": "Tennis"
+    }
+   }
+  }
+ ]
+}

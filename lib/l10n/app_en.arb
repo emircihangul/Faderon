@@ -1,7 +1,9 @@
 {
   "@@locale": "en",
   "appTitle": "Gym App",
-  "@appTitle": { "description": "Temporary app name until the final name is chosen" },
+  "@appTitle": {
+    "description": "Temporary app name until the final name is chosen"
+  },
   "tabToday": "Today",
   "tabWorkout": "Workout",
   "tabNutrition": "Nutrition",
@@ -13,5 +15,55 @@
   "languageSystem": "System",
   "units": "Units",
   "unitsMetric": "Metric (kg, cm)",
-  "unitsImperial": "Imperial (lb, in)"
+  "unitsImperial": "Imperial (lb, in)",
+  "exerciseLibrary": "Exercise library",
+  "exerciseLibrarySubtitle": "Browse exercises or add your own",
+  "searchExercises": "Search exercises",
+  "filterAll": "All",
+  "noExercisesFound": "No exercises found",
+  "newExercise": "New exercise",
+  "customExercise": "Custom exercise",
+  "exerciseName": "Exercise name",
+  "muscleGroup": "Muscle group",
+  "equipment": "Equipment",
+  "trackingType": "What to log",
+  "save": "Save",
+  "cancel": "Cancel",
+  "archive": "Archive",
+  "archiveExerciseQuestion": "Archive \"{name}\"? It stays in your past workouts.",
+  "@archiveExerciseQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "muscleChest": "Chest",
+  "muscleBack": "Back",
+  "muscleShoulders": "Shoulders",
+  "muscleBiceps": "Biceps",
+  "muscleTriceps": "Triceps",
+  "muscleForearms": "Forearms",
+  "muscleAbs": "Abs",
+  "muscleQuads": "Quads",
+  "muscleHamstrings": "Hamstrings",
+  "muscleGlutes": "Glutes",
+  "muscleAdductors": "Adductors",
+  "muscleCalves": "Calves",
+  "muscleFullBody": "Full body",
+  "muscleCardio": "Cardio",
+  "equipmentBarbell": "Barbell",
+  "equipmentDumbbell": "Dumbbell",
+  "equipmentMachine": "Machine",
+  "equipmentCable": "Cable",
+  "equipmentKettlebell": "Kettlebell",
+  "equipmentEzBar": "EZ bar",
+  "equipmentSmithMachine": "Smith machine",
+  "equipmentBand": "Resistance band",
+  "equipmentNone": "No equipment",
+  "equipmentOther": "Other",
+  "trackingWeightReps": "Weight × reps",
+  "trackingReps": "Reps (bodyweight)",
+  "trackingDuration": "Time",
+  "trackingDistanceDuration": "Distance + time"
 }

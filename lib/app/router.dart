@@ -7,6 +7,7 @@ import '../features/habits/presentation/habits_screen.dart';
 import '../features/nutrition/presentation/nutrition_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/today/presentation/today_screen.dart';
+import '../features/workout/presentation/exercise_library_screen.dart';
 import '../features/workout/presentation/workout_screen.dart';
 import 'app_shell.dart';
 
@@ -17,6 +18,7 @@ final _rootNavigatorKey = GlobalKey<NavigatorState>();
 abstract final class Routes {
   static const today = '/today';
   static const workout = '/workout';
+  static const exerciseLibrary = '/workout/exercises';
   static const nutrition = '/nutrition';
   static const body = '/body';
   static const habits = '/habits';
@@ -34,7 +36,19 @@ GoRouter router(Ref ref) {
         builder: (context, state, shell) => AppShell(shell: shell),
         branches: [
           _branch(Routes.today, const TodayScreen()),
-          _branch(Routes.workout, const WorkoutScreen()),
+          StatefulShellBranch(routes: [
+            GoRoute(
+              path: Routes.workout,
+              builder: (context, state) => const WorkoutScreen(),
+              routes: [
+                // Alt menü görünür kalsın diye sekmenin içinde.
+                GoRoute(
+                  path: 'exercises',
+                  builder: (context, state) => const ExerciseLibraryScreen(),
+                ),
+              ],
+            ),
+          ]),
           _branch(Routes.nutrition, const NutritionScreen()),
           _branch(Routes.body, const BodyScreen()),
           _branch(Routes.habits, const HabitsScreen()),
