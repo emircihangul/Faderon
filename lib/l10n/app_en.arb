@@ -69,5 +69,60 @@
   "trackingWeightReps": "Weight × reps",
   "trackingReps": "Reps (bodyweight)",
   "trackingDuration": "Time",
-  "trackingDistanceDuration": "Distance + time"
+  "trackingDistanceDuration": "Distance + time",
+  "startWorkout": "Start workout",
+  "continueWorkout": "Continue workout",
+  "workoutInProgress": "Workout in progress",
+  "finishWorkout": "Finish",
+  "finishWorkoutQuestion": "Finish this workout?",
+  "discardWorkoutQuestion": "You haven't logged any sets. Discard this workout?",
+  "discard": "Discard",
+  "addExercise": "Add exercise",
+  "logSet": "Log set",
+  "undo": "Undo",
+  "removeExercise": "Remove exercise",
+  "removeExerciseQuestion": "Remove \"{name}\" from this workout? Its sets will be deleted too.",
+  "@removeExerciseQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyWorkout": "Add an exercise to get started",
+  "lastTime": "Last time",
+  "firstTime": "First time",
+  "record": "Record",
+  "newRecord": "New record",
+  "reps": "Reps",
+  "repsWord": "reps",
+  "duration": "Time",
+  "distance": "Distance",
+  "rest": "Rest",
+  "restSkip": "Skip",
+  "restDone": "Rest over",
+  "nextUp": "Next",
+  "history": "History",
+  "noWorkoutsYet": "No workouts yet. Start your first one!",
+  "setsCount": "{count, plural, =1{1 set} other{{count} sets}}",
+  "@setsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exercisesCount": "{count, plural, =1{1 exercise} other{{count} exercises}}",
+  "@exercisesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteWorkout": "Delete workout",
+  "deleteWorkoutQuestion": "Delete this workout?",
+  "volume": "Volume",
+  "unitSec": "s",
+  "unitMin": "min"
 }

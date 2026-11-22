@@ -457,6 +457,210 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Distance + time'**
   String get trackingDistanceDuration;
+
+  /// No description provided for @startWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Start workout'**
+  String get startWorkout;
+
+  /// No description provided for @continueWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue workout'**
+  String get continueWorkout;
+
+  /// No description provided for @workoutInProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout in progress'**
+  String get workoutInProgress;
+
+  /// No description provided for @finishWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get finishWorkout;
+
+  /// No description provided for @finishWorkoutQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish this workout?'**
+  String get finishWorkoutQuestion;
+
+  /// No description provided for @discardWorkoutQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t logged any sets. Discard this workout?'**
+  String get discardWorkoutQuestion;
+
+  /// No description provided for @discard.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard'**
+  String get discard;
+
+  /// No description provided for @addExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Add exercise'**
+  String get addExercise;
+
+  /// No description provided for @logSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Log set'**
+  String get logSet;
+
+  /// No description provided for @undo.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get undo;
+
+  /// No description provided for @removeExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove exercise'**
+  String get removeExercise;
+
+  /// No description provided for @removeExerciseQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove \"{name}\" from this workout? Its sets will be deleted too.'**
+  String removeExerciseQuestion(String name);
+
+  /// No description provided for @emptyWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an exercise to get started'**
+  String get emptyWorkout;
+
+  /// No description provided for @lastTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Last time'**
+  String get lastTime;
+
+  /// No description provided for @firstTime.
+  ///
+  /// In en, this message translates to:
+  /// **'First time'**
+  String get firstTime;
+
+  /// No description provided for @record.
+  ///
+  /// In en, this message translates to:
+  /// **'Record'**
+  String get record;
+
+  /// No description provided for @newRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'New record'**
+  String get newRecord;
+
+  /// No description provided for @reps.
+  ///
+  /// In en, this message translates to:
+  /// **'Reps'**
+  String get reps;
+
+  /// No description provided for @repsWord.
+  ///
+  /// In en, this message translates to:
+  /// **'reps'**
+  String get repsWord;
+
+  /// No description provided for @duration.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get duration;
+
+  /// No description provided for @distance.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance'**
+  String get distance;
+
+  /// No description provided for @rest.
+  ///
+  /// In en, this message translates to:
+  /// **'Rest'**
+  String get rest;
+
+  /// No description provided for @restSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get restSkip;
+
+  /// No description provided for @restDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Rest over'**
+  String get restDone;
+
+  /// No description provided for @nextUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get nextUp;
+
+  /// No description provided for @history.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get history;
+
+  /// No description provided for @noWorkoutsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No workouts yet. Start your first one!'**
+  String get noWorkoutsYet;
+
+  /// No description provided for @setsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 set} other{{count} sets}}'**
+  String setsCount(int count);
+
+  /// No description provided for @exercisesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 exercise} other{{count} exercises}}'**
+  String exercisesCount(int count);
+
+  /// No description provided for @deleteWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete workout'**
+  String get deleteWorkout;
+
+  /// No description provided for @deleteWorkoutQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this workout?'**
+  String get deleteWorkoutQuestion;
+
+  /// No description provided for @volume.
+  ///
+  /// In en, this message translates to:
+  /// **'Volume'**
+  String get volume;
+
+  /// No description provided for @unitSec.
+  ///
+  /// In en, this message translates to:
+  /// **'s'**
+  String get unitSec;
+
+  /// No description provided for @unitMin.
+  ///
+  /// In en, this message translates to:
+  /// **'min'**
+  String get unitMin;
 }
 
 class _AppLocalizationsDelegate

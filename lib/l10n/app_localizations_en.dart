@@ -190,4 +190,125 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get trackingDistanceDuration => 'Distance + time';
+
+  @override
+  String get startWorkout => 'Start workout';
+
+  @override
+  String get continueWorkout => 'Continue workout';
+
+  @override
+  String get workoutInProgress => 'Workout in progress';
+
+  @override
+  String get finishWorkout => 'Finish';
+
+  @override
+  String get finishWorkoutQuestion => 'Finish this workout?';
+
+  @override
+  String get discardWorkoutQuestion =>
+      'You haven\'t logged any sets. Discard this workout?';
+
+  @override
+  String get discard => 'Discard';
+
+  @override
+  String get addExercise => 'Add exercise';
+
+  @override
+  String get logSet => 'Log set';
+
+  @override
+  String get undo => 'Undo';
+
+  @override
+  String get removeExercise => 'Remove exercise';
+
+  @override
+  String removeExerciseQuestion(String name) {
+    return 'Remove \"$name\" from this workout? Its sets will be deleted too.';
+  }
+
+  @override
+  String get emptyWorkout => 'Add an exercise to get started';
+
+  @override
+  String get lastTime => 'Last time';
+
+  @override
+  String get firstTime => 'First time';
+
+  @override
+  String get record => 'Record';
+
+  @override
+  String get newRecord => 'New record';
+
+  @override
+  String get reps => 'Reps';
+
+  @override
+  String get repsWord => 'reps';
+
+  @override
+  String get duration => 'Time';
+
+  @override
+  String get distance => 'Distance';
+
+  @override
+  String get rest => 'Rest';
+
+  @override
+  String get restSkip => 'Skip';
+
+  @override
+  String get restDone => 'Rest over';
+
+  @override
+  String get nextUp => 'Next';
+
+  @override
+  String get history => 'History';
+
+  @override
+  String get noWorkoutsYet => 'No workouts yet. Start your first one!';
+
+  @override
+  String setsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sets',
+      one: '1 set',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String exercisesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exercises',
+      one: '1 exercise',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get deleteWorkout => 'Delete workout';
+
+  @override
+  String get deleteWorkoutQuestion => 'Delete this workout?';
+
+  @override
+  String get volume => 'Volume';
+
+  @override
+  String get unitSec => 's';
+
+  @override
+  String get unitMin => 'min';
 }

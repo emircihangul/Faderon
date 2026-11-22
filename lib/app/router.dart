@@ -9,7 +9,9 @@ import '../features/nutrition/presentation/nutrition_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/today/presentation/today_screen.dart';
 import '../features/workout/presentation/exercise_library_screen.dart';
+import '../features/workout/presentation/workout_detail_screen.dart';
 import '../features/workout/presentation/workout_screen.dart';
+import '../features/workout/presentation/workout_session_screen.dart';
 import 'app_shell.dart';
 
 part 'router.g.dart';
@@ -20,6 +22,13 @@ abstract final class Routes {
   static const today = '/today';
   static const workout = '/workout';
   static const exerciseLibrary = '/workout/exercises';
+  static String workoutDetail(String id) => '/workout/history/$id';
+
+  /// Devam eden antrenman (tam ekran, alt menü yok).
+  static const workoutSession = '/session';
+
+  /// Antrenmana egzersiz seçme (kütüphane, seçim modu). Seçilen id ile döner.
+  static const pickExercise = '/pick-exercise';
   static const nutrition = '/nutrition';
   static const body = '/body';
   static const habits = '/habits';
@@ -50,6 +59,12 @@ GoRouter router(Ref ref) {
                   path: 'exercises',
                   builder: (context, state) => const ExerciseLibraryScreen(),
                 ),
+                GoRoute(
+                  path: 'history/:id',
+                  builder: (context, state) => WorkoutDetailScreen(
+                    workoutId: state.pathParameters['id']!,
+                  ),
+                ),
               ],
             ),
           ]),
@@ -63,6 +78,16 @@ GoRouter router(Ref ref) {
         path: Routes.settings,
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const SettingsScreen(),
+      ),
+      GoRoute(
+        path: Routes.workoutSession,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const WorkoutSessionScreen(),
+      ),
+      GoRoute(
+        path: Routes.pickExercise,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const ExerciseLibraryScreen(pickMode: true),
       ),
       GoRoute(
         path: Routes.konsolGallery,

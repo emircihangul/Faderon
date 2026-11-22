@@ -191,4 +191,113 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get trackingDistanceDuration => 'Mesafe + süre';
+
+  @override
+  String get startWorkout => 'Antrenman başlat';
+
+  @override
+  String get continueWorkout => 'Antrenmana devam et';
+
+  @override
+  String get workoutInProgress => 'Devam eden antrenman';
+
+  @override
+  String get finishWorkout => 'Bitir';
+
+  @override
+  String get finishWorkoutQuestion => 'Antrenman bitirilsin mi?';
+
+  @override
+  String get discardWorkoutQuestion =>
+      'Hiç set kaydetmedin. Bu antrenman silinsin mi?';
+
+  @override
+  String get discard => 'Sil';
+
+  @override
+  String get addExercise => 'Egzersiz ekle';
+
+  @override
+  String get logSet => 'Seti kaydet';
+
+  @override
+  String get undo => 'Geri al';
+
+  @override
+  String get removeExercise => 'Egzersizi çıkar';
+
+  @override
+  String removeExerciseQuestion(String name) {
+    return '\"$name\" bu antrenmandan çıkarılsın mı? Setleri de silinir.';
+  }
+
+  @override
+  String get emptyWorkout => 'Başlamak için bir egzersiz ekle';
+
+  @override
+  String get lastTime => 'Geçen sefer';
+
+  @override
+  String get firstTime => 'İlk kez';
+
+  @override
+  String get record => 'Rekor';
+
+  @override
+  String get newRecord => 'Yeni rekor';
+
+  @override
+  String get reps => 'Tekrar';
+
+  @override
+  String get repsWord => 'tekrar';
+
+  @override
+  String get duration => 'Süre';
+
+  @override
+  String get distance => 'Mesafe';
+
+  @override
+  String get rest => 'Dinlenme';
+
+  @override
+  String get restSkip => 'Atla';
+
+  @override
+  String get restDone => 'Dinlenme bitti';
+
+  @override
+  String get nextUp => 'Sıradaki';
+
+  @override
+  String get history => 'Geçmiş';
+
+  @override
+  String get noWorkoutsYet => 'Henüz antrenman yok. İlk antrenmanını başlat!';
+
+  @override
+  String setsCount(int count) {
+    return '$count set';
+  }
+
+  @override
+  String exercisesCount(int count) {
+    return '$count egzersiz';
+  }
+
+  @override
+  String get deleteWorkout => 'Antrenmanı sil';
+
+  @override
+  String get deleteWorkoutQuestion => 'Bu antrenman silinsin mi?';
+
+  @override
+  String get volume => 'Hacim';
+
+  @override
+  String get unitSec => 'sn';
+
+  @override
+  String get unitMin => 'dk';
 }
