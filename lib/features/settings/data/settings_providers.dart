@@ -1,0 +1,30 @@
+import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+import '../../../core/db/app_database.dart';
+import '../../../core/db/database_provider.dart';
+import '../../../core/utils/units.dart';
+import 'settings_repository.dart';
+
+part 'settings_providers.g.dart';
+
+@Riverpod(keepAlive: true)
+SettingsRepository settingsRepository(Ref ref) =>
+    SettingsRepository(ref.watch(appDatabaseProvider).settingsDao);
+
+/// Profil satırı; DB değişince otomatik güncellenir.
+@Riverpod(keepAlive: true)
+Stream<UserProfileRow> profile(Ref ref) =>
+    ref.watch(settingsRepositoryProvider).watchProfile();
+
+/// Seçili dil. null → telefonun dili.
+@riverpod
+Locale? appLocale(Ref ref) {
+  final code = ref.watch(profileProvider).value?.locale;
+  return code == null ? null : Locale(code);
+}
+
+@riverpod
+UnitSystem unitSystem(Ref ref) =>
+    ref.watch(profileProvider).value?.unitSystem ?? UnitSystem.metric;

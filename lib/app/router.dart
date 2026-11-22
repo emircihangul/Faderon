@@ -1,0 +1,55 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+
+import '../features/body/presentation/body_screen.dart';
+import '../features/habits/presentation/habits_screen.dart';
+import '../features/nutrition/presentation/nutrition_screen.dart';
+import '../features/settings/presentation/settings_screen.dart';
+import '../features/today/presentation/today_screen.dart';
+import '../features/workout/presentation/workout_screen.dart';
+import 'app_shell.dart';
+
+part 'router.g.dart';
+
+final _rootNavigatorKey = GlobalKey<NavigatorState>();
+
+abstract final class Routes {
+  static const today = '/today';
+  static const workout = '/workout';
+  static const nutrition = '/nutrition';
+  static const body = '/body';
+  static const habits = '/habits';
+  static const settings = '/settings';
+}
+
+@Riverpod(keepAlive: true)
+GoRouter router(Ref ref) {
+  return GoRouter(
+    navigatorKey: _rootNavigatorKey,
+    initialLocation: Routes.today,
+    routes: [
+      // 5 sekme; her sekme kendi gezinme geçmişini korur.
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, shell) => AppShell(shell: shell),
+        branches: [
+          _branch(Routes.today, const TodayScreen()),
+          _branch(Routes.workout, const WorkoutScreen()),
+          _branch(Routes.nutrition, const NutritionScreen()),
+          _branch(Routes.body, const BodyScreen()),
+          _branch(Routes.habits, const HabitsScreen()),
+        ],
+      ),
+      // Ayarlar alt menünün üstünde, tam ekran açılır.
+      GoRoute(
+        path: Routes.settings,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const SettingsScreen(),
+      ),
+    ],
+  );
+}
+
+StatefulShellBranch _branch(String path, Widget screen) => StatefulShellBranch(
+      routes: [GoRoute(path: path, builder: (context, state) => screen)],
+    );

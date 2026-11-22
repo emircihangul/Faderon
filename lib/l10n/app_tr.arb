@@ -1,0 +1,16 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Gym App",
+  "tabToday": "Bugün",
+  "tabWorkout": "Antrenman",
+  "tabNutrition": "Beslenme",
+  "tabBody": "Vücut",
+  "tabHabits": "Alışkanlıklar",
+  "settings": "Ayarlar",
+  "comingSoon": "Yakında",
+  "language": "Dil",
+  "languageSystem": "Sistem",
+  "units": "Birimler",
+  "unitsMetric": "Metrik (kg, cm)",
+  "unitsImperial": "İngiliz (lb, inç)"
+}
