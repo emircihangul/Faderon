@@ -106,6 +106,16 @@ class $UserProfileTable extends UserProfile
     type: DriftSqlType.string,
     requiredDuringInsert: false,
   );
+  @override
+  late final GeneratedColumnWithTypeConverter<ThemePreference, String>
+  themePreference = GeneratedColumn<String>(
+    'theme_preference',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: Constant(ThemePreference.system.name),
+  ).withConverter<ThemePreference>($UserProfileTable.$converterthemePreference);
   static const VerificationMeta _easyDayScaleMeta = const VerificationMeta(
     'easyDayScale',
   );
@@ -141,6 +151,7 @@ class $UserProfileTable extends UserProfile
     heightCm,
     unitSystem,
     locale,
+    themePreference,
     easyDayScale,
     easyDaysPerMonth,
   ];
@@ -269,6 +280,12 @@ class $UserProfileTable extends UserProfile
         DriftSqlType.string,
         data['${effectivePrefix}locale'],
       ),
+      themePreference: $UserProfileTable.$converterthemePreference.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.string,
+          data['${effectivePrefix}theme_preference'],
+        )!,
+      ),
       easyDayScale: attachedDatabase.typeMapping.read(
         DriftSqlType.double,
         data['${effectivePrefix}easy_day_scale'],
@@ -287,6 +304,10 @@ class $UserProfileTable extends UserProfile
 
   static JsonTypeConverter2<UnitSystem, String, String> $converterunitSystem =
       const EnumNameConverter<UnitSystem>(UnitSystem.values);
+  static JsonTypeConverter2<ThemePreference, String, String>
+  $converterthemePreference = const EnumNameConverter<ThemePreference>(
+    ThemePreference.values,
+  );
 }
 
 class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
@@ -299,6 +320,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
   final Value<double?> heightCm;
   final Value<UnitSystem> unitSystem;
   final Value<String?> locale;
+  final Value<ThemePreference> themePreference;
   final Value<double> easyDayScale;
   final Value<int> easyDaysPerMonth;
   final Value<int> rowid;
@@ -312,6 +334,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     this.heightCm = const Value.absent(),
     this.unitSystem = const Value.absent(),
     this.locale = const Value.absent(),
+    this.themePreference = const Value.absent(),
     this.easyDayScale = const Value.absent(),
     this.easyDaysPerMonth = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -326,6 +349,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     this.heightCm = const Value.absent(),
     this.unitSystem = const Value.absent(),
     this.locale = const Value.absent(),
+    this.themePreference = const Value.absent(),
     this.easyDayScale = const Value.absent(),
     this.easyDaysPerMonth = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -340,6 +364,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     Expression<double>? heightCm,
     Expression<String>? unitSystem,
     Expression<String>? locale,
+    Expression<String>? themePreference,
     Expression<double>? easyDayScale,
     Expression<int>? easyDaysPerMonth,
     Expression<int>? rowid,
@@ -354,6 +379,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
       if (heightCm != null) 'height_cm': heightCm,
       if (unitSystem != null) 'unit_system': unitSystem,
       if (locale != null) 'locale': locale,
+      if (themePreference != null) 'theme_preference': themePreference,
       if (easyDayScale != null) 'easy_day_scale': easyDayScale,
       if (easyDaysPerMonth != null) 'easy_days_per_month': easyDaysPerMonth,
       if (rowid != null) 'rowid': rowid,
@@ -370,6 +396,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     Value<double?>? heightCm,
     Value<UnitSystem>? unitSystem,
     Value<String?>? locale,
+    Value<ThemePreference>? themePreference,
     Value<double>? easyDayScale,
     Value<int>? easyDaysPerMonth,
     Value<int>? rowid,
@@ -384,6 +411,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
       heightCm: heightCm ?? this.heightCm,
       unitSystem: unitSystem ?? this.unitSystem,
       locale: locale ?? this.locale,
+      themePreference: themePreference ?? this.themePreference,
       easyDayScale: easyDayScale ?? this.easyDayScale,
       easyDaysPerMonth: easyDaysPerMonth ?? this.easyDaysPerMonth,
       rowid: rowid ?? this.rowid,
@@ -422,6 +450,13 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     if (locale.present) {
       map['locale'] = Variable<String>(locale.value);
     }
+    if (themePreference.present) {
+      map['theme_preference'] = Variable<String>(
+        $UserProfileTable.$converterthemePreference.toSql(
+          themePreference.value,
+        ),
+      );
+    }
     if (easyDayScale.present) {
       map['easy_day_scale'] = Variable<double>(easyDayScale.value);
     }
@@ -446,6 +481,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
           ..write('heightCm: $heightCm, ')
           ..write('unitSystem: $unitSystem, ')
           ..write('locale: $locale, ')
+          ..write('themePreference: $themePreference, ')
           ..write('easyDayScale: $easyDayScale, ')
           ..write('easyDaysPerMonth: $easyDaysPerMonth, ')
           ..write('rowid: $rowid')
@@ -4176,6 +4212,7 @@ typedef $$UserProfileTableCreateCompanionBuilder =
       Value<double?> heightCm,
       Value<UnitSystem> unitSystem,
       Value<String?> locale,
+      Value<ThemePreference> themePreference,
       Value<double> easyDayScale,
       Value<int> easyDaysPerMonth,
       Value<int> rowid,
@@ -4191,6 +4228,7 @@ typedef $$UserProfileTableUpdateCompanionBuilder =
       Value<double?> heightCm,
       Value<UnitSystem> unitSystem,
       Value<String?> locale,
+      Value<ThemePreference> themePreference,
       Value<double> easyDayScale,
       Value<int> easyDaysPerMonth,
       Value<int> rowid,
@@ -4249,6 +4287,12 @@ class $$UserProfileTableFilterComposer
   ColumnFilters<String> get locale => $composableBuilder(
     column: $table.locale,
     builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnWithTypeConverterFilters<ThemePreference, ThemePreference, String>
+  get themePreference => $composableBuilder(
+    column: $table.themePreference,
+    builder: (column) => ColumnWithTypeConverterFilters(column),
   );
 
   ColumnFilters<double> get easyDayScale => $composableBuilder(
@@ -4316,6 +4360,11 @@ class $$UserProfileTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get themePreference => $composableBuilder(
+    column: $table.themePreference,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<double> get easyDayScale => $composableBuilder(
     column: $table.easyDayScale,
     builder: (column) => ColumnOrderings(column),
@@ -4368,6 +4417,12 @@ class $$UserProfileTableAnnotationComposer
   GeneratedColumn<String> get locale =>
       $composableBuilder(column: $table.locale, builder: (column) => column);
 
+  GeneratedColumnWithTypeConverter<ThemePreference, String>
+  get themePreference => $composableBuilder(
+    column: $table.themePreference,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<double> get easyDayScale => $composableBuilder(
     column: $table.easyDayScale,
     builder: (column) => column,
@@ -4419,6 +4474,7 @@ class $$UserProfileTableTableManager
                 Value<double?> heightCm = const Value.absent(),
                 Value<UnitSystem> unitSystem = const Value.absent(),
                 Value<String?> locale = const Value.absent(),
+                Value<ThemePreference> themePreference = const Value.absent(),
                 Value<double> easyDayScale = const Value.absent(),
                 Value<int> easyDaysPerMonth = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -4432,6 +4488,7 @@ class $$UserProfileTableTableManager
                 heightCm: heightCm,
                 unitSystem: unitSystem,
                 locale: locale,
+                themePreference: themePreference,
                 easyDayScale: easyDayScale,
                 easyDaysPerMonth: easyDaysPerMonth,
                 rowid: rowid,
@@ -4447,6 +4504,7 @@ class $$UserProfileTableTableManager
                 Value<double?> heightCm = const Value.absent(),
                 Value<UnitSystem> unitSystem = const Value.absent(),
                 Value<String?> locale = const Value.absent(),
+                Value<ThemePreference> themePreference = const Value.absent(),
                 Value<double> easyDayScale = const Value.absent(),
                 Value<int> easyDaysPerMonth = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -4460,6 +4518,7 @@ class $$UserProfileTableTableManager
                 heightCm: heightCm,
                 unitSystem: unitSystem,
                 locale: locale,
+                themePreference: themePreference,
                 easyDayScale: easyDayScale,
                 easyDaysPerMonth: easyDaysPerMonth,
                 rowid: rowid,

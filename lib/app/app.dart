@@ -14,8 +14,10 @@ class App extends ConsumerWidget {
     return MaterialApp.router(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light(),
-      darkTheme: AppTheme.dark(),
+      theme: AppTheme.light,
+      darkTheme: AppTheme.dark,
+      // Sistem / Açık / Koyu — Ayarlar'dan.
+      themeMode: ref.watch(appThemeModeProvider),
       routerConfig: ref.watch(routerProvider),
       // null → telefonun dili; ayarlardan seçilirse o dil.
       locale: ref.watch(appLocaleProvider),

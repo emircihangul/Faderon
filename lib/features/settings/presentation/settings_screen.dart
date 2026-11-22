@@ -1,6 +1,10 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../app/router.dart';
+import '../../../core/db/enums.dart';
 import '../../../core/utils/units.dart';
 import '../../../l10n/app_localizations.dart';
 import '../data/settings_providers.dart';
@@ -51,6 +55,31 @@ class SettingsScreen extends ConsumerWidget {
               selected: {p.unitSystem},
               onSelectionChanged: (s) => repo.setUnitSystem(s.first),
             ),
+            const SizedBox(height: 24),
+            Text(l10n.theme, style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 8),
+            SegmentedButton<ThemePreference>(
+              segments: [
+                ButtonSegment(
+                    value: ThemePreference.system,
+                    label: Text(l10n.themeSystem)),
+                ButtonSegment(
+                    value: ThemePreference.light, label: Text(l10n.themeLight)),
+                ButtonSegment(
+                    value: ThemePreference.dark, label: Text(l10n.themeDark)),
+              ],
+              selected: {p.themePreference},
+              onSelectionChanged: (s) => repo.setThemePreference(s.first),
+            ),
+            if (kDebugMode) ...[
+              const SizedBox(height: 24),
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.tune),
+                title: const Text('Konsol bileşenleri (geliştirici)'),
+                onTap: () => context.push(Routes.konsolGallery),
+              ),
+            ],
           ],
         ),
       ),

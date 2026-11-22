@@ -2,6 +2,7 @@ import 'package:drift/drift.dart';
 
 import '../../../core/db/app_database.dart';
 import '../../../core/db/daos/settings_dao.dart';
+import '../../../core/db/enums.dart';
 import '../../../core/utils/units.dart';
 
 class SettingsRepository {
@@ -17,4 +18,7 @@ class SettingsRepository {
 
   Future<void> setUnitSystem(UnitSystem system) =>
       _dao.updateProfile(UserProfileCompanion(unitSystem: Value(system)));
+
+  Future<void> setThemePreference(ThemePreference pref) =>
+      _dao.updateProfile(UserProfileCompanion(themePreference: Value(pref)));
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../core/widgets/konsol/konsol_gallery_screen.dart';
 import '../features/body/presentation/body_screen.dart';
 import '../features/habits/presentation/habits_screen.dart';
 import '../features/nutrition/presentation/nutrition_screen.dart';
@@ -23,6 +24,9 @@ abstract final class Routes {
   static const body = '/body';
   static const habits = '/habits';
   static const settings = '/settings';
+
+  /// Geliştirici: Konsol bileşen galerisi (sadece debug).
+  static const konsolGallery = '/dev/konsol';
 }
 
 @Riverpod(keepAlive: true)
@@ -59,6 +63,11 @@ GoRouter router(Ref ref) {
         path: Routes.settings,
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const SettingsScreen(),
+      ),
+      GoRoute(
+        path: Routes.konsolGallery,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const KonsolGalleryScreen(),
       ),
     ],
   );

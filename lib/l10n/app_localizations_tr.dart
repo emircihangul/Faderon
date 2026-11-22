@@ -49,6 +49,18 @@ class AppLocalizationsTr extends AppLocalizations {
   String get unitsImperial => 'İngiliz (lb, inç)';
 
   @override
+  String get theme => 'Tema';
+
+  @override
+  String get themeSystem => 'Sistem';
+
+  @override
+  String get themeLight => 'Açık';
+
+  @override
+  String get themeDark => 'Koyu';
+
+  @override
   String get exerciseLibrary => 'Egzersiz kütüphanesi';
 
   @override

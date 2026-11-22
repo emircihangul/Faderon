@@ -38,7 +38,7 @@ class AppDatabase extends _$AppDatabase {
 
   /// Her şema değişikliğinde 1 artır ve migration'a adım ekle.
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -56,6 +56,10 @@ class AppDatabase extends _$AppDatabase {
             await m.createTable(workoutExercises);
             await m.createTable(workoutSets);
             await m.createTable(seedVersions);
+          }
+          if (from < 3) {
+            // v3: tema tercihi
+            await m.addColumn(userProfile, userProfile.themePreference);
           }
         },
         beforeOpen: (details) async {

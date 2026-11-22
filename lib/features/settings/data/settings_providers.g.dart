@@ -187,3 +187,49 @@ final class UnitSystemProvider
 }
 
 String _$unitSystemHash() => r'8f01ca6eafe34b4d91657118d17833ab12982863';
+
+/// Seçili tema. Profil yüklenene kadar telefonun ayarı.
+
+@ProviderFor(appThemeMode)
+final appThemeModeProvider = AppThemeModeProvider._();
+
+/// Seçili tema. Profil yüklenene kadar telefonun ayarı.
+
+final class AppThemeModeProvider
+    extends $FunctionalProvider<ThemeMode, ThemeMode, ThemeMode>
+    with $Provider<ThemeMode> {
+  /// Seçili tema. Profil yüklenene kadar telefonun ayarı.
+  AppThemeModeProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'appThemeModeProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$appThemeModeHash();
+
+  @$internal
+  @override
+  $ProviderElement<ThemeMode> $createElement($ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  ThemeMode create(Ref ref) {
+    return appThemeMode(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(ThemeMode value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<ThemeMode>(value),
+    );
+  }
+}
+
+String _$appThemeModeHash() => r'9734cd6a641602bdda91591c9f73d7aedde97a17';

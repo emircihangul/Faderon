@@ -18,6 +18,10 @@ class UserProfile extends Table with SyncColumns {
 
   /// null → telefonun dili kullanılır. Aksi halde 'tr' / 'en'.
   TextColumn get locale => text().nullable()();
+
+  /// v3: tema tercihi. Varsayılan: telefonun ayarı.
+  TextColumn get themePreference => textEnum<ThemePreference>()
+      .withDefault(Constant(ThemePreference.system.name))();
   RealColumn get easyDayScale => real().withDefault(const Constant(0.5))();
   IntColumn get easyDaysPerMonth => integer().withDefault(const Constant(4))();
 
@@ -35,6 +39,7 @@ class UserProfileRow {
   final double? heightCm;
   final UnitSystem unitSystem;
   final String? locale;
+  final ThemePreference themePreference;
   final double easyDayScale;
   final int easyDaysPerMonth;
 
@@ -48,6 +53,7 @@ class UserProfileRow {
     this.heightCm,
     required this.unitSystem,
     this.locale,
+    required this.themePreference,
     required this.easyDayScale,
     required this.easyDaysPerMonth,
   });

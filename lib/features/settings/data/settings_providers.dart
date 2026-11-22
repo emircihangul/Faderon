@@ -1,9 +1,10 @@
+import 'package:flutter/material.dart' show ThemeMode;
 import 'package:flutter/widgets.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../../core/db/app_database.dart';
 import '../../../core/db/database_provider.dart';
+import '../../../core/db/enums.dart';
 import '../../../core/utils/units.dart';
 import 'settings_repository.dart';
 
@@ -28,3 +29,12 @@ Locale? appLocale(Ref ref) {
 @riverpod
 UnitSystem unitSystem(Ref ref) =>
     ref.watch(profileProvider).value?.unitSystem ?? UnitSystem.metric;
+
+/// Seçili tema. Profil yüklenene kadar telefonun ayarı.
+@riverpod
+ThemeMode appThemeMode(Ref ref) =>
+    switch (ref.watch(profileProvider).value?.themePreference) {
+      ThemePreference.light => ThemeMode.light,
+      ThemePreference.dark => ThemeMode.dark,
+      ThemePreference.system || null => ThemeMode.system,
+    };

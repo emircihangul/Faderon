@@ -1,6 +1,6 @@
-/// Veritabanında metin olarak saklanan enum'lar (textEnum).
-/// Not: Değerlerin adlarını değiştirme — DB'de ad olarak duruyorlar.
-/// Yeni değer eklemek sorun değil.
+// Veritabanında metin olarak saklanan enum'lar (textEnum).
+// Not: Değerlerin adlarını değiştirme — DB'de ad olarak duruyorlar.
+// Yeni değer eklemek sorun değil.
 
 enum GoalType {
   calories,
@@ -15,6 +15,9 @@ enum GoalType {
 
 /// Hedefin geçerli olduğu gün türü (antrenman gününe göre beslenme için).
 enum DayType { all, training, rest }
+
+/// Tema tercihi (Ayarlar). system → telefonun açık/koyu ayarı.
+enum ThemePreference { system, light, dark }
 
 // ---------- Antrenman ----------
 
