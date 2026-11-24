@@ -1,0 +1,906 @@
+{
+ "version": 1,
+ "lang": "tr",
+ "items": [
+  {
+   "id": "q001",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bugünkü set, geçen haftaki senden bir adım önde olmanın yolu."
+  },
+  {
+   "id": "q002",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Ağırlık değişmese de form daha temizse, yine ilerlemişsin."
+  },
+  {
+   "id": "q003",
+   "tone": "push",
+   "topic": "training",
+   "text": "Isınmayı atlama; bugünkü en iyi setin ona yaslanıyor."
+  },
+  {
+   "id": "q004",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bir tekrar daha. Sonrakini sonra düşünürüz."
+  },
+  {
+   "id": "q005",
+   "tone": "push",
+   "topic": "training",
+   "text": "Antrenmanın en zor kısmı genelde başlamadan önceki beş dakikadır."
+  },
+  {
+   "id": "q006",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bar seni beklemiyor ama sen geldiğinde hep orada."
+  },
+  {
+   "id": "q007",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Güç bir günde gelmez; her gün biraz birikir."
+  },
+  {
+   "id": "q008",
+   "tone": "push",
+   "topic": "training",
+   "text": "Geçen seferki rakamlar ekranda. Bugün onlarla yarış."
+  },
+  {
+   "id": "q009",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "İyi bir antrenman kusursuz olmak zorunda değil, yapılmış olmak zorunda."
+  },
+  {
+   "id": "q010",
+   "tone": "push",
+   "topic": "training",
+   "text": "Kısa bir antrenman, hiç yapılmamış uzun bir antrenmandan iyidir."
+  },
+  {
+   "id": "q011",
+   "tone": "neutral",
+   "topic": "rest",
+   "text": "Dinlenme günü de programın parçası. Kaslar toparlanırken güçlenir."
+  },
+  {
+   "id": "q012",
+   "tone": "push",
+   "topic": "training",
+   "text": "Rekor bir gün gelir; sen sadece o güne hazır ol."
+  },
+  {
+   "id": "q013",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bugün ağır gelen set, birkaç ay sonra ısınma setin olacak."
+  },
+  {
+   "id": "q014",
+   "tone": "push",
+   "topic": "training",
+   "text": "Tekniği koru, ağırlık zaten arkasından gelir."
+  },
+  {
+   "id": "q015",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Program yazmak kolay, uygulamak işin kendisi."
+  },
+  {
+   "id": "q016",
+   "tone": "push",
+   "topic": "training",
+   "text": "Kendini zorla ama kendini sakatlama. Arada büyük fark var."
+  },
+  {
+   "id": "q017",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Ter sadece su; asıl iz kayıtlarında kalır."
+  },
+  {
+   "id": "q018",
+   "tone": "push",
+   "topic": "training",
+   "text": "Kulaklığı tak, gerisini sete bırak."
+  },
+  {
+   "id": "q019",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Kas, yaptığın tekrarları unutmaz."
+  },
+  {
+   "id": "q020",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bugün başlarsan, yarın yeniden ilk gün olmaz."
+  },
+  {
+   "id": "q021",
+   "tone": "push",
+   "topic": "training",
+   "text": "Kontrollü inen bir tekrar, aceleyle yapılmış üç tekrardan çok şey öğretir."
+  },
+  {
+   "id": "q022",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Salondaki herkes bir zamanlar boş barla başladı."
+  },
+  {
+   "id": "q023",
+   "tone": "push",
+   "topic": "training",
+   "text": "Son set her zaman en dürüst settir."
+  },
+  {
+   "id": "q024",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Asıl hedef daha iyi hareket etmek. Plakadaki rakam bunun sonucu."
+  },
+  {
+   "id": "q025",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Merdiven de bir spor aleti sayılır."
+  },
+  {
+   "id": "q026",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "Yürüyüş küçümsenecek bir egzersiz değil; sürdürmesi en kolay olanlardan biri."
+  },
+  {
+   "id": "q027",
+   "tone": "push",
+   "topic": "movement",
+   "text": "On dakika bile sayılır. Başla, gerisi çoğu zaman kendiliğinden gelir."
+  },
+  {
+   "id": "q028",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "Bütün gün oturduysan, kısa bir tur için tam zamanı."
+  },
+  {
+   "id": "q029",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Nefesin hızlansın ki kafan yavaşlayabilsin."
+  },
+  {
+   "id": "q030",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "Hareket bir ceza değil; vücuduna verdiğin bir fırsat."
+  },
+  {
+   "id": "q031",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Yemek yakıttır, suçluluk sebebi değil."
+  },
+  {
+   "id": "q032",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Tabağına bir renk daha ekle. Hepsi bu."
+  },
+  {
+   "id": "q033",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Protein hedefi bir anda değil, öğün öğün dolar."
+  },
+  {
+   "id": "q034",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "Bir öğün planı bozmaz. Sonraki öğün yeni bir fırsat."
+  },
+  {
+   "id": "q035",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Kaydetmek yargılamak değil; sadece ne olduğunu görmek."
+  },
+  {
+   "id": "q036",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Hazırlık beslenmenin yarısıdır: yarının öğününü bugünden düşün."
+  },
+  {
+   "id": "q037",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Yavaş ye; tadını çıkarmak da iyi beslenmenin parçası."
+  },
+  {
+   "id": "q038",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Antrenman salonda biter, gelişim mutfakta devam eder."
+  },
+  {
+   "id": "q039",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "Kusursuz beslenme yok; dengeli bir hafta var."
+  },
+  {
+   "id": "q040",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Ev yemeğini küçümseme: bir kase mercimek çorbası da sporcu yemeğidir."
+  },
+  {
+   "id": "q041",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Atıştırmalığının da bir planı olursa açlık seni hazırlıksız yakalamaz."
+  },
+  {
+   "id": "q042",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Günün ilk öğünü tonu belirler; aceleye getirme."
+  },
+  {
+   "id": "q043",
+   "tone": "push",
+   "topic": "water",
+   "text": "Bir bardak su, hemen şimdi. Gerisini sonra konuşuruz."
+  },
+  {
+   "id": "q044",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Su şişen gözünün önünde olsun; elin kendiliğinden uzanır."
+  },
+  {
+   "id": "q045",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Yorgunluk bazen sadece susuzluğun kılık değiştirmiş hâlidir."
+  },
+  {
+   "id": "q046",
+   "tone": "push",
+   "topic": "water",
+   "text": "Su hedefi küçük yudumlarla büyür."
+  },
+  {
+   "id": "q047",
+   "tone": "gentle",
+   "topic": "water",
+   "text": "Bugün başka hiçbir şey yapmasan da su içmek iyi bir başlangıç."
+  },
+  {
+   "id": "q048",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Uyku tembellik değil; antrenmanın görünmeyen yarısı."
+  },
+  {
+   "id": "q049",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Bu gece erken yatmak, yarınki setlere yapılmış bir yatırım."
+  },
+  {
+   "id": "q050",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "Yorgunsan dinlen. Vücudun sana bir şey söylüyor."
+  },
+  {
+   "id": "q051",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Ekranı yarım saat erken bırak; uyku seni daha çabuk bulsun."
+  },
+  {
+   "id": "q052",
+   "tone": "push",
+   "topic": "sleep",
+   "text": "İyi bir uyku, takviye dolabındaki hiçbir şeyin yapamadığını yapar."
+  },
+  {
+   "id": "q053",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Her gece aynı saatte yatmak, vücuduna verebileceğin en basit söz."
+  },
+  {
+   "id": "q054",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Seri böyle uzar: bugün de bir işaret."
+  },
+  {
+   "id": "q055",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Motivasyon gelip gider; alışkanlık kalır."
+  },
+  {
+   "id": "q056",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Küçük adımlar sıkıcı görünür, ta ki toplamına bakana kadar."
+  },
+  {
+   "id": "q057",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Bir günü kaçırmak alışkanlığı silmez. Yarın kaldığın yerden devam."
+  },
+  {
+   "id": "q058",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Bir gün kaçabilir; ikincisine izin verme."
+  },
+  {
+   "id": "q059",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Disiplin, canın istemediği günlerde de aynı şeyi yapabilmektir."
+  },
+  {
+   "id": "q060",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Alışkanlıklar küçük başlar. Gülünecek kadar küçük olsa da olur."
+  },
+  {
+   "id": "q061",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Bugünün listesi kısa. Hepsini işaretleyebilirsin."
+  },
+  {
+   "id": "q062",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Bir alışkanlığı kolaylaştırmanın yolu, başlamayı kolaylaştırmaktır."
+  },
+  {
+   "id": "q063",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Aynı saat, aynı yer, aynı ilk adım. Gerisi zamanla otomatikleşir."
+  },
+  {
+   "id": "q064",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Kendine verdiğin sözü tutmak, en iyi özgüven antrenmanıdır."
+  },
+  {
+   "id": "q065",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Gelişim düz bir çizgi değil; zikzaklar da yolun parçası."
+  },
+  {
+   "id": "q066",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Her işaret küçük ama dolu bir takvim büyük bir hikâye anlatır."
+  },
+  {
+   "id": "q067",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Bahane de bir alışkanlık. Bugün diğerini seç."
+  },
+  {
+   "id": "q068",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Yarın daha kolay olmayacak ama sen daha hazır olabilirsin."
+  },
+  {
+   "id": "q069",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Biraz zorlandığın yer, büyüdüğün yerdir."
+  },
+  {
+   "id": "q070",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Başlamak için hazır hissetmeyi bekleme; başlayınca hazır hissedersin."
+  },
+  {
+   "id": "q071",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Yarıştığın tek kişi, kayıtlarındaki geçmiş hâlin."
+  },
+  {
+   "id": "q072",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Ayakkabılarını giydin mi? İşin yarısı bitti."
+  },
+  {
+   "id": "q073",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Sabır da bir kas; kullandıkça güçlenir."
+  },
+  {
+   "id": "q074",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Sonuçlar sessizce gelir. Gürültüyü bırak, işini yap."
+  },
+  {
+   "id": "q075",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Herkesin bir başlangıç noktası var. Seninki tam burası ve bu gayet iyi."
+  },
+  {
+   "id": "q076",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Bugün yorgun olabilirsin. Yine de küçük bir şey yapabilirsin."
+  },
+  {
+   "id": "q077",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Gelişimi görmek zaman alır; hissetmek çoğu zaman daha erken gelir."
+  },
+  {
+   "id": "q078",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Plan hazır, uygulama elinde. Aç ve başla."
+  },
+  {
+   "id": "q079",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Kusursuz gün gelmeyebilir. Sıradan bir gün de yeter."
+  },
+  {
+   "id": "q080",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Kendini şaşırt: bugün bir tekrar fazla, bir bardak fazla."
+  },
+  {
+   "id": "q081",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Sağlıklı yaşam bir yarış değil, bir rutin."
+  },
+  {
+   "id": "q082",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Bugünü kazan. Yarın ayrı bir maç."
+  },
+  {
+   "id": "q083",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Kendine iyi bakmak bencillik değil, bakımdır."
+  },
+  {
+   "id": "q084",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Saatler nasılsa geçecek. Bir kısmı senin için çalışsın."
+  },
+  {
+   "id": "q085",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Vücudun her gün seninle; ona iyi bir ev arkadaşı ol."
+  },
+  {
+   "id": "q086",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "Tartı tek bir rakam söyler; enerjin, gücün ve uykun hikâyenin geri kalanını anlatır."
+  },
+  {
+   "id": "q087",
+   "tone": "gentle",
+   "topic": "body",
+   "text": "Kilo gün içinde oynar. Tek bir günün rakamı haftanın gidişatını değiştirmez."
+  },
+  {
+   "id": "q088",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "Ölçü almak bir sınav değil, bir yol haritası."
+  },
+  {
+   "id": "q089",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "Aynada fark etmediğin değişimi kayıtların fark eder."
+  },
+  {
+   "id": "q090",
+   "tone": "gentle",
+   "topic": "body",
+   "text": "Vücudunu sadece görüntüsü için değil, yapabildikleri için de takdir et."
+  },
+  {
+   "id": "q091",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bugün zor bir gün. Hedefleri küçültmek pes etmek değil."
+  },
+  {
+   "id": "q092",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Az da olsa yaptın. Bu sayılır."
+  },
+  {
+   "id": "q093",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bazı günler sadece günü bitirmek bile başarıdır."
+  },
+  {
+   "id": "q094",
+   "tone": "gentle",
+   "topic": "rest",
+   "text": "Dinlenmek de bir seçim ve bugün doğru seçim olabilir."
+  },
+  {
+   "id": "q095",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Kendinle, bir arkadaşınla konuştuğun gibi konuş."
+  },
+  {
+   "id": "q096",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Yavaşlamak durmak demek değil."
+  },
+  {
+   "id": "q097",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Serin güvende. Bugün sadece nefes al."
+  },
+  {
+   "id": "q098",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Yarın yeni bir sayfa. Bugün olduğu gibi kalsın."
+  },
+  {
+   "id": "q099",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "Erken yat, kendine iyi davran. Gerisi bekleyebilir."
+  },
+  {
+   "id": "q100",
+   "tone": "gentle",
+   "topic": "movement",
+   "text": "Beş dakikalık bir yürüyüş bile kafanı toparlayabilir."
+  },
+  {
+   "id": "q101",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Kusursuz olmak zorunda değilsin. Burada olman yeter."
+  },
+  {
+   "id": "q102",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Zor günler de geçer. Alışkanlıkların seni bekliyor olacak."
+  },
+  {
+   "id": "q103",
+   "tone": "gentle",
+   "topic": "water",
+   "text": "Bugünkü hedefin basit: biraz su iç, biraz dinlen."
+  },
+  {
+   "id": "q104",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bu bir geri adım değil, bir nefes molası."
+  },
+  {
+   "id": "q105",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bugün kendine yüklenme. Uzun bir yolun sadece bir günü bu."
+  },
+  {
+   "id": "q106",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "Bugün sıcak bir çorba ve erken bir uyku en iyi plan olabilir."
+  },
+  {
+   "id": "q107",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Yaptıklarını say, yapmadıklarını değil."
+  },
+  {
+   "id": "q108",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Herkesin enerjisi inip çıkar. Bugün düşükse sorun değil."
+  },
+  {
+   "id": "q109",
+   "tone": "gentle",
+   "topic": "rest",
+   "text": "Toparlanmak da ilerlemenin bir parçası."
+  },
+  {
+   "id": "q110",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Az yapmak hiç yapmamaktan iyidir; bugün hiç yapamamak da dünyanın sonu değil."
+  },
+  {
+   "id": "q111",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Tek bir alışkanlık seç; bugün sadece onu yap."
+  },
+  {
+   "id": "q112",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Kendine karşı sabırlı ol; değişim acele etmez."
+  },
+  {
+   "id": "q113",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bugün dünü telafi etmeye çalışma. Sadece bugünü yaşa."
+  },
+  {
+   "id": "q114",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Bir duraklama, hikâyenin sonu değildir."
+  },
+  {
+   "id": "q115",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "Az uyuduğun bir geceden sonra hafif bir gün geçirmek akıllıca."
+  },
+  {
+   "id": "q116",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Zorlandığını kabul etmek de güç ister."
+  },
+  {
+   "id": "q117",
+   "tone": "gentle",
+   "topic": "movement",
+   "text": "Bugün biraz esnemek yeter. Vücudun teşekkür edecek."
+  },
+  {
+   "id": "q118",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Kendine bir mola ver; bu uygulama hiçbir yere kaçmıyor."
+  },
+  {
+   "id": "q119",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Sen bir tablo değilsin; rakamlar bugün biraz beklesin."
+  },
+  {
+   "id": "q120",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Kendini iyi hissetmediğin günlerde de değerin aynı."
+  },
+  {
+   "id": "q121",
+   "tone": "push",
+   "topic": "training",
+   "text": "Geçen haftanın rekoru, bu haftanın hedefi."
+  },
+  {
+   "id": "q122",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Dinlenme süresine uy; setler arasında timer senin antrenörün."
+  },
+  {
+   "id": "q123",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bacak gününü atlamak yok. Bugün olsa bile."
+  },
+  {
+   "id": "q124",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Isınma, sakatlığa karşı en ucuz sigortadır."
+  },
+  {
+   "id": "q125",
+   "tone": "push",
+   "topic": "training",
+   "text": "Kendi rekorunu kırmanın hissi başka hiçbir şeye benzemez. Bugün dene."
+  },
+  {
+   "id": "q126",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Ağır kaldırmak cesaret ister, doğru kaldırmak akıl."
+  },
+  {
+   "id": "q127",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Bugün biraz terlemek, bu gece daha iyi uyumak demek."
+  },
+  {
+   "id": "q128",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Su, protein, sebze. Üçünü de tutturduysan gün iyi geçmiş demektir."
+  },
+  {
+   "id": "q129",
+   "tone": "push",
+   "topic": "water",
+   "text": "Antrenmandan önce bir bardak, sonra bir bardak. Bu kadar basit."
+  },
+  {
+   "id": "q130",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Kafeine öğleden sonra izin ver; uykun sana minnettar kalır."
+  },
+  {
+   "id": "q131",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Bugün listenin tamamını işaretlersen yarın daha kolay başlar."
+  },
+  {
+   "id": "q132",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Her gün sıfırdan karar vermek yorar; alışkanlık bu yükü senin yerine taşır."
+  },
+  {
+   "id": "q133",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Kayıt tutmak, kendi hikâyeni yazmaktır."
+  },
+  {
+   "id": "q134",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Ekranda kaydırarak geçecek beş dakikayı bir sete çevir."
+  },
+  {
+   "id": "q135",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Hedef büyük olabilir; bugünkü adım küçük olsun."
+  },
+  {
+   "id": "q136",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Kimse görmese de yap. Asıl fark orada oluşur."
+  },
+  {
+   "id": "q137",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Sağlık bir varış noktası değil; her gün verilen küçük kararlar."
+  },
+  {
+   "id": "q138",
+   "tone": "push",
+   "topic": "training",
+   "text": "Bugün yeni bir egzersiz dene; vücudun yeniliği sever."
+  },
+  {
+   "id": "q139",
+   "tone": "neutral",
+   "topic": "rest",
+   "text": "Yorgunlukla ağrıyı ayır: yorgunluk normal, keskin ağrı dur demektir."
+  },
+  {
+   "id": "q140",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Bir ay sonraki sen, bugünkü kayda bakıp gülümseyecek."
+  },
+  {
+   "id": "q141",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Markete tok karnına ve bir listeyle git."
+  },
+  {
+   "id": "q142",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Protein sadece et değil: yoğurt, yumurta ve baklagiller de takımda."
+  },
+  {
+   "id": "q143",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Antrenmandan sonra yemeği unutma; toparlanma orada başlar."
+  },
+  {
+   "id": "q144",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Çay ve kahve de sıvı sayılır ama takımın kaptanı hâlâ su."
+  },
+  {
+   "id": "q145",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Yatak odan serin, karanlık ve sessiz olsun. Gerisini uyku halleder."
+  },
+  {
+   "id": "q146",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Bugün başladığın alışkanlık, bir yıl sonraki seni şekillendirir."
+  },
+  {
+   "id": "q147",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Bir şeyi değiştirmek için her şeyi değiştirmen gerekmez."
+  },
+  {
+   "id": "q148",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Hazır mısın? Tam değil mi? Yine de başla."
+  },
+  {
+   "id": "q149",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Bugün yaptığın her iyi seçim, gelecekteki sana bırakılmış bir not."
+  },
+  {
+   "id": "q150",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Bugünü kayda geçir. Yarın onunla gurur duyacaksın."
+  }
+ ]
+}

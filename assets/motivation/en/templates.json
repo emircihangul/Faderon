@@ -1,0 +1,172 @@
+{
+ "version": 1,
+ "lang": "en",
+ "items": [
+  {
+   "id": "t_water_streak",
+   "kind": "data",
+   "text": "You've hit your water goal {n} days in a row.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_habit_streak",
+   "kind": "data",
+   "text": "“{habit}” streak: {n} days. Keep going!",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_sleep_streak",
+   "kind": "data",
+   "text": "{n} nights in a row at your sleep goal.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_workouts_week",
+   "kind": "data",
+   "text": "{n} workouts this week. Nice rhythm.",
+   "min": {
+    "n": 2
+   }
+  },
+  {
+   "id": "t_volume_week",
+   "kind": "data",
+   "text": "You've lifted {volume} in total this week."
+  },
+  {
+   "id": "t_protein_days",
+   "kind": "data",
+   "text": "You hit your protein goal on {n} of the last 7 days.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_sleep_avg",
+   "kind": "data",
+   "text": "You've averaged {hours} of sleep over the last 7 nights."
+  },
+  {
+   "id": "t_meals_week",
+   "kind": "data",
+   "text": "You've logged {n} meals this week. Tracking is half the work.",
+   "min": {
+    "n": 5
+   }
+  },
+  {
+   "id": "t_habits_all_week",
+   "kind": "data",
+   "text": "You completed all your habits on {n} days this week.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_lift_1m",
+   "kind": "lookback",
+   "text": "One month ago today, {exercise}: {then}. Now: {now}."
+  },
+  {
+   "id": "t_lift_3m",
+   "kind": "lookback",
+   "text": "Three months ago, your best {exercise} was {then}. Now it's {now}."
+  },
+  {
+   "id": "t_workouts_month",
+   "kind": "lookback",
+   "text": "Last month you trained {then} times. This month you're already at {now}.",
+   "min": {
+    "then": 2,
+    "now": 2
+   }
+  },
+  {
+   "id": "t_first_workout",
+   "kind": "lookback",
+   "text": "You logged your first workout {days} days ago. You've done {n} workouts since.",
+   "min": {
+    "days": 30,
+    "n": 2
+   }
+  },
+  {
+   "id": "t_water_month",
+   "kind": "lookback",
+   "text": "You've hit your water goal on {n} days this month.",
+   "min": {
+    "n": 2
+   }
+  },
+  {
+   "id": "t_cel_first_workout",
+   "kind": "celebration",
+   "text": "Your first workout is on the record! This is how it all starts."
+  },
+  {
+   "id": "t_cel_workouts",
+   "kind": "celebration",
+   "text": "{n} workouts in total! This is officially a habit.",
+   "at": [
+    10,
+    25,
+    50,
+    100,
+    250,
+    500
+   ]
+  },
+  {
+   "id": "t_cel_streak",
+   "kind": "celebration",
+   "text": "{habit}: a {n}-day streak! Well done.",
+   "at": [
+    7,
+    30,
+    100,
+    365
+   ]
+  },
+  {
+   "id": "t_cel_water_week",
+   "kind": "celebration",
+   "text": "Seven days straight at your water goal! Great week."
+  },
+  {
+   "id": "t_cel_new_pr",
+   "kind": "celebration",
+   "text": "New record for {exercise}: {value}!"
+  },
+  {
+   "id": "t_cel_target_weight",
+   "kind": "celebration",
+   "text": "You've reached your target weight! All of that effort was yours."
+  },
+  {
+   "id": "t_cel_first_meal",
+   "kind": "celebration",
+   "text": "First meal logged. Starting was the hardest part."
+  },
+  {
+   "id": "t_cel_first_body",
+   "kind": "celebration",
+   "text": "First measurement saved. Now you have a starting point to compare against."
+  },
+  {
+   "id": "t_cel_app_days",
+   "kind": "celebration",
+   "text": "{n} days with the app! Thanks for sticking around.",
+   "at": [
+    30,
+    100,
+    365
+   ]
+  }
+ ]
+}

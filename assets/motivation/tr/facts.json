@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "lang": "tr",
+ "items": [
+  {
+   "id": "f001",
+   "topic": "movement",
+   "title": "Haftalık hareket hedefi",
+   "text": "Dünya Sağlık Örgütü yetişkinlere haftada 150–300 dakika orta tempolu ya da 75–150 dakika yüksek tempolu aerobik aktivite öneriyor.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f002",
+   "topic": "workout",
+   "title": "Haftada iki gün kuvvet",
+   "text": "DSÖ, aerobik aktiviteye ek olarak haftada en az 2 gün tüm büyük kas gruplarını çalıştıran kuvvet antrenmanı öneriyor.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f003",
+   "topic": "movement",
+   "title": "Az da olsa sayılır",
+   "text": "DSÖ'ye göre hiç hareket etmemektense biraz hareket etmek daha iyi. Oturarak geçen süreyi herhangi bir hafif aktiviteyle değiştirmek bile fayda sağlıyor.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f004",
+   "topic": "nutrition",
+   "title": "Günde 5 gramdan az tuz",
+   "text": "DSÖ yetişkinler için günde 5 gramdan az tuz öneriyor; bu yaklaşık bir çay kaşığı kadar. Hazır gıdalardaki tuz da bu hesaba dahil.",
+   "source": "WHO, Salt reduction fact sheet",
+   "year": 2023
+  },
+  {
+   "id": "f005",
+   "topic": "nutrition",
+   "title": "Serbest şeker sınırı",
+   "text": "DSÖ, eklenmiş şeker ve meyve suyundaki şeker gibi serbest şekerlerin günlük enerjinin %10'undan azını oluşturmasını, mümkünse %5'in altında kalmasını öneriyor.",
+   "source": "WHO, Guideline: Sugars intake for adults and children",
+   "year": 2015
+  },
+  {
+   "id": "f006",
+   "topic": "nutrition",
+   "title": "Günde 400 gram sebze-meyve",
+   "text": "DSÖ günde en az 400 gram, yani yaklaşık 5 porsiyon sebze ve meyve öneriyor. Patates gibi nişastalı kökler bu sayıya dahil değil.",
+   "source": "WHO, Healthy diet fact sheet",
+   "year": 2020
+  },
+  {
+   "id": "f007",
+   "topic": "sleep",
+   "title": "En az 7 saat",
+   "text": "Amerikan Uyku Tıbbı Akademisi ve Uyku Araştırmaları Derneği, yetişkinlerin düzenli olarak gecede 7 saat ya da daha fazla uyumasını öneriyor.",
+   "source": "Watson et al., AASM/SRS consensus, Sleep",
+   "year": 2015
+  },
+  {
+   "id": "f008",
+   "topic": "water",
+   "title": "Ne kadar su?",
+   "text": "Avrupa Gıda Güvenliği Otoritesi günlük toplam su alımı için erkeklere 2,5 litre, kadınlara 2 litre değerini veriyor. Bunun yaklaşık %20'si yiyeceklerden geliyor.",
+   "source": "EFSA, Dietary reference values for water",
+   "year": 2010
+  },
+  {
+   "id": "f009",
+   "topic": "nutrition",
+   "title": "Sporcu için protein",
+   "text": "Uluslararası Spor Beslenmesi Derneği, düzenli egzersiz yapanların çoğu için günde vücut ağırlığının kilogramı başına 1,4–2,0 gram protein öneriyor.",
+   "source": "Jäger et al., ISSN position stand: protein and exercise",
+   "year": 2017
+  },
+  {
+   "id": "f010",
+   "topic": "nutrition",
+   "title": "Proteinde daha fazlası her zaman daha iyi değil",
+   "text": "49 çalışmayı birleştiren bir meta-analizde, kuvvet antrenmanıyla birlikte proteinin kas kazancına katkısı günde yaklaşık 1,6 g/kg civarında düzleşiyor.",
+   "source": "Morton et al., British Journal of Sports Medicine",
+   "year": 2018
+  },
+  {
+   "id": "f011",
+   "topic": "nutrition",
+   "title": "Proteini güne yay",
+   "text": "ISSN, öğün başına 20–40 gram protein almayı ve bunu gün içinde 3–4 saatte bir yaymayı öneriyor.",
+   "source": "Jäger et al., ISSN position stand: protein and exercise",
+   "year": 2017
+  },
+  {
+   "id": "f012",
+   "topic": "workout",
+   "title": "Haftalık set sayısı önemli",
+   "text": "Bir meta-analize göre kas grubu başına haftada 10 ve üzeri set yapanlar, 5'ten az set yapanlardan daha fazla kas büyümesi elde etti.",
+   "source": "Schoenfeld et al., Journal of Sports Sciences",
+   "year": 2017
+  },
+  {
+   "id": "f013",
+   "topic": "workout",
+   "title": "Haftada iki kez",
+   "text": "Bir meta-analizde, her kas grubunu haftada iki kez çalıştırmak, aynı hacmi tek güne sığdırmaktan daha fazla kas büyümesiyle ilişkili bulundu.",
+   "source": "Schoenfeld et al., Sports Medicine",
+   "year": 2016
+  },
+  {
+   "id": "f014",
+   "topic": "workout",
+   "title": "Setler arası dinlenme",
+   "text": "Deneyimli sporcularla yapılan bir çalışmada 3 dakika dinlenenler, 1 dakika dinlenenlere göre hem daha fazla güç hem de daha fazla kas kazandı.",
+   "source": "Schoenfeld et al., Journal of Strength and Conditioning Research",
+   "year": 2016
+  },
+  {
+   "id": "f015",
+   "topic": "workout",
+   "title": "Hafif de ağır da işe yarar",
+   "text": "Bir meta-analize göre setler yeterince zorlayıcı olduğunda hafif ve ağır yüklerle benzer kas büyümesi görülüyor. Maksimum güç için ise ağır yük daha etkili.",
+   "source": "Schoenfeld et al., Journal of Strength and Conditioning Research",
+   "year": 2017
+  },
+  {
+   "id": "f016",
+   "topic": "workout",
+   "title": "Her seti tükenişe götürmek şart değil",
+   "text": "Bir meta-analizde, setleri tükenişe kadar götürmekle birkaç tekrar kala bırakmak arasında kas büyümesinde anlamlı bir fark bulunmadı.",
+   "source": "Grgic et al., Journal of Sport and Health Science",
+   "year": 2022
+  },
+  {
+   "id": "f017",
+   "topic": "workout",
+   "title": "İlk haftaların sırrı",
+   "text": "Antrenmanın ilk haftalarındaki güç artışının büyük kısmı, kasın büyümesinden çok sinir sisteminin kasları daha iyi kullanmayı öğrenmesinden geliyor.",
+   "source": "Moritani & deVries, American Journal of Physical Medicine",
+   "year": 1979
+  },
+  {
+   "id": "f018",
+   "topic": "workout",
+   "title": "Kas hafızası gerçek",
+   "text": "Bir çalışmada, ara verdikten sonra yeniden antrenmana başlayan katılımcılar kas kazanımlarını ilk seferden daha hızlı geri kazandı; kas bir tür epigenetik iz taşıyor.",
+   "source": "Seaborne et al., Scientific Reports",
+   "year": 2018
+  },
+  {
+   "id": "f019",
+   "topic": "recovery",
+   "title": "Ertesi günün ağrısı",
+   "text": "Antrenman sonrası gecikmiş kas ağrısı genellikle 24–72 saat içinde zirve yapar ve birkaç gün içinde kendiliğinden geçer.",
+   "source": "Cheung et al., Sports Medicine",
+   "year": 2003
+  },
+  {
+   "id": "f020",
+   "topic": "recovery",
+   "title": "Esneme ve ağrı",
+   "text": "Bir Cochrane derlemesine göre egzersiz öncesi ya da sonrası esnemek, ertesi günkü kas ağrısını kayda değer ölçüde azaltmıyor.",
+   "source": "Herbert et al., Cochrane Database of Systematic Reviews",
+   "year": 2011
+  },
+  {
+   "id": "f021",
+   "topic": "recovery",
+   "title": "Aynı kasa 48 saat",
+   "text": "Amerikan Spor Hekimliği Koleji, aynı kas grubunu çalıştıran kuvvet antrenmanları arasında en az 48 saat bırakılmasını öneriyor.",
+   "source": "Garber et al., ACSM position stand, Med Sci Sports Exerc",
+   "year": 2011
+  },
+  {
+   "id": "f022",
+   "topic": "workout",
+   "title": "Ne zaman ağırlık artırmalı?",
+   "text": "ACSM, hedef tekrarı iki antrenman üst üste 1–2 tekrar aşabildiğinde yükü %2–10 artırmayı öneriyor.",
+   "source": "ACSM position stand: progression models, Med Sci Sports Exerc",
+   "year": 2009
+  },
+  {
+   "id": "f023",
+   "topic": "health",
+   "title": "Kuvvet antrenmanı ve uzun yaşam",
+   "text": "Bir meta-analizde haftada 30–60 dakika kuvvet antrenmanı, tüm nedenlere bağlı ölüm riskinde yaklaşık %10–17 düşüşle ilişkili bulundu.",
+   "source": "Momma et al., British Journal of Sports Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f024",
+   "topic": "health",
+   "title": "Kavrama gücü",
+   "text": "17 ülkede yaklaşık 140 bin kişiyle yapılan PURE çalışmasında, kavrama gücündeki her 5 kg düşüş ölüm riskinde %16 artışla ilişkiliydi.",
+   "source": "Leong et al., The Lancet (PURE study)",
+   "year": 2015
+  },
+  {
+   "id": "f025",
+   "topic": "movement",
+   "title": "Kaç adım?",
+   "text": "15 çalışmayı birleştiren bir analizde, günlük adım arttıkça ölüm riski azalıyor; fayda 60 yaş altında yaklaşık 8–10 bin, 60 yaş üstünde 6–8 bin adımda düzleşiyor.",
+   "source": "Paluch et al., The Lancet Public Health",
+   "year": 2022
+  },
+  {
+   "id": "f026",
+   "topic": "movement",
+   "title": "Bir dakikalık patlamalar",
+   "text": "Spor yapmayan 25 bin kişinin verisinde, günde 3 kez 1–2 dakikalık tempolu günlük hareket (merdiven, hızlı yürüyüş) yaklaşık %40 daha düşük ölüm riskiyle ilişkiliydi.",
+   "source": "Stamatakis et al., Nature Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f027",
+   "topic": "movement",
+   "title": "Hafta sonu sporcusu",
+   "text": "Bir çalışmada önerilen haftalık aktiviteyi sadece 1–2 güne sığdıranlar da her gün hareket edenlere yakın sağlık faydası gördü.",
+   "source": "O'Donovan et al., JAMA Internal Medicine",
+   "year": 2017
+  },
+  {
+   "id": "f028",
+   "topic": "movement",
+   "title": "Uzun oturmanın panzehiri",
+   "text": "1 milyonu aşkın kişiyi kapsayan bir meta-analizde, günde 60–75 dakika orta tempolu aktivite uzun süre oturmanın getirdiği ek riski ortadan kaldırıyor gibi görünüyor.",
+   "source": "Ekelund et al., The Lancet",
+   "year": 2016
+  },
+  {
+   "id": "f029",
+   "topic": "movement",
+   "title": "Oturmaya ara ver",
+   "text": "Bir deneyde her 20 dakikada bir 2 dakikalık hafif yürüyüşle oturmayı bölmek, yemek sonrası kan şekeri ve insülin yükselmesini azalttı.",
+   "source": "Dunstan et al., Diabetes Care",
+   "year": 2012
+  },
+  {
+   "id": "f030",
+   "topic": "movement",
+   "title": "Yemekten sonra kısa yürüyüş",
+   "text": "Bir meta-analize göre yemekten sonra sadece 2–5 dakikalık hafif yürüyüş bile kan şekerindeki yükselmeyi azaltıyor.",
+   "source": "Buffey et al., Sports Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f031",
+   "topic": "mind",
+   "title": "Hareket ve ruh hâli",
+   "text": "DSÖ'ye göre düzenli fiziksel aktivite depresyon ve kaygı belirtilerini azaltmaya, düşünme ve öğrenme becerilerini desteklemeye yardımcı oluyor.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f032",
+   "topic": "mind",
+   "title": "Yürüyüş ve hafıza",
+   "text": "Bir yıllık bir çalışmada düzenli aerobik egzersiz yapan yetişkinlerin hafızayla ilgili beyin bölgesi hipokampüs yaklaşık %2 büyüdü.",
+   "source": "Erickson et al., PNAS",
+   "year": 2011
+  },
+  {
+   "id": "f033",
+   "topic": "sleep",
+   "title": "Egzersiz ve uyku",
+   "text": "Bir meta-analize göre düzenli egzersiz uyku kalitesini iyileştiriyor ve uykuya dalma süresini kısaltıyor.",
+   "source": "Kredlow et al., Journal of Behavioral Medicine",
+   "year": 2015
+  },
+  {
+   "id": "f034",
+   "topic": "sleep",
+   "title": "Kafeinin uzun gölgesi",
+   "text": "Bir çalışmada yatmadan 6 saat önce alınan 400 mg kafein bile toplam uyku süresini 1 saatten fazla kısalttı.",
+   "source": "Drake et al., Journal of Clinical Sleep Medicine",
+   "year": 2013
+  },
+  {
+   "id": "f035",
+   "topic": "sleep",
+   "title": "Güvenli kafein miktarı",
+   "text": "EFSA'ya göre sağlıklı yetişkinlerde günde 400 mg'a kadar, tek seferde 200 mg'a kadar kafein güvenlik açısından endişe yaratmıyor. Hamilelik gibi durumlarda sınır daha düşük.",
+   "source": "EFSA, Scientific opinion on the safety of caffeine",
+   "year": 2015
+  },
+  {
+   "id": "f036",
+   "topic": "sleep",
+   "title": "Alkol ve uyku",
+   "text": "Bir derlemeye göre yatmadan önce alınan alkol uykuya dalmayı hızlandırsa da gecenin ikinci yarısında uykuyu bölüyor ve REM uykusunu azaltıyor.",
+   "source": "Ebrahim et al., Alcoholism: Clinical and Experimental Research",
+   "year": 2013
+  },
+  {
+   "id": "f037",
+   "topic": "sleep",
+   "title": "Uyku ve testosteron",
+   "text": "Genç ve sağlıklı erkeklerle yapılan bir çalışmada bir hafta boyunca gecede 5 saat uyumak, gündüz testosteron düzeyini %10–15 düşürdü.",
+   "source": "Leproult & Van Cauter, JAMA",
+   "year": 2011
+  },
+  {
+   "id": "f038",
+   "topic": "sleep",
+   "title": "Fazla uyku, daha iyi performans",
+   "text": "Stanford'daki basketbolcularla yapılan bir çalışmada uykuyu uzatan oyuncular daha hızlı koştu ve serbest atış ile üçlük isabetleri yaklaşık %9 arttı.",
+   "source": "Mah et al., Sleep",
+   "year": 2011
+  },
+  {
+   "id": "f039",
+   "topic": "sleep",
+   "title": "Uykusuzluk ve iştah",
+   "text": "Bir çalışmada iki gece 4 saat uyuyan katılımcılarda açlık hormonu ghrelin yükseldi, tokluk hormonu leptin düştü ve açlık hissi arttı.",
+   "source": "Spiegel et al., Annals of Internal Medicine",
+   "year": 2004
+  },
+  {
+   "id": "f040",
+   "topic": "sleep",
+   "title": "Kısa şekerleme",
+   "text": "NASA'nın uzun uçuşlardaki pilotlarla yaptığı çalışmada ortalama 26 dakikalık bir şekerleme performansı %34, uyanıklığı %54 artırdı.",
+   "source": "Rosekind et al., NASA Ames Research Center",
+   "year": 1995
+  },
+  {
+   "id": "f041",
+   "topic": "sleep",
+   "title": "Daha iyi uyku için",
+   "text": "ABD Hastalık Kontrol Merkezi her gün aynı saatte yatıp kalkmayı, odayı karanlık, sessiz ve rahat tutmayı, yatmadan önce elektronik cihazları uzaklaştırmayı öneriyor.",
+   "source": "CDC, Tips for better sleep"
+  },
+  {
+   "id": "f042",
+   "topic": "water",
+   "title": "%2 sınırı",
+   "text": "ACSM'ye göre vücut ağırlığının %2'sinden fazlası kadar sıvı kaybı, özellikle sıcak havada dayanıklılık performansını ve zihinsel performansı düşürebiliyor.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f043",
+   "topic": "water",
+   "title": "Terini tart",
+   "text": "Antrenman öncesi ve sonrası tartılmak ne kadar ter kaybettiğini gösterir: yaklaşık 1 kg kayıp, 1 litre sıvıya denk geliyor.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f044",
+   "topic": "water",
+   "title": "Fazlası da zararlı",
+   "text": "Egzersiz sırasında terlediğinden çok daha fazla su içmek, nadir de olsa kandaki sodyumun tehlikeli derecede düşmesine yol açabiliyor.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f045",
+   "topic": "water",
+   "title": "Kahve de sıvı sayılır",
+   "text": "Düzenli kahve içen erkeklerle yapılan bir çalışmada, ölçülü miktarda kahve sıvı dengesi açısından su kadar etkili bulundu.",
+   "source": "Killer et al., PLoS ONE",
+   "year": 2014
+  },
+  {
+   "id": "f046",
+   "topic": "water",
+   "title": "İdrar rengi ipucu",
+   "text": "ACSM'ye göre açık sarı idrar, yeterli sıvı aldığının basit bir işareti. Koyu renk daha fazla içmen gerektiğini gösterebilir.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f047",
+   "topic": "nutrition",
+   "title": "Kaloriler nereden gelir?",
+   "text": "Bir gram protein ve karbonhidrat yaklaşık 4, yağ 9, alkol ise 7 kalori verir. Uygulamadaki makro hesapları da bu katsayılara dayanıyor.",
+   "source": "FAO, Food energy: methods of analysis and conversion factors",
+   "year": 2003
+  },
+  {
+   "id": "f048",
+   "topic": "nutrition",
+   "title": "Lif hedefi",
+   "text": "EFSA yetişkinler için günde 25 gram lifi yeterli kabul ediyor. Sebze, meyve, baklagil ve tam tahıllar başlıca kaynaklar.",
+   "source": "EFSA, Dietary reference values for carbohydrates and dietary fibre",
+   "year": 2010
+  },
+  {
+   "id": "f049",
+   "topic": "nutrition",
+   "title": "Antrenman sonrası alkol",
+   "text": "Bir çalışmada antrenmandan sonra alınan alkol, yanında protein olsa bile kas protein sentezini yaklaşık %24 azalttı.",
+   "source": "Parr et al., PLoS ONE",
+   "year": 2014
+  },
+  {
+   "id": "f050",
+   "topic": "nutrition",
+   "title": "Protein ritmi",
+   "text": "Bir çalışmada 12 saat boyunca 3 saatte bir 20 gram protein almak, aynı miktarı daha seyrek ya da daha sık bölmekten daha yüksek kas protein sentezi sağladı.",
+   "source": "Areta et al., Journal of Physiology",
+   "year": 2013
+  },
+  {
+   "id": "f051",
+   "topic": "nutrition",
+   "title": "Yatmadan önce protein",
+   "text": "12 haftalık bir çalışmada kuvvet antrenmanı yapan ve yatmadan önce protein alan gençler, almayanlara göre daha fazla güç ve kas kazandı.",
+   "source": "Snijders et al., Journal of Nutrition",
+   "year": 2015
+  },
+  {
+   "id": "f052",
+   "topic": "nutrition",
+   "title": "Kreatin",
+   "text": "ISSN'e göre kreatin yüksek yoğunluklu egzersizde en çok araştırılmış ve en etkili takviyelerden biri; sağlıklı kişilerde güvenli. Günlük idame dozu 3–5 gram.",
+   "source": "Kreider et al., ISSN position stand: creatine",
+   "year": 2017
+  },
+  {
+   "id": "f053",
+   "topic": "nutrition",
+   "title": "Antrenman öncesi kafein",
+   "text": "ISSN'e göre vücut ağırlığının kilogramı başına 3–6 mg kafein, genellikle egzersizden yaklaşık 60 dakika önce alındığında performansı artırıyor.",
+   "source": "Guest et al., ISSN position stand: caffeine",
+   "year": 2021
+  },
+  {
+   "id": "f054",
+   "topic": "nutrition",
+   "title": "Haftada balık",
+   "text": "Amerikan Kalp Derneği, kalp sağlığı için haftada 1–2 öğün balık ya da deniz ürünü yemeyi öneriyor.",
+   "source": "Rimm et al., AHA science advisory, Circulation",
+   "year": 2018
+  },
+  {
+   "id": "f055",
+   "topic": "nutrition",
+   "title": "Sağlıklı tabak",
+   "text": "Harvard'ın Sağlıklı Tabak modeline göre tabağın yarısı sebze ve meyve, dörtte biri tam tahıl, dörtte biri protein olmalı.",
+   "source": "Harvard T.H. Chan School of Public Health, Healthy Eating Plate",
+   "year": 2011
+  },
+  {
+   "id": "f056",
+   "topic": "body",
+   "title": "Tartı neden oynar?",
+   "text": "Kas ve karaciğerde depolanan her gram glikojen yaklaşık 3 gram suyla birlikte tutulur. Bu yüzden kilo, yediğine ve antrenmanına göre günden güne değişebilir.",
+   "source": "Olsson & Saltin, Acta Physiologica Scandinavica",
+   "year": 1970
+  },
+  {
+   "id": "f057",
+   "topic": "habits",
+   "title": "Alışkanlık kaç günde oturur?",
+   "text": "Bir çalışmada yeni bir davranışın otomatikleşmesi ortalama 66 gün sürdü; kişiden kişiye 18 ile 254 gün arasında değişti. Ara sıra bir günü kaçırmak süreci bozmadı.",
+   "source": "Lally et al., European Journal of Social Psychology",
+   "year": 2010
+  },
+  {
+   "id": "f058",
+   "topic": "habits",
+   "title": "Eğer–o zaman planı",
+   "text": "94 çalışmayı birleştiren bir meta-analize göre \"Eğer X olursa Y yapacağım\" şeklinde plan yapmak hedefe ulaşma oranını belirgin şekilde artırıyor.",
+   "source": "Gollwitzer & Sheeran, Advances in Experimental Social Psychology",
+   "year": 2006
+  },
+  {
+   "id": "f059",
+   "topic": "habits",
+   "title": "Kayıt tutmanın gücü",
+   "text": "138 çalışmayı inceleyen bir meta-analizde ilerlemeyi takip etmek hedefe ulaşmayı kolaylaştırdı; etki, ilerleme bir yere yazıldığında daha da güçlüydü.",
+   "source": "Harkin et al., Psychological Bulletin",
+   "year": 2016
+  },
+  {
+   "id": "f060",
+   "topic": "mind",
+   "title": "Kendine anlayış göster",
+   "text": "Bir dizi deneyde, bir hatadan sonra kendine anlayışla yaklaşan katılımcılar kendini geliştirmek için daha fazla çaba gösterdi.",
+   "source": "Breines & Chen, Personality and Social Psychology Bulletin",
+   "year": 2012
+  },
+  {
+   "id": "f061",
+   "topic": "mind",
+   "title": "Müzikle antrenman",
+   "text": "Bir meta-analize göre egzersiz sırasında müzik dinlemek ruh hâlini ve performansı iyileştiriyor, efor algısını azaltıyor.",
+   "source": "Terry et al., Psychological Bulletin",
+   "year": 2020
+  },
+  {
+   "id": "f062",
+   "topic": "recovery",
+   "title": "Buz banyosu ve kas",
+   "text": "12 haftalık bir çalışmada kuvvet antrenmanından sonra düzenli soğuk su banyosu yapanlar, aktif toparlanma yapanlara göre daha az kas ve güç kazandı.",
+   "source": "Roberts et al., Journal of Physiology",
+   "year": 2015
+  },
+  {
+   "id": "f063",
+   "topic": "recovery",
+   "title": "Isınma sakatlığı önler",
+   "text": "Genç futbolcularla yapılan bir çalışmada yapılandırılmış bir ısınma programı (FIFA 11+) sakatlıkları yaklaşık üçte bir oranında azalttı.",
+   "source": "Soligard et al., BMJ",
+   "year": 2008
+  }
+ ]
+}

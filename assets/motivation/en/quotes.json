@@ -1,0 +1,906 @@
+{
+ "version": 1,
+ "lang": "en",
+ "items": [
+  {
+   "id": "q001",
+   "tone": "push",
+   "topic": "training",
+   "text": "Today's set is how you get one step ahead of last week's you."
+  },
+  {
+   "id": "q002",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Same weight, cleaner form. That's still progress."
+  },
+  {
+   "id": "q003",
+   "tone": "push",
+   "topic": "training",
+   "text": "Don't skip the warm-up. Your best set today leans on it."
+  },
+  {
+   "id": "q004",
+   "tone": "push",
+   "topic": "training",
+   "text": "One more rep. We'll worry about the next one after."
+  },
+  {
+   "id": "q005",
+   "tone": "push",
+   "topic": "training",
+   "text": "The hardest part of a workout is usually the five minutes before you start."
+  },
+  {
+   "id": "q006",
+   "tone": "push",
+   "topic": "training",
+   "text": "The bar isn't waiting for you, but it's always there when you show up."
+  },
+  {
+   "id": "q007",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Strength doesn't arrive in a day. It piles up a little every day."
+  },
+  {
+   "id": "q008",
+   "tone": "push",
+   "topic": "training",
+   "text": "Last time's numbers are on the screen. Race them today."
+  },
+  {
+   "id": "q009",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "A good workout doesn't have to be perfect. It has to be done."
+  },
+  {
+   "id": "q010",
+   "tone": "push",
+   "topic": "training",
+   "text": "A short workout beats a long one that never happened."
+  },
+  {
+   "id": "q011",
+   "tone": "neutral",
+   "topic": "rest",
+   "text": "Rest days are part of the program. Muscles get stronger while they recover."
+  },
+  {
+   "id": "q012",
+   "tone": "push",
+   "topic": "training",
+   "text": "The PR will show up one day. Just be ready when it does."
+  },
+  {
+   "id": "q013",
+   "tone": "push",
+   "topic": "training",
+   "text": "The set that feels heavy today will be your warm-up a few months from now."
+  },
+  {
+   "id": "q014",
+   "tone": "push",
+   "topic": "training",
+   "text": "Guard your technique. The weight will follow."
+  },
+  {
+   "id": "q015",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Writing a program is easy. Following it is the actual work."
+  },
+  {
+   "id": "q016",
+   "tone": "push",
+   "topic": "training",
+   "text": "Push yourself, but don't break yourself. There's a big difference."
+  },
+  {
+   "id": "q017",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Sweat is just water. The real trace is in your log."
+  },
+  {
+   "id": "q018",
+   "tone": "push",
+   "topic": "training",
+   "text": "Headphones on. Leave the rest to the set."
+  },
+  {
+   "id": "q019",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Muscle doesn't forget the reps you put in."
+  },
+  {
+   "id": "q020",
+   "tone": "push",
+   "topic": "training",
+   "text": "Start today and tomorrow won't have to be day one again."
+  },
+  {
+   "id": "q021",
+   "tone": "push",
+   "topic": "training",
+   "text": "One slow, controlled rep teaches more than three rushed ones."
+  },
+  {
+   "id": "q022",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Everyone in the weight room started with an empty bar once."
+  },
+  {
+   "id": "q023",
+   "tone": "push",
+   "topic": "training",
+   "text": "The last set is always the most honest one."
+  },
+  {
+   "id": "q024",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "The real goal is moving better. The number on the plates follows."
+  },
+  {
+   "id": "q025",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Stairs count as gym equipment."
+  },
+  {
+   "id": "q026",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "Walking isn't a lesser workout. It's one of the easiest to keep doing."
+  },
+  {
+   "id": "q027",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Even ten minutes counts. Start, and the rest usually follows."
+  },
+  {
+   "id": "q028",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "If you've been sitting all day, now is the perfect time for a short lap."
+  },
+  {
+   "id": "q029",
+   "tone": "push",
+   "topic": "movement",
+   "text": "Let your breathing speed up so your mind can slow down."
+  },
+  {
+   "id": "q030",
+   "tone": "neutral",
+   "topic": "movement",
+   "text": "Movement isn't punishment. It's a chance you give your body."
+  },
+  {
+   "id": "q031",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Food is fuel, not a reason to feel guilty."
+  },
+  {
+   "id": "q032",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Add one more color to your plate. That's it."
+  },
+  {
+   "id": "q033",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Your protein goal fills up meal by meal, not all at once."
+  },
+  {
+   "id": "q034",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "One meal doesn't ruin the plan. The next one is a fresh chance."
+  },
+  {
+   "id": "q035",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Logging isn't judging. It's just seeing what happened."
+  },
+  {
+   "id": "q036",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Prep is half of eating well. Think about tomorrow's meal today."
+  },
+  {
+   "id": "q037",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Eat slowly. Enjoying your food is part of eating well."
+  },
+  {
+   "id": "q038",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Training ends in the gym. Progress keeps going in the kitchen."
+  },
+  {
+   "id": "q039",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "There's no perfect diet, just a balanced week."
+  },
+  {
+   "id": "q040",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Never underestimate home cooking. A bowl of lentil soup is athlete food too."
+  },
+  {
+   "id": "q041",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "When your snacks have a plan, hunger doesn't catch you off guard."
+  },
+  {
+   "id": "q042",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Your first meal of the day sets the tone. Don't rush it."
+  },
+  {
+   "id": "q043",
+   "tone": "push",
+   "topic": "water",
+   "text": "One glass of water, right now. We'll talk about the rest later."
+  },
+  {
+   "id": "q044",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Keep your bottle where you can see it. Your hand will reach for it."
+  },
+  {
+   "id": "q045",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Sometimes tiredness is just thirst in disguise."
+  },
+  {
+   "id": "q046",
+   "tone": "push",
+   "topic": "water",
+   "text": "Your water goal grows one sip at a time."
+  },
+  {
+   "id": "q047",
+   "tone": "gentle",
+   "topic": "water",
+   "text": "Even if you do nothing else today, drinking water is a good start."
+  },
+  {
+   "id": "q048",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Sleep isn't laziness. It's the invisible half of your training."
+  },
+  {
+   "id": "q049",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "An early night is an investment in tomorrow's sets."
+  },
+  {
+   "id": "q050",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "If you're tired, rest. Your body is telling you something."
+  },
+  {
+   "id": "q051",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Put the screen down half an hour early so sleep can find you sooner."
+  },
+  {
+   "id": "q052",
+   "tone": "push",
+   "topic": "sleep",
+   "text": "A good night's sleep does what nothing in your supplement cabinet can."
+  },
+  {
+   "id": "q053",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Going to bed at the same time every night is the simplest promise you can make to your body."
+  },
+  {
+   "id": "q054",
+   "tone": "push",
+   "topic": "habits",
+   "text": "That's how a streak grows: one more check mark today."
+  },
+  {
+   "id": "q055",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Motivation comes and goes. Habits stay."
+  },
+  {
+   "id": "q056",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Small steps look boring until you look at the total."
+  },
+  {
+   "id": "q057",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Missing one day doesn't erase a habit. Pick it back up tomorrow."
+  },
+  {
+   "id": "q058",
+   "tone": "push",
+   "topic": "habits",
+   "text": "One missed day happens. Just don't let it turn into two."
+  },
+  {
+   "id": "q059",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Discipline is doing the same thing on the days you don't feel like it."
+  },
+  {
+   "id": "q060",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Habits start small. Laughably small is fine."
+  },
+  {
+   "id": "q061",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Today's list is short. You can check off every item."
+  },
+  {
+   "id": "q062",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "To make a habit easy, make starting easy."
+  },
+  {
+   "id": "q063",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Same time, same place, same first step. The rest becomes automatic."
+  },
+  {
+   "id": "q064",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Keeping a promise to yourself is the best confidence workout."
+  },
+  {
+   "id": "q065",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Progress isn't a straight line. The zigzags are part of the road."
+  },
+  {
+   "id": "q066",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Each check mark is small, but a full calendar tells a big story."
+  },
+  {
+   "id": "q067",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Excuses are a habit too. Pick the other one today."
+  },
+  {
+   "id": "q068",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Tomorrow won't be easier, but you can be more ready."
+  },
+  {
+   "id": "q069",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "The spot where it gets a little hard is the spot where you grow."
+  },
+  {
+   "id": "q070",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Don't wait to feel ready. You'll feel ready once you've started."
+  },
+  {
+   "id": "q071",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "The only person you're racing is the one in your past logs."
+  },
+  {
+   "id": "q072",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Shoes on? You're halfway there."
+  },
+  {
+   "id": "q073",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Patience is a muscle too. It gets stronger with use."
+  },
+  {
+   "id": "q074",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Results arrive quietly. Skip the noise and do the work."
+  },
+  {
+   "id": "q075",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Everyone has a starting point. Yours is right here, and that's fine."
+  },
+  {
+   "id": "q076",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "You might be tired today. You can still do something small."
+  },
+  {
+   "id": "q077",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Seeing progress takes time. Feeling it often comes sooner."
+  },
+  {
+   "id": "q078",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "The plan is ready and the app is in your hand. Open it and start."
+  },
+  {
+   "id": "q079",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "The flawless day may never come. An ordinary day is enough."
+  },
+  {
+   "id": "q080",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Surprise yourself today: one more rep, one more glass."
+  },
+  {
+   "id": "q081",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Healthy living isn't a race. It's a routine."
+  },
+  {
+   "id": "q082",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Win today. Tomorrow is a different match."
+  },
+  {
+   "id": "q083",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Taking care of yourself isn't selfish. It's maintenance."
+  },
+  {
+   "id": "q084",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "The hours will pass anyway. Let some of them work for you."
+  },
+  {
+   "id": "q085",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Your body is with you every day. Be a good roommate to it."
+  },
+  {
+   "id": "q086",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "The scale gives you one number. Your energy, strength and sleep tell the rest of the story."
+  },
+  {
+   "id": "q087",
+   "tone": "gentle",
+   "topic": "body",
+   "text": "Weight moves around during the day. One reading doesn't change the week's trend."
+  },
+  {
+   "id": "q088",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "Taking measurements isn't a test. It's a map."
+  },
+  {
+   "id": "q089",
+   "tone": "neutral",
+   "topic": "body",
+   "text": "Your logs notice the changes the mirror misses."
+  },
+  {
+   "id": "q090",
+   "tone": "gentle",
+   "topic": "body",
+   "text": "Appreciate your body for what it can do, not just how it looks."
+  },
+  {
+   "id": "q091",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Today is a tough one. Shrinking the goals isn't giving up."
+  },
+  {
+   "id": "q092",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "You did a little. That counts."
+  },
+  {
+   "id": "q093",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Some days, just getting through is the win."
+  },
+  {
+   "id": "q094",
+   "tone": "gentle",
+   "topic": "rest",
+   "text": "Resting is a choice too, and today it might be the right one."
+  },
+  {
+   "id": "q095",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Talk to yourself the way you'd talk to a friend."
+  },
+  {
+   "id": "q096",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Slowing down isn't stopping."
+  },
+  {
+   "id": "q097",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Your streak is safe. Today, just breathe."
+  },
+  {
+   "id": "q098",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Tomorrow is a new page. Let today be what it is."
+  },
+  {
+   "id": "q099",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "Go to bed early and be kind to yourself. Everything else can wait."
+  },
+  {
+   "id": "q100",
+   "tone": "gentle",
+   "topic": "movement",
+   "text": "Even a five-minute walk can clear your head."
+  },
+  {
+   "id": "q101",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "You don't have to be perfect. Showing up is enough."
+  },
+  {
+   "id": "q102",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Hard days pass too. Your habits will be waiting for you."
+  },
+  {
+   "id": "q103",
+   "tone": "gentle",
+   "topic": "water",
+   "text": "Today's goal is simple: drink some water, rest a bit."
+  },
+  {
+   "id": "q104",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "It's not a step back. It's a breather."
+  },
+  {
+   "id": "q105",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Go easy on yourself today. It's just one day on a long road."
+  },
+  {
+   "id": "q106",
+   "tone": "gentle",
+   "topic": "nutrition",
+   "text": "Today, a warm bowl of soup and an early night might be the best plan."
+  },
+  {
+   "id": "q107",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Count what you did, not what you didn't."
+  },
+  {
+   "id": "q108",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Everyone's energy goes up and down. If today's is low, that's okay."
+  },
+  {
+   "id": "q109",
+   "tone": "gentle",
+   "topic": "rest",
+   "text": "Recovery is part of progress too."
+  },
+  {
+   "id": "q110",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "A little beats nothing, and doing nothing today isn't the end of the world either."
+  },
+  {
+   "id": "q111",
+   "tone": "gentle",
+   "topic": "habits",
+   "text": "Pick one habit and do just that one today."
+  },
+  {
+   "id": "q112",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Be patient with yourself. Change doesn't hurry."
+  },
+  {
+   "id": "q113",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Don't try to make up for yesterday. Just live today."
+  },
+  {
+   "id": "q114",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "A pause isn't the end of the story."
+  },
+  {
+   "id": "q115",
+   "tone": "gentle",
+   "topic": "sleep",
+   "text": "After a short night, an easy day is the smart call."
+  },
+  {
+   "id": "q116",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Admitting it's hard takes strength too."
+  },
+  {
+   "id": "q117",
+   "tone": "gentle",
+   "topic": "movement",
+   "text": "A little stretching is enough today. Your body will thank you."
+  },
+  {
+   "id": "q118",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Give yourself a break. This app isn't going anywhere."
+  },
+  {
+   "id": "q119",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "You're not a spreadsheet. The numbers can wait today."
+  },
+  {
+   "id": "q120",
+   "tone": "gentle",
+   "topic": "mindset",
+   "text": "Your worth is the same on the days you don't feel good."
+  },
+  {
+   "id": "q121",
+   "tone": "push",
+   "topic": "training",
+   "text": "Last week's record is this week's target."
+  },
+  {
+   "id": "q122",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Respect the rest timer. Between sets, it's your coach."
+  },
+  {
+   "id": "q123",
+   "tone": "push",
+   "topic": "training",
+   "text": "No skipping leg day. Even if it's today."
+  },
+  {
+   "id": "q124",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "A warm-up is the cheapest insurance against injury."
+  },
+  {
+   "id": "q125",
+   "tone": "push",
+   "topic": "training",
+   "text": "Nothing feels like beating your own record. Give it a shot today."
+  },
+  {
+   "id": "q126",
+   "tone": "neutral",
+   "topic": "training",
+   "text": "Lifting heavy takes courage. Lifting right takes brains."
+  },
+  {
+   "id": "q127",
+   "tone": "push",
+   "topic": "movement",
+   "text": "A bit of sweat today means better sleep tonight."
+  },
+  {
+   "id": "q128",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Water, protein, veggies. Hit all three and the day went well."
+  },
+  {
+   "id": "q129",
+   "tone": "push",
+   "topic": "water",
+   "text": "A glass before training, a glass after. It's that simple."
+  },
+  {
+   "id": "q130",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Give caffeine the afternoon off. Your sleep will be grateful."
+  },
+  {
+   "id": "q131",
+   "tone": "push",
+   "topic": "habits",
+   "text": "Check off the whole list today and tomorrow starts easier."
+  },
+  {
+   "id": "q132",
+   "tone": "neutral",
+   "topic": "habits",
+   "text": "Deciding from scratch every day is exhausting. Habits carry that load for you."
+  },
+  {
+   "id": "q133",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Keeping a log is writing your own story."
+  },
+  {
+   "id": "q134",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Turn five minutes of scrolling into one set."
+  },
+  {
+   "id": "q135",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "The goal can be big. Keep today's step small."
+  },
+  {
+   "id": "q136",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Do it even when nobody's watching. That's where the difference is made."
+  },
+  {
+   "id": "q137",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Health isn't a destination. It's small decisions made every day."
+  },
+  {
+   "id": "q138",
+   "tone": "push",
+   "topic": "training",
+   "text": "Try a new exercise today. Your body likes something new."
+  },
+  {
+   "id": "q139",
+   "tone": "neutral",
+   "topic": "rest",
+   "text": "Know the difference: fatigue is normal, sharp pain means stop."
+  },
+  {
+   "id": "q140",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "A month from now, you'll look back at today's log and smile."
+  },
+  {
+   "id": "q141",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Go grocery shopping on a full stomach and with a list."
+  },
+  {
+   "id": "q142",
+   "tone": "neutral",
+   "topic": "nutrition",
+   "text": "Protein isn't only meat. Yogurt, eggs and beans are on the team too."
+  },
+  {
+   "id": "q143",
+   "tone": "push",
+   "topic": "nutrition",
+   "text": "Don't forget to eat after training. Recovery starts there."
+  },
+  {
+   "id": "q144",
+   "tone": "neutral",
+   "topic": "water",
+   "text": "Tea and coffee count as fluids, but water is still the team captain."
+  },
+  {
+   "id": "q145",
+   "tone": "neutral",
+   "topic": "sleep",
+   "text": "Keep your bedroom cool, dark and quiet. Sleep will handle the rest."
+  },
+  {
+   "id": "q146",
+   "tone": "push",
+   "topic": "habits",
+   "text": "The habit you start today shapes who you are a year from now."
+  },
+  {
+   "id": "q147",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "You don't have to change everything to change something."
+  },
+  {
+   "id": "q148",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Ready? Not quite? Start anyway."
+  },
+  {
+   "id": "q149",
+   "tone": "neutral",
+   "topic": "mindset",
+   "text": "Every good choice you make today is a note left for your future self."
+  },
+  {
+   "id": "q150",
+   "tone": "push",
+   "topic": "mindset",
+   "text": "Put today on the record. Tomorrow you'll be proud of it."
+  }
+ ]
+}

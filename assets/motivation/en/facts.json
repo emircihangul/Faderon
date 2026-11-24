@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "lang": "en",
+ "items": [
+  {
+   "id": "f001",
+   "topic": "movement",
+   "title": "Weekly activity target",
+   "text": "The World Health Organization recommends 150–300 minutes of moderate or 75–150 minutes of vigorous aerobic activity per week for adults.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f002",
+   "topic": "workout",
+   "title": "Strength twice a week",
+   "text": "On top of aerobic activity, the WHO recommends muscle-strengthening work for all major muscle groups on at least 2 days a week.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f003",
+   "topic": "movement",
+   "title": "A little still counts",
+   "text": "According to the WHO, some activity is better than none. Even swapping sitting time for light activity brings benefits.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f004",
+   "topic": "nutrition",
+   "title": "Under 5 g of salt a day",
+   "text": "The WHO recommends less than 5 g of salt a day for adults, about one teaspoon. Salt in processed foods counts too.",
+   "source": "WHO, Salt reduction fact sheet",
+   "year": 2023
+  },
+  {
+   "id": "f005",
+   "topic": "nutrition",
+   "title": "Free sugar limit",
+   "text": "The WHO recommends keeping free sugars, like added sugar and fruit juice sugar, below 10% of daily energy, and ideally below 5%.",
+   "source": "WHO, Guideline: Sugars intake for adults and children",
+   "year": 2015
+  },
+  {
+   "id": "f006",
+   "topic": "nutrition",
+   "title": "400 g of fruit and veg a day",
+   "text": "The WHO recommends at least 400 g of fruit and vegetables a day, about 5 portions. Starchy roots like potatoes don't count toward it.",
+   "source": "WHO, Healthy diet fact sheet",
+   "year": 2020
+  },
+  {
+   "id": "f007",
+   "topic": "sleep",
+   "title": "Seven hours or more",
+   "text": "The American Academy of Sleep Medicine and the Sleep Research Society recommend that adults regularly sleep 7 or more hours a night.",
+   "source": "Watson et al., AASM/SRS consensus, Sleep",
+   "year": 2015
+  },
+  {
+   "id": "f008",
+   "topic": "water",
+   "title": "How much water?",
+   "text": "The European Food Safety Authority sets total daily water intake at 2.5 L for men and 2.0 L for women. Around 20% of it comes from food.",
+   "source": "EFSA, Dietary reference values for water",
+   "year": 2010
+  },
+  {
+   "id": "f009",
+   "topic": "nutrition",
+   "title": "Protein for active people",
+   "text": "The International Society of Sports Nutrition recommends 1.4–2.0 g of protein per kg of body weight per day for most people who exercise.",
+   "source": "Jäger et al., ISSN position stand: protein and exercise",
+   "year": 2017
+  },
+  {
+   "id": "f010",
+   "topic": "nutrition",
+   "title": "More protein isn't always better",
+   "text": "A meta-analysis of 49 studies found that the extra muscle gain from protein, alongside strength training, levels off at around 1.6 g/kg per day.",
+   "source": "Morton et al., British Journal of Sports Medicine",
+   "year": 2018
+  },
+  {
+   "id": "f011",
+   "topic": "nutrition",
+   "title": "Spread your protein",
+   "text": "The ISSN suggests 20–40 g of protein per meal, spread out every 3–4 hours through the day.",
+   "source": "Jäger et al., ISSN position stand: protein and exercise",
+   "year": 2017
+  },
+  {
+   "id": "f012",
+   "topic": "workout",
+   "title": "Weekly sets matter",
+   "text": "A meta-analysis found that 10 or more weekly sets per muscle group led to more muscle growth than fewer than 5.",
+   "source": "Schoenfeld et al., Journal of Sports Sciences",
+   "year": 2017
+  },
+  {
+   "id": "f013",
+   "topic": "workout",
+   "title": "Twice a week",
+   "text": "A meta-analysis found that training each muscle group twice a week was linked to more growth than once a week.",
+   "source": "Schoenfeld et al., Sports Medicine",
+   "year": 2016
+  },
+  {
+   "id": "f014",
+   "topic": "workout",
+   "title": "Rest between sets",
+   "text": "In a study of trained lifters, those who rested 3 minutes between sets gained more strength and muscle than those who rested 1 minute.",
+   "source": "Schoenfeld et al., Journal of Strength and Conditioning Research",
+   "year": 2016
+  },
+  {
+   "id": "f015",
+   "topic": "workout",
+   "title": "Light and heavy both work",
+   "text": "A meta-analysis found similar muscle growth with light and heavy loads when sets are hard enough. Heavy loads are better for maximal strength.",
+   "source": "Schoenfeld et al., Journal of Strength and Conditioning Research",
+   "year": 2017
+  },
+  {
+   "id": "f016",
+   "topic": "workout",
+   "title": "No need to hit failure every set",
+   "text": "A meta-analysis found no meaningful difference in muscle growth between training to failure and stopping a few reps short.",
+   "source": "Grgic et al., Journal of Sport and Health Science",
+   "year": 2022
+  },
+  {
+   "id": "f017",
+   "topic": "workout",
+   "title": "The secret of the first weeks",
+   "text": "Most of the strength you gain in your first weeks of training comes from your nervous system learning to use your muscles better, not from muscle growth.",
+   "source": "Moritani & deVries, American Journal of Physical Medicine",
+   "year": 1979
+  },
+  {
+   "id": "f018",
+   "topic": "workout",
+   "title": "Muscle memory is real",
+   "text": "In one study, people who returned to training after a break regained muscle faster than the first time; muscle seems to keep an epigenetic memory.",
+   "source": "Seaborne et al., Scientific Reports",
+   "year": 2018
+  },
+  {
+   "id": "f019",
+   "topic": "recovery",
+   "title": "Next-day soreness",
+   "text": "Delayed-onset muscle soreness usually peaks 24–72 hours after training and fades on its own within a few days.",
+   "source": "Cheung et al., Sports Medicine",
+   "year": 2003
+  },
+  {
+   "id": "f020",
+   "topic": "recovery",
+   "title": "Stretching and soreness",
+   "text": "A Cochrane review found that stretching before or after exercise doesn't meaningfully reduce next-day muscle soreness.",
+   "source": "Herbert et al., Cochrane Database of Systematic Reviews",
+   "year": 2011
+  },
+  {
+   "id": "f021",
+   "topic": "recovery",
+   "title": "48 hours for the same muscle",
+   "text": "The American College of Sports Medicine recommends at least 48 hours between strength sessions that train the same muscle group.",
+   "source": "Garber et al., ACSM position stand, Med Sci Sports Exerc",
+   "year": 2011
+  },
+  {
+   "id": "f022",
+   "topic": "workout",
+   "title": "When to add weight",
+   "text": "The ACSM suggests raising the load by 2–10% once you can beat your target reps by 1–2 on two sessions in a row.",
+   "source": "ACSM position stand: progression models, Med Sci Sports Exerc",
+   "year": 2009
+  },
+  {
+   "id": "f023",
+   "topic": "health",
+   "title": "Strength training and longevity",
+   "text": "A meta-analysis linked 30–60 minutes of muscle-strengthening activity per week to a roughly 10–17% lower risk of death from all causes.",
+   "source": "Momma et al., British Journal of Sports Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f024",
+   "topic": "health",
+   "title": "Grip strength",
+   "text": "In the PURE study of nearly 140,000 people in 17 countries, every 5 kg drop in grip strength was linked to a 16% higher risk of death.",
+   "source": "Leong et al., The Lancet (PURE study)",
+   "year": 2015
+  },
+  {
+   "id": "f025",
+   "topic": "movement",
+   "title": "How many steps?",
+   "text": "An analysis of 15 studies found risk of death falls as daily steps rise, levelling off around 8,000–10,000 steps under age 60 and 6,000–8,000 over 60.",
+   "source": "Paluch et al., The Lancet Public Health",
+   "year": 2022
+  },
+  {
+   "id": "f026",
+   "topic": "movement",
+   "title": "One-minute bursts",
+   "text": "In data from 25,000 non-exercisers, three 1–2 minute bursts of vigorous daily activity (stairs, fast walking) were linked to about 40% lower risk of death.",
+   "source": "Stamatakis et al., Nature Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f027",
+   "topic": "movement",
+   "title": "Weekend warriors",
+   "text": "In one study, people who packed the recommended weekly activity into just 1–2 days saw health benefits close to those who moved every day.",
+   "source": "O'Donovan et al., JAMA Internal Medicine",
+   "year": 2017
+  },
+  {
+   "id": "f028",
+   "topic": "movement",
+   "title": "The antidote to sitting",
+   "text": "A meta-analysis of over a million people suggests 60–75 minutes a day of moderate activity cancels out the extra risk linked to sitting a lot.",
+   "source": "Ekelund et al., The Lancet",
+   "year": 2016
+  },
+  {
+   "id": "f029",
+   "topic": "movement",
+   "title": "Break up your sitting",
+   "text": "In one trial, breaking up sitting with 2 minutes of light walking every 20 minutes reduced post-meal blood sugar and insulin spikes.",
+   "source": "Dunstan et al., Diabetes Care",
+   "year": 2012
+  },
+  {
+   "id": "f030",
+   "topic": "movement",
+   "title": "A short walk after meals",
+   "text": "A meta-analysis found that even 2–5 minutes of light walking after a meal reduces the rise in blood sugar.",
+   "source": "Buffey et al., Sports Medicine",
+   "year": 2022
+  },
+  {
+   "id": "f031",
+   "topic": "mind",
+   "title": "Movement and mood",
+   "text": "According to the WHO, regular physical activity helps reduce symptoms of depression and anxiety and supports thinking and learning.",
+   "source": "WHO, Physical Activity Guidelines",
+   "year": 2020
+  },
+  {
+   "id": "f032",
+   "topic": "mind",
+   "title": "Walking and memory",
+   "text": "In a year-long study, adults who did regular aerobic exercise saw the hippocampus, a brain region tied to memory, grow by about 2%.",
+   "source": "Erickson et al., PNAS",
+   "year": 2011
+  },
+  {
+   "id": "f033",
+   "topic": "sleep",
+   "title": "Exercise and sleep",
+   "text": "A meta-analysis found that regular exercise improves sleep quality and helps you fall asleep faster.",
+   "source": "Kredlow et al., Journal of Behavioral Medicine",
+   "year": 2015
+  },
+  {
+   "id": "f034",
+   "topic": "sleep",
+   "title": "Caffeine's long shadow",
+   "text": "In one study, 400 mg of caffeine taken even 6 hours before bed cut total sleep by more than an hour.",
+   "source": "Drake et al., Journal of Clinical Sleep Medicine",
+   "year": 2013
+  },
+  {
+   "id": "f035",
+   "topic": "sleep",
+   "title": "A safe amount of caffeine",
+   "text": "According to EFSA, up to 400 mg of caffeine a day, and up to 200 mg at once, raises no safety concerns for healthy adults. The limit is lower in pregnancy.",
+   "source": "EFSA, Scientific opinion on the safety of caffeine",
+   "year": 2015
+  },
+  {
+   "id": "f036",
+   "topic": "sleep",
+   "title": "Alcohol and sleep",
+   "text": "A review found that alcohol before bed may help you fall asleep faster, but it disrupts the second half of the night and reduces REM sleep.",
+   "source": "Ebrahim et al., Alcoholism: Clinical and Experimental Research",
+   "year": 2013
+  },
+  {
+   "id": "f037",
+   "topic": "sleep",
+   "title": "Sleep and testosterone",
+   "text": "In a study of young, healthy men, one week of 5-hour nights lowered daytime testosterone levels by 10–15%.",
+   "source": "Leproult & Van Cauter, JAMA",
+   "year": 2011
+  },
+  {
+   "id": "f038",
+   "topic": "sleep",
+   "title": "More sleep, better performance",
+   "text": "In a study of Stanford basketball players, those who extended their sleep sprinted faster and improved free-throw and three-point accuracy by about 9%.",
+   "source": "Mah et al., Sleep",
+   "year": 2011
+  },
+  {
+   "id": "f039",
+   "topic": "sleep",
+   "title": "Short sleep and appetite",
+   "text": "In one study, two nights of 4-hour sleep raised the hunger hormone ghrelin, lowered the fullness hormone leptin and increased hunger.",
+   "source": "Spiegel et al., Annals of Internal Medicine",
+   "year": 2004
+  },
+  {
+   "id": "f040",
+   "topic": "sleep",
+   "title": "A short nap",
+   "text": "In a NASA study of long-haul pilots, a nap averaging 26 minutes improved performance by 34% and alertness by 54%.",
+   "source": "Rosekind et al., NASA Ames Research Center",
+   "year": 1995
+  },
+  {
+   "id": "f041",
+   "topic": "sleep",
+   "title": "For better sleep",
+   "text": "The CDC recommends going to bed and getting up at the same time each day, keeping your room dark, quiet and comfortable, and putting devices away before bed.",
+   "source": "CDC, Tips for better sleep"
+  },
+  {
+   "id": "f042",
+   "topic": "water",
+   "title": "The 2% line",
+   "text": "According to the ACSM, losing fluid worth more than 2% of body weight can hurt endurance and mental performance, especially in the heat.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f043",
+   "topic": "water",
+   "title": "Weigh your sweat",
+   "text": "Weighing yourself before and after training shows how much you sweat: about 1 kg lost equals roughly 1 litre of fluid.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f044",
+   "topic": "water",
+   "title": "Too much is harmful too",
+   "text": "Drinking far more than you sweat during exercise can, in rare cases, dangerously lower the sodium in your blood.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f045",
+   "topic": "water",
+   "title": "Coffee counts as fluid",
+   "text": "In a study of regular coffee drinkers, moderate amounts of coffee hydrated as well as water.",
+   "source": "Killer et al., PLoS ONE",
+   "year": 2014
+  },
+  {
+   "id": "f046",
+   "topic": "water",
+   "title": "The urine color clue",
+   "text": "According to the ACSM, pale yellow urine is a simple sign you're drinking enough. A darker color can mean you need more.",
+   "source": "Sawka et al., ACSM position stand: exercise and fluid replacement",
+   "year": 2007
+  },
+  {
+   "id": "f047",
+   "topic": "nutrition",
+   "title": "Where calories come from",
+   "text": "One gram of protein or carbohydrate gives about 4 calories, fat gives 9 and alcohol gives 7. The app's macro numbers use these factors too.",
+   "source": "FAO, Food energy: methods of analysis and conversion factors",
+   "year": 2003
+  },
+  {
+   "id": "f048",
+   "topic": "nutrition",
+   "title": "Fiber target",
+   "text": "EFSA considers 25 g of fiber a day adequate for adults. Vegetables, fruit, beans and whole grains are the main sources.",
+   "source": "EFSA, Dietary reference values for carbohydrates and dietary fibre",
+   "year": 2010
+  },
+  {
+   "id": "f049",
+   "topic": "nutrition",
+   "title": "Alcohol after training",
+   "text": "In one study, alcohol after training reduced muscle protein synthesis by about 24%, even when taken with protein.",
+   "source": "Parr et al., PLoS ONE",
+   "year": 2014
+  },
+  {
+   "id": "f050",
+   "topic": "nutrition",
+   "title": "Protein rhythm",
+   "text": "In one study, 20 g of protein every 3 hours over 12 hours boosted muscle protein synthesis more than splitting the same amount less or more often.",
+   "source": "Areta et al., Journal of Physiology",
+   "year": 2013
+  },
+  {
+   "id": "f051",
+   "topic": "nutrition",
+   "title": "Protein before bed",
+   "text": "In a 12-week study, young adults who did strength training and had protein before bed gained more strength and muscle than those who didn't.",
+   "source": "Snijders et al., Journal of Nutrition",
+   "year": 2015
+  },
+  {
+   "id": "f052",
+   "topic": "nutrition",
+   "title": "Creatine",
+   "text": "According to the ISSN, creatine is one of the most researched and effective supplements for high-intensity exercise and is safe for healthy people. The daily maintenance dose is 3–5 g.",
+   "source": "Kreider et al., ISSN position stand: creatine",
+   "year": 2017
+  },
+  {
+   "id": "f053",
+   "topic": "nutrition",
+   "title": "Pre-workout caffeine",
+   "text": "According to the ISSN, 3–6 mg of caffeine per kg of body weight, usually taken about 60 minutes before exercise, improves performance.",
+   "source": "Guest et al., ISSN position stand: caffeine",
+   "year": 2021
+  },
+  {
+   "id": "f054",
+   "topic": "nutrition",
+   "title": "Fish every week",
+   "text": "The American Heart Association recommends 1–2 seafood meals a week for heart health.",
+   "source": "Rimm et al., AHA science advisory, Circulation",
+   "year": 2018
+  },
+  {
+   "id": "f055",
+   "topic": "nutrition",
+   "title": "The healthy plate",
+   "text": "Harvard's Healthy Eating Plate suggests filling half your plate with vegetables and fruit, a quarter with whole grains and a quarter with protein.",
+   "source": "Harvard T.H. Chan School of Public Health, Healthy Eating Plate",
+   "year": 2011
+  },
+  {
+   "id": "f056",
+   "topic": "body",
+   "title": "Why the scale jumps around",
+   "text": "Every gram of glycogen stored in muscle and liver holds about 3 g of water. That's why your weight can shift day to day with food and training.",
+   "source": "Olsson & Saltin, Acta Physiologica Scandinavica",
+   "year": 1970
+  },
+  {
+   "id": "f057",
+   "topic": "habits",
+   "title": "How long does a habit take?",
+   "text": "In one study, a new behavior took a median of 66 days to become automatic, ranging from 18 to 254 days. Missing an occasional day didn't derail the process.",
+   "source": "Lally et al., European Journal of Social Psychology",
+   "year": 2010
+  },
+  {
+   "id": "f058",
+   "topic": "habits",
+   "title": "If–then plans",
+   "text": "A meta-analysis of 94 studies found that making plans in the form \"If X happens, I'll do Y\" clearly improves goal attainment.",
+   "source": "Gollwitzer & Sheeran, Advances in Experimental Social Psychology",
+   "year": 2006
+  },
+  {
+   "id": "f059",
+   "topic": "habits",
+   "title": "The power of tracking",
+   "text": "A meta-analysis of 138 studies found that monitoring progress helps people reach goals, and the effect was stronger when progress was written down.",
+   "source": "Harkin et al., Psychological Bulletin",
+   "year": 2016
+  },
+  {
+   "id": "f060",
+   "topic": "mind",
+   "title": "Be kind to yourself",
+   "text": "In a series of experiments, people who treated themselves with kindness after a mistake were more motivated to improve.",
+   "source": "Breines & Chen, Personality and Social Psychology Bulletin",
+   "year": 2012
+  },
+  {
+   "id": "f061",
+   "topic": "mind",
+   "title": "Training with music",
+   "text": "A meta-analysis found that listening to music during exercise improves mood and performance and makes the effort feel easier.",
+   "source": "Terry et al., Psychological Bulletin",
+   "year": 2020
+  },
+  {
+   "id": "f062",
+   "topic": "recovery",
+   "title": "Ice baths and muscle",
+   "text": "In a 12-week study, people who took regular cold-water baths after strength training gained less muscle and strength than those who did an active cool-down.",
+   "source": "Roberts et al., Journal of Physiology",
+   "year": 2015
+  },
+  {
+   "id": "f063",
+   "topic": "recovery",
+   "title": "Warm-ups prevent injuries",
+   "text": "In a study of young football players, a structured warm-up program (FIFA 11+) cut injuries by about a third.",
+   "source": "Soligard et al., BMJ",
+   "year": 2008
+  }
+ ]
+}
