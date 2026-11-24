@@ -63,11 +63,28 @@ void main() {
     expect(latest!.last.value, 82.5);
     expect(find.text('KAYITLI'), findsOneWidget);
 
-    // Geri al → son kayıt silinir.
+    // İkinci kayıt: 82,6.
+    await tester.tap(find.text('+0,1'));
+    await tester.pump();
+    await tester.tap(find.text('KAYDET · 82,6 KG'));
+    await _settle(tester);
+
+    // Geri al (1): 82,6 silinir, düğme 82,5'e döner.
+    await tester.tap(find.text('GERİ AL'));
+    await _settle(tester);
+    latest = await tester.runAsync(() => repo.watchHistory(BodyMetric.weight).first);
+    expect(latest!.last.value, 82.5);
+    expect(find.text('KAYITLI'), findsOneWidget);
+    expect(find.text('KAYDET · 82,5 KG'), findsOneWidget);
+
+    // Geri al (2): 82,5 de silinir, düğme 82,4'e döner, tuş kaybolur.
     await tester.tap(find.text('GERİ AL'));
     await _settle(tester);
     latest = await tester.runAsync(() => repo.watchHistory(BodyMetric.weight).first);
     expect(latest!.last.value, 82.4);
+    expect(find.text('KAYITLI'), findsOneWidget);
+    expect(find.text('KAYDET · 82,4 KG'), findsOneWidget);
+    expect(find.text('GERİ AL'), findsNothing);
 
     // Başka ölçüye geç: kayıt yok → ilk kayıt.
     await tester.tap(find.text('BEL'));

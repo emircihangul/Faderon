@@ -33,8 +33,8 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
   /// Düğmede ayarlanan ama henüz kaydedilmemiş değerler (metrik).
   final _draft = <BodyMetric, double>{};
 
-  /// Son kaydedilen ölçüm ("Geri al" için).
-  String? _lastSavedId;
+  /// Bu ekranda yapılan kayıtlar, eskiden yeniye ("Geri al" sırayla siler).
+  final _saved = <(String, BodyMetric)>[];
 
   /// LCD'de kısa süre gösterilen mesaj ("KAYDEDİLDİ").
   String? _flash;
@@ -61,7 +61,7 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
           await ref.read(bodyRepositoryProvider).addMeasurement(m, metricValue);
       if (!mounted) return;
       HapticFeedback.mediumImpact();
-      setState(() => _lastSavedId = id);
+      setState(() => _saved.add((id, m)));
       _showFlash(l10n.bodySaved);
     } on ArgumentError catch (e) {
       if (!mounted) return;
@@ -70,13 +70,18 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
     }
   }
 
+  /// En son kaydı siler; düğme de o ölçünün (artık) son kaydına döner.
   Future<void> _undo() async {
-    final id = _lastSavedId;
-    if (id == null) return;
+    if (_saved.isEmpty) return;
+    final (id, metric) = _saved.removeLast();
     final l10n = AppLocalizations.of(context);
     await ref.read(bodyRepositoryProvider).deleteMeasurement(id);
     if (!mounted) return;
-    setState(() => _lastSavedId = null);
+    HapticFeedback.lightImpact();
+    setState(() {
+      _draft.remove(metric);
+      _selected = metric;
+    });
     _showFlash(l10n.bodyUndone);
   }
 
@@ -364,7 +369,7 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
         const SizedBox(height: KonsolSpacing.l),
         Row(
           children: [
-            if (_lastSavedId != null) ...[
+            if (_saved.isNotEmpty) ...[
               KonsolKey(label: l10n.undo, height: 48, onPressed: _undo),
               const SizedBox(width: KonsolSpacing.s),
             ],
