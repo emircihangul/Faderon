@@ -248,4 +248,42 @@ void main() {
           throwsArgumentError);
     });
   });
+
+  group('zor gün', () {
+    test('aç / kapat, su hedefi yarıya iner', () async {
+      expect((await repo.watchEasyDay(today).first).isEasy, isFalse);
+      expect(await repo.toggleEasyDay(today), EasyDayToggle.enabled);
+
+      final st = await repo.watchEasyDay(today).first;
+      expect(st.isEasy, isTrue);
+      expect(st.usedThisMonth, 1);
+      expect(st.remaining, 3);
+      expect((await water()).goalMl, 1250);
+
+      expect(await repo.toggleEasyDay(today), EasyDayToggle.disabled);
+      expect((await repo.watchEasyDay(today).first).isEasy, isFalse);
+      expect((await water()).goalMl, 2500);
+    });
+
+    test('ayda en fazla 4 hak; geçen ayınkiler sayılmaz', () async {
+      await markEasy('2026-10-30');
+      for (final d in ['2026-11-02', '2026-11-05', '2026-11-09', '2026-11-12']) {
+        await markEasy(d);
+      }
+      final st = await repo.watchEasyDay(today).first;
+      expect(st.usedThisMonth, 4);
+      expect(st.canEnable, isFalse);
+      expect(await repo.toggleEasyDay(today), EasyDayToggle.limitReached);
+      expect((await repo.watchEasyDay(today).first).isEasy, isFalse);
+    });
+
+    test('ay sınırları', () {
+      expect(HabitsRepository.monthOf('2026-11-23'),
+          ('2026-11-01', '2026-11-30'));
+      expect(HabitsRepository.monthOf('2028-02-10'),
+          ('2028-02-01', '2028-02-29'));
+      expect(HabitsRepository.monthOf('2026-12-31'),
+          ('2026-12-01', '2026-12-31'));
+    });
+  });
 }

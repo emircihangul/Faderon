@@ -250,4 +250,20 @@ class HabitsDao extends DatabaseAccessor<AppDatabase> with _$HabitsDaoMixin {
         await (select(_db.userProfile)..limit(1)).getSingleOrNull();
     return profile?.easyDayScale ?? 0.5;
   }
+
+  /// Ayda kullanılabilecek zor gün sayısı (profil; varsayılan 4).
+  Future<int> easyDaysPerMonth() async {
+    final profile =
+        await (select(_db.userProfile)..limit(1)).getSingleOrNull();
+    return profile?.easyDaysPerMonth ?? 4;
+  }
+
+  Future<void> insertEasyDay(String day, {required int createdAt}) =>
+      into(_db.easyDays).insert(
+        EasyDaysCompanion.insert(day: day, createdAt: createdAt),
+        mode: InsertMode.insertOrIgnore,
+      );
+
+  Future<void> deleteEasyDay(String day) =>
+      (delete(_db.easyDays)..where((t) => t.day.equals(day))).go();
 }

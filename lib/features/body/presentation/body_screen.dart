@@ -153,13 +153,13 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
                 DateFormat.MMMd(code).format(DateTime.now()), locale),
           ),
           const SizedBox(height: KonsolSpacing.m),
-          _Panel(
+          KonsolPanel(
             title: l10n.bodySelectMetric,
             trailing: l10n.bodyLastChange,
             child: _metricGrid(summaryOf, units, l10n, locale),
           ),
           const SizedBox(height: KonsolSpacing.m),
-          _Panel(
+          KonsolPanel(
             title: '$name · $unit',
             trailingWidget: Row(
               mainAxisSize: MainAxisSize.min,
@@ -177,7 +177,7 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
                 units, l10n, code),
           ),
           const SizedBox(height: KonsolSpacing.m),
-          _Panel(
+          KonsolPanel(
             title: history.isEmpty
                 ? name
                 : '${l10n.bodyLastEntries(history.length)} · $name',
@@ -442,59 +442,6 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
               const Expanded(child: SizedBox()),
           ],
         ),
-      ),
-    );
-  }
-}
-
-/// Konsol paneli: başlık satırı (etiket + sağda bilgi) ve içerik.
-class _Panel extends StatelessWidget {
-  const _Panel({
-    required this.title,
-    this.trailing,
-    this.trailingWidget,
-    required this.child,
-  });
-
-  final String title;
-  final String? trailing;
-  final Widget? trailingWidget;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    final k = context.konsol;
-    final locale = Localizations.localeOf(context);
-    final label = KonsolText.label.copyWith(color: k.inkMuted);
-    return Container(
-      padding: const EdgeInsets.all(KonsolSpacing.m),
-      decoration: BoxDecoration(
-        color: k.panel,
-        borderRadius: KonsolRadii.panelBr,
-        border: Border.all(color: k.line),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              Expanded(
-                child: Text(
-                  konsolUpper(title, locale),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: label,
-                ),
-              ),
-              if (trailingWidget != null)
-                trailingWidget!
-              else if (trailing != null)
-                Text(konsolUpper(trailing!, locale), style: label),
-            ],
-          ),
-          const SizedBox(height: KonsolSpacing.s),
-          child,
-        ],
       ),
     );
   }

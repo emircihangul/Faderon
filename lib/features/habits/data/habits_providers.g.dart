@@ -290,3 +290,87 @@ final class SleepStatusFamily extends $Family
   @override
   String toString() => r'sleepStatusProvider';
 }
+
+/// Zor gün durumu ve bu ayki hak.
+
+@ProviderFor(easyDayStatus)
+final easyDayStatusProvider = EasyDayStatusFamily._();
+
+/// Zor gün durumu ve bu ayki hak.
+
+final class EasyDayStatusProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<EasyDayStatus>,
+          EasyDayStatus,
+          Stream<EasyDayStatus>
+        >
+    with $FutureModifier<EasyDayStatus>, $StreamProvider<EasyDayStatus> {
+  /// Zor gün durumu ve bu ayki hak.
+  EasyDayStatusProvider._({
+    required EasyDayStatusFamily super.from,
+    required String super.argument,
+  }) : super(
+         retry: null,
+         name: r'easyDayStatusProvider',
+         isAutoDispose: true,
+         dependencies: null,
+         $allTransitiveDependencies: null,
+       );
+
+  @override
+  String debugGetCreateSourceHash() => _$easyDayStatusHash();
+
+  @override
+  String toString() {
+    return r'easyDayStatusProvider'
+        ''
+        '($argument)';
+  }
+
+  @$internal
+  @override
+  $StreamProviderElement<EasyDayStatus> $createElement(
+    $ProviderPointer pointer,
+  ) => $StreamProviderElement(pointer);
+
+  @override
+  Stream<EasyDayStatus> create(Ref ref) {
+    final argument = this.argument as String;
+    return easyDayStatus(ref, argument);
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return other is EasyDayStatusProvider && other.argument == argument;
+  }
+
+  @override
+  int get hashCode {
+    return argument.hashCode;
+  }
+}
+
+String _$easyDayStatusHash() => r'56c5f13baecaea8ebd66c57ca5c0c48ee36d47bc';
+
+/// Zor gün durumu ve bu ayki hak.
+
+final class EasyDayStatusFamily extends $Family
+    with $FunctionalFamilyOverride<Stream<EasyDayStatus>, String> {
+  EasyDayStatusFamily._()
+    : super(
+        retry: null,
+        name: r'easyDayStatusProvider',
+        dependencies: null,
+        $allTransitiveDependencies: null,
+        isAutoDispose: true,
+      );
+
+  /// Zor gün durumu ve bu ayki hak.
+
+  EasyDayStatusProvider call(String day) =>
+      EasyDayStatusProvider._(argument: day, from: this);
+
+  @override
+  String toString() => r'easyDayStatusProvider';
+}

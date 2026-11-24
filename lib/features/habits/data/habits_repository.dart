@@ -230,6 +230,44 @@ class HabitsRepository {
         orderIndex: h.orderIndex,
       );
 
+  // ---------- Zor gün ----------
+
+  /// Ayın ilk ve son günü: '2026-11-23' → ('2026-11-01', '2026-11-30').
+  static (String, String) monthOf(String day) {
+    final d = parseDayKey(day);
+    return (
+      dayKey(DateTime(d.year, d.month, 1)),
+      dayKey(DateTime(d.year, d.month + 1, 0)),
+    );
+  }
+
+  Stream<EasyDayStatus> watchEasyDay(String day) =>
+      _dao.watchData(() => _easyDay(day));
+
+  Future<EasyDayStatus> _easyDay(String day) async {
+    final (first, last) = monthOf(day);
+    final used = await _dao.easyDaysBetween(first, last);
+    return EasyDayStatus(
+      day: day,
+      isEasy: used.contains(day),
+      usedThisMonth: used.length,
+      perMonth: await _dao.easyDaysPerMonth(),
+      scale: await _dao.easyDayScale(),
+    );
+  }
+
+  /// O günü zor gün yapar ya da geri alır. Ayın hakkı dolduysa açmaz.
+  Future<EasyDayToggle> toggleEasyDay(String day) async {
+    final status = await _easyDay(day);
+    if (status.isEasy) {
+      await _dao.deleteEasyDay(day);
+      return EasyDayToggle.disabled;
+    }
+    if (!status.canEnable) return EasyDayToggle.limitReached;
+    await _dao.insertEasyDay(day, createdAt: _nowMs());
+    return EasyDayToggle.enabled;
+  }
+
   // ---------- Uyku ----------
 
   Stream<SleepStatus> watchSleep(String today) =>

@@ -168,5 +168,146 @@
         "type": "String"
       }
     }
-  }
+  },
+  "water": "Water",
+  "waterGoal": "Goal {value} ml",
+  "@waterGoal": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "waterLeft": "{value} ml left",
+  "@waterLeft": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "waterReached": "Water goal reached",
+  "waterGlass": "Glass",
+  "waterCan": "Can",
+  "waterBottle": "Bottle",
+  "addWaterAmount": "Add {value} ml",
+  "@addWaterAmount": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "undoWater": "Undo last water entry",
+  "streakDays": "{count, plural, =1{1-day streak} other{{count}-day streak}}",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "streakShort": "Streak {count}",
+  "@streakShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "easyDay": "Easy day",
+  "easyDayOn": "Easy day · goals {percent}% · streak protected",
+  "@easyDayOn": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "easyDayLeft": "{count, plural, =0{No easy days left this month} =1{1 easy day left this month} other{{count} easy days left this month}}",
+  "@easyDayLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "easyDayLimit": "You've used all your easy days this month",
+  "habits": "Habits",
+  "habitsLast7": "Last 7 days · streak",
+  "habitsEmpty": "No habits yet. Add your first one.",
+  "habitDo": "Do",
+  "habitDone": "Done",
+  "addHabit": "Add habit",
+  "habitName": "Name",
+  "habitNameHint": "e.g. Vitamins, Reading",
+  "habitKindCheck": "Yes / no",
+  "habitKindCount": "Number",
+  "habitTarget": "Daily target",
+  "habitUnit": "Unit (optional)",
+  "habitUnitHint": "e.g. pages",
+  "habitStep": "Step",
+  "habitInvalid": "Enter a name and a target above 0.",
+  "removeHabit": "Remove habit",
+  "removeHabitQuestion": "Remove \"{name}\"? Its past entries are kept.",
+  "@removeHabitQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "remove": "Remove",
+  "sleep": "Sleep",
+  "sleepLastNight": "Last night",
+  "sleepNoEntry": "No entry for last night yet",
+  "sleepLog": "Sleep log",
+  "bedTime": "Bed",
+  "wakeTime": "Wake",
+  "sleepEarlier": "15 minutes earlier",
+  "sleepLater": "15 minutes later",
+  "sleepQuality": "Quality · optional",
+  "sleepQuality1": "Poor",
+  "sleepQuality2": "Fair",
+  "sleepQuality3": "OK",
+  "sleepQuality4": "Good",
+  "sleepQuality5": "Great",
+  "sleepGoal": "Goal {value}",
+  "@sleepGoal": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepLast7": "Last 7 nights",
+  "sleepAverage": "Avg {value}",
+  "@sleepAverage": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepWakeDay": "Woke up {value}",
+  "@sleepWakeDay": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursMinutes": "{h}h {m}m",
+  "@hoursMinutes": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteEntry": "Delete entry",
+  "saved": "Saved"
 }

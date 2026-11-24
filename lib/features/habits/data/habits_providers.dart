@@ -22,3 +22,8 @@ Stream<List<HabitStatus>> habitStatuses(Ref ref, String day) =>
 @riverpod
 Stream<SleepStatus> sleepStatus(Ref ref, String day) =>
     ref.watch(habitsRepositoryProvider).watchSleep(day);
+
+/// Zor gün durumu ve bu ayki hak.
+@riverpod
+Stream<EasyDayStatus> easyDayStatus(Ref ref, String day) =>
+    ref.watch(habitsRepositoryProvider).watchEasyDay(day);

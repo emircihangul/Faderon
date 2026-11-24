@@ -6,6 +6,7 @@ export '../../../app/konsol_tokens.dart';
 export 'fader.dart';
 export 'knob.dart';
 export 'konsol_key.dart';
+export 'konsol_panel.dart';
 export 'konsol_pressable.dart';
 export 'lcd_ticker.dart';
 export 'led_ladder.dart';

@@ -5,6 +5,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../core/widgets/konsol/konsol_gallery_screen.dart';
 import '../features/body/presentation/body_screen.dart';
 import '../features/habits/presentation/habits_screen.dart';
+import '../features/habits/presentation/sleep_screen.dart';
 import '../features/nutrition/presentation/nutrition_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/today/presentation/today_screen.dart';
@@ -32,6 +33,9 @@ abstract final class Routes {
   static const nutrition = '/nutrition';
   static const body = '/body';
   static const habits = '/habits';
+
+  /// Uyku kaydı (Alışkanlıklar sekmesinin içinde).
+  static const sleep = '/habits/sleep';
   static const settings = '/settings';
 
   /// Geliştirici: Konsol bileşen galerisi (sadece debug).
@@ -70,7 +74,18 @@ GoRouter router(Ref ref) {
           ]),
           _branch(Routes.nutrition, const NutritionScreen()),
           _branch(Routes.body, const BodyScreen()),
-          _branch(Routes.habits, const HabitsScreen()),
+          StatefulShellBranch(routes: [
+            GoRoute(
+              path: Routes.habits,
+              builder: (context, state) => const HabitsScreen(),
+              routes: [
+                GoRoute(
+                  path: 'sleep',
+                  builder: (context, state) => const SleepScreen(),
+                ),
+              ],
+            ),
+          ]),
         ],
       ),
       // Ayarlar alt menünün üstünde, tam ekran açılır.

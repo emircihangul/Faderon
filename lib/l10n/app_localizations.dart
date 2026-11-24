@@ -799,6 +799,330 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Increase by {value}'**
   String increaseBy(String value);
+
+  /// No description provided for @water.
+  ///
+  /// In en, this message translates to:
+  /// **'Water'**
+  String get water;
+
+  /// No description provided for @waterGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal {value} ml'**
+  String waterGoal(String value);
+
+  /// No description provided for @waterLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} ml left'**
+  String waterLeft(String value);
+
+  /// No description provided for @waterReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Water goal reached'**
+  String get waterReached;
+
+  /// No description provided for @waterGlass.
+  ///
+  /// In en, this message translates to:
+  /// **'Glass'**
+  String get waterGlass;
+
+  /// No description provided for @waterCan.
+  ///
+  /// In en, this message translates to:
+  /// **'Can'**
+  String get waterCan;
+
+  /// No description provided for @waterBottle.
+  ///
+  /// In en, this message translates to:
+  /// **'Bottle'**
+  String get waterBottle;
+
+  /// No description provided for @addWaterAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Add {value} ml'**
+  String addWaterAmount(String value);
+
+  /// No description provided for @undoWater.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo last water entry'**
+  String get undoWater;
+
+  /// No description provided for @streakDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1-day streak} other{{count}-day streak}}'**
+  String streakDays(int count);
+
+  /// No description provided for @streakShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak {count}'**
+  String streakShort(int count);
+
+  /// No description provided for @easyDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy day'**
+  String get easyDay;
+
+  /// No description provided for @easyDayOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy day · goals {percent}% · streak protected'**
+  String easyDayOn(int percent);
+
+  /// No description provided for @easyDayLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No easy days left this month} =1{1 easy day left this month} other{{count} easy days left this month}}'**
+  String easyDayLeft(int count);
+
+  /// No description provided for @easyDayLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve used all your easy days this month'**
+  String get easyDayLimit;
+
+  /// No description provided for @habits.
+  ///
+  /// In en, this message translates to:
+  /// **'Habits'**
+  String get habits;
+
+  /// No description provided for @habitsLast7.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 days · streak'**
+  String get habitsLast7;
+
+  /// No description provided for @habitsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No habits yet. Add your first one.'**
+  String get habitsEmpty;
+
+  /// No description provided for @habitDo.
+  ///
+  /// In en, this message translates to:
+  /// **'Do'**
+  String get habitDo;
+
+  /// No description provided for @habitDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get habitDone;
+
+  /// No description provided for @addHabit.
+  ///
+  /// In en, this message translates to:
+  /// **'Add habit'**
+  String get addHabit;
+
+  /// No description provided for @habitName.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get habitName;
+
+  /// No description provided for @habitNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Vitamins, Reading'**
+  String get habitNameHint;
+
+  /// No description provided for @habitKindCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes / no'**
+  String get habitKindCheck;
+
+  /// No description provided for @habitKindCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Number'**
+  String get habitKindCount;
+
+  /// No description provided for @habitTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily target'**
+  String get habitTarget;
+
+  /// No description provided for @habitUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit (optional)'**
+  String get habitUnit;
+
+  /// No description provided for @habitUnitHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. pages'**
+  String get habitUnitHint;
+
+  /// No description provided for @habitStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Step'**
+  String get habitStep;
+
+  /// No description provided for @habitInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a name and a target above 0.'**
+  String get habitInvalid;
+
+  /// No description provided for @removeHabit.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove habit'**
+  String get removeHabit;
+
+  /// No description provided for @removeHabitQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove \"{name}\"? Its past entries are kept.'**
+  String removeHabitQuestion(String name);
+
+  /// No description provided for @remove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get remove;
+
+  /// No description provided for @sleep.
+  ///
+  /// In en, this message translates to:
+  /// **'Sleep'**
+  String get sleep;
+
+  /// No description provided for @sleepLastNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Last night'**
+  String get sleepLastNight;
+
+  /// No description provided for @sleepNoEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'No entry for last night yet'**
+  String get sleepNoEntry;
+
+  /// No description provided for @sleepLog.
+  ///
+  /// In en, this message translates to:
+  /// **'Sleep log'**
+  String get sleepLog;
+
+  /// No description provided for @bedTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Bed'**
+  String get bedTime;
+
+  /// No description provided for @wakeTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Wake'**
+  String get wakeTime;
+
+  /// No description provided for @sleepEarlier.
+  ///
+  /// In en, this message translates to:
+  /// **'15 minutes earlier'**
+  String get sleepEarlier;
+
+  /// No description provided for @sleepLater.
+  ///
+  /// In en, this message translates to:
+  /// **'15 minutes later'**
+  String get sleepLater;
+
+  /// No description provided for @sleepQuality.
+  ///
+  /// In en, this message translates to:
+  /// **'Quality · optional'**
+  String get sleepQuality;
+
+  /// No description provided for @sleepQuality1.
+  ///
+  /// In en, this message translates to:
+  /// **'Poor'**
+  String get sleepQuality1;
+
+  /// No description provided for @sleepQuality2.
+  ///
+  /// In en, this message translates to:
+  /// **'Fair'**
+  String get sleepQuality2;
+
+  /// No description provided for @sleepQuality3.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get sleepQuality3;
+
+  /// No description provided for @sleepQuality4.
+  ///
+  /// In en, this message translates to:
+  /// **'Good'**
+  String get sleepQuality4;
+
+  /// No description provided for @sleepQuality5.
+  ///
+  /// In en, this message translates to:
+  /// **'Great'**
+  String get sleepQuality5;
+
+  /// No description provided for @sleepGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal {value}'**
+  String sleepGoal(String value);
+
+  /// No description provided for @sleepLast7.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 nights'**
+  String get sleepLast7;
+
+  /// No description provided for @sleepAverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Avg {value}'**
+  String sleepAverage(String value);
+
+  /// No description provided for @sleepWakeDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Woke up {value}'**
+  String sleepWakeDay(String value);
+
+  /// No description provided for @hoursMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{h}h {m}m'**
+  String hoursMinutes(int h, int m);
+
+  /// No description provided for @deleteEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete entry'**
+  String get deleteEntry;
+
+  /// No description provided for @saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get saved;
 }
 
 class _AppLocalizationsDelegate

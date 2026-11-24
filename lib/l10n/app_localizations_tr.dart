@@ -375,4 +375,196 @@ class AppLocalizationsTr extends AppLocalizations {
   String increaseBy(String value) {
     return '$value artır';
   }
+
+  @override
+  String get water => 'Su';
+
+  @override
+  String waterGoal(String value) {
+    return 'Hedef $value ml';
+  }
+
+  @override
+  String waterLeft(String value) {
+    return 'Kalan $value ml';
+  }
+
+  @override
+  String get waterReached => 'Su hedefi tamam';
+
+  @override
+  String get waterGlass => 'Bardak';
+
+  @override
+  String get waterCan => 'Kutu';
+
+  @override
+  String get waterBottle => 'Şişe';
+
+  @override
+  String addWaterAmount(String value) {
+    return '$value ml ekle';
+  }
+
+  @override
+  String get undoWater => 'Son su kaydını geri al';
+
+  @override
+  String streakDays(int count) {
+    return 'Seri $count gün';
+  }
+
+  @override
+  String streakShort(int count) {
+    return 'Seri $count';
+  }
+
+  @override
+  String get easyDay => 'Zor gün';
+
+  @override
+  String easyDayOn(int percent) {
+    return 'Zor gün · hedefler %$percent · seri korunur';
+  }
+
+  @override
+  String easyDayLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Bu ay $count zor gün hakkın kaldı',
+      zero: 'Bu ay zor gün hakkın kalmadı',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get easyDayLimit => 'Bu ayki zor gün haklarını kullandın';
+
+  @override
+  String get habits => 'Alışkanlıklar';
+
+  @override
+  String get habitsLast7 => 'Son 7 gün · seri';
+
+  @override
+  String get habitsEmpty => 'Henüz alışkanlık yok. İlkini ekle.';
+
+  @override
+  String get habitDo => 'Yap';
+
+  @override
+  String get habitDone => 'Yapıldı';
+
+  @override
+  String get addHabit => 'Alışkanlık ekle';
+
+  @override
+  String get habitName => 'Ad';
+
+  @override
+  String get habitNameHint => 'ör. Vitamin, Kitap';
+
+  @override
+  String get habitKindCheck => 'Evet / hayır';
+
+  @override
+  String get habitKindCount => 'Sayı';
+
+  @override
+  String get habitTarget => 'Günlük hedef';
+
+  @override
+  String get habitUnit => 'Birim (isteğe bağlı)';
+
+  @override
+  String get habitUnitHint => 'ör. sayfa';
+
+  @override
+  String get habitStep => 'Adım';
+
+  @override
+  String get habitInvalid => 'Bir ad ve 0\'dan büyük bir hedef gir.';
+
+  @override
+  String get removeHabit => 'Alışkanlığı kaldır';
+
+  @override
+  String removeHabitQuestion(String name) {
+    return '\"$name\" kaldırılsın mı? Geçmiş kayıtları silinmez.';
+  }
+
+  @override
+  String get remove => 'Kaldır';
+
+  @override
+  String get sleep => 'Uyku';
+
+  @override
+  String get sleepLastNight => 'Dün gece';
+
+  @override
+  String get sleepNoEntry => 'Dün gece için henüz kayıt yok';
+
+  @override
+  String get sleepLog => 'Uyku kaydı';
+
+  @override
+  String get bedTime => 'Yatış';
+
+  @override
+  String get wakeTime => 'Kalkış';
+
+  @override
+  String get sleepEarlier => '15 dakika geri';
+
+  @override
+  String get sleepLater => '15 dakika ileri';
+
+  @override
+  String get sleepQuality => 'Kalite · isteğe bağlı';
+
+  @override
+  String get sleepQuality1 => 'Kötü';
+
+  @override
+  String get sleepQuality2 => 'Zayıf';
+
+  @override
+  String get sleepQuality3 => 'Orta';
+
+  @override
+  String get sleepQuality4 => 'İyi';
+
+  @override
+  String get sleepQuality5 => 'Çok iyi';
+
+  @override
+  String sleepGoal(String value) {
+    return 'Hedef $value';
+  }
+
+  @override
+  String get sleepLast7 => 'Son 7 gece';
+
+  @override
+  String sleepAverage(String value) {
+    return 'Ort. $value';
+  }
+
+  @override
+  String sleepWakeDay(String value) {
+    return 'Kalkış günü $value';
+  }
+
+  @override
+  String hoursMinutes(int h, int m) {
+    return '${h}s ${m}dk';
+  }
+
+  @override
+  String get deleteEntry => 'Kaydı sil';
+
+  @override
+  String get saved => 'Kaydedildi';
 }

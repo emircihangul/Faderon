@@ -386,4 +386,203 @@ class AppLocalizationsEn extends AppLocalizations {
   String increaseBy(String value) {
     return 'Increase by $value';
   }
+
+  @override
+  String get water => 'Water';
+
+  @override
+  String waterGoal(String value) {
+    return 'Goal $value ml';
+  }
+
+  @override
+  String waterLeft(String value) {
+    return '$value ml left';
+  }
+
+  @override
+  String get waterReached => 'Water goal reached';
+
+  @override
+  String get waterGlass => 'Glass';
+
+  @override
+  String get waterCan => 'Can';
+
+  @override
+  String get waterBottle => 'Bottle';
+
+  @override
+  String addWaterAmount(String value) {
+    return 'Add $value ml';
+  }
+
+  @override
+  String get undoWater => 'Undo last water entry';
+
+  @override
+  String streakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count-day streak',
+      one: '1-day streak',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String streakShort(int count) {
+    return 'Streak $count';
+  }
+
+  @override
+  String get easyDay => 'Easy day';
+
+  @override
+  String easyDayOn(int percent) {
+    return 'Easy day · goals $percent% · streak protected';
+  }
+
+  @override
+  String easyDayLeft(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count easy days left this month',
+      one: '1 easy day left this month',
+      zero: 'No easy days left this month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get easyDayLimit => 'You\'ve used all your easy days this month';
+
+  @override
+  String get habits => 'Habits';
+
+  @override
+  String get habitsLast7 => 'Last 7 days · streak';
+
+  @override
+  String get habitsEmpty => 'No habits yet. Add your first one.';
+
+  @override
+  String get habitDo => 'Do';
+
+  @override
+  String get habitDone => 'Done';
+
+  @override
+  String get addHabit => 'Add habit';
+
+  @override
+  String get habitName => 'Name';
+
+  @override
+  String get habitNameHint => 'e.g. Vitamins, Reading';
+
+  @override
+  String get habitKindCheck => 'Yes / no';
+
+  @override
+  String get habitKindCount => 'Number';
+
+  @override
+  String get habitTarget => 'Daily target';
+
+  @override
+  String get habitUnit => 'Unit (optional)';
+
+  @override
+  String get habitUnitHint => 'e.g. pages';
+
+  @override
+  String get habitStep => 'Step';
+
+  @override
+  String get habitInvalid => 'Enter a name and a target above 0.';
+
+  @override
+  String get removeHabit => 'Remove habit';
+
+  @override
+  String removeHabitQuestion(String name) {
+    return 'Remove \"$name\"? Its past entries are kept.';
+  }
+
+  @override
+  String get remove => 'Remove';
+
+  @override
+  String get sleep => 'Sleep';
+
+  @override
+  String get sleepLastNight => 'Last night';
+
+  @override
+  String get sleepNoEntry => 'No entry for last night yet';
+
+  @override
+  String get sleepLog => 'Sleep log';
+
+  @override
+  String get bedTime => 'Bed';
+
+  @override
+  String get wakeTime => 'Wake';
+
+  @override
+  String get sleepEarlier => '15 minutes earlier';
+
+  @override
+  String get sleepLater => '15 minutes later';
+
+  @override
+  String get sleepQuality => 'Quality · optional';
+
+  @override
+  String get sleepQuality1 => 'Poor';
+
+  @override
+  String get sleepQuality2 => 'Fair';
+
+  @override
+  String get sleepQuality3 => 'OK';
+
+  @override
+  String get sleepQuality4 => 'Good';
+
+  @override
+  String get sleepQuality5 => 'Great';
+
+  @override
+  String sleepGoal(String value) {
+    return 'Goal $value';
+  }
+
+  @override
+  String get sleepLast7 => 'Last 7 nights';
+
+  @override
+  String sleepAverage(String value) {
+    return 'Avg $value';
+  }
+
+  @override
+  String sleepWakeDay(String value) {
+    return 'Woke up $value';
+  }
+
+  @override
+  String hoursMinutes(int h, int m) {
+    return '${h}h ${m}m';
+  }
+
+  @override
+  String get deleteEntry => 'Delete entry';
+
+  @override
+  String get saved => 'Saved';
 }

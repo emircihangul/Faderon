@@ -174,3 +174,33 @@ class SleepStatus {
   final int? averageMinutes;
   final StreakResult streak;
 }
+
+// ---------- Zor gün ----------
+
+class EasyDayStatus {
+  const EasyDayStatus({
+    required this.day,
+    required this.isEasy,
+    required this.usedThisMonth,
+    required this.perMonth,
+    required this.scale,
+  });
+
+  final String day;
+  final bool isEasy;
+
+  /// Bu ay işaretlenen zor gün sayısı (bugün dahil).
+  final int usedThisMonth;
+  final int perMonth;
+
+  /// Hedef çarpanı (0,5 → %50).
+  final double scale;
+
+  int get remaining => (perMonth - usedThisMonth).clamp(0, perMonth);
+
+  /// Bugün zor gün yapılabilir mi (zaten zor günse kapatılabilir).
+  bool get canEnable => isEasy || usedThisMonth < perMonth;
+}
+
+/// Zor gün tuşunun sonucu.
+enum EasyDayToggle { enabled, disabled, limitReached }
