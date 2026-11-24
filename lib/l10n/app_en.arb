@@ -309,5 +309,101 @@
     }
   },
   "deleteEntry": "Delete entry",
-  "saved": "Saved"
+  "saved": "Saved",
+  "nutritionCalories": "Calories",
+  "nutritionMacros": "Macros",
+  "nutritionProtein": "Protein",
+  "nutritionCarbs": "Carbs",
+  "nutritionFat": "Fat",
+  "nutritionProteinShort": "P",
+  "nutritionCarbsShort": "C",
+  "nutritionFatShort": "F",
+  "nutritionRemaining": "Left {kcal} kcal",
+  "@nutritionRemaining": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionOver": "Over by {kcal} kcal",
+  "@nutritionOver": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionGoalKcal": "Goal {kcal} kcal",
+  "@nutritionGoalKcal": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionGoals": "Goals",
+  "nutritionGoalsTitle": "Daily goals",
+  "nutritionGoalsDefault": "These are default goals. Tap Goals to set your own.",
+  "nutritionGoalsMacroSum": "Macros add up to {kcal} kcal",
+  "@nutritionGoalsMacroSum": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionGoalsInvalid": "Calories must be between 800 and 8000, macros 0–1000 g.",
+  "nutritionLast": "Last",
+  "mealBreakfast": "Breakfast",
+  "mealLunch": "Lunch",
+  "mealDinner": "Dinner",
+  "mealSnack": "Snack",
+  "mealSahur": "Suhoor",
+  "mealIftar": "Iftar",
+  "mealBreakfastShort": "Bkfst",
+  "mealLunchShort": "Lunch",
+  "mealDinnerShort": "Dinner",
+  "mealSnackShort": "Snack",
+  "nutritionFrequent": "Frequent",
+  "nutritionFrequentEmpty": "Foods you add show up here. Tap a pad to log it again, long-press to change the amount.",
+  "nutritionAddFood": "Add food",
+  "nutritionAdd": "Add",
+  "nutritionAdded": "Added: {name}",
+  "@nutritionAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionUndone": "Undone",
+  "nutritionUndoLast": "Undo last entry",
+  "nutritionNoEntries": "Nothing logged today yet.",
+  "nutritionSearch": "Search foods",
+  "nutritionFilterDishes": "Dishes",
+  "nutritionFilterBasics": "Basics",
+  "nutritionFilterFit": "Fit",
+  "nutritionFilterMine": "Mine",
+  "nutritionNoResults": "No foods found",
+  "nutritionCreateCustom": "Add your own food",
+  "nutritionCustomFood": "Your own food",
+  "nutritionFoodName": "Food name",
+  "nutritionPer100g": "Values per 100 g",
+  "nutritionServingGrams": "1 serving (optional)",
+  "nutritionServing": "serving",
+  "nutritionInvalidFood": "Check the name and the values per 100 g.",
+  "nutritionArchiveQuestion": "Remove \"{name}\" from your foods? Past entries stay.",
+  "@nutritionArchiveQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionByWeight": "By weight",
+  "nutritionLess": "Less",
+  "nutritionMore": "More",
+  "nutritionApprox": "approximate",
+  "nutritionMoveTo": "Move to"
 }

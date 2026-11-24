@@ -5,6 +5,7 @@ import '../utils/dates.dart';
 import '../utils/units.dart';
 import 'daos/body_dao.dart';
 import 'daos/habits_dao.dart';
+import 'daos/nutrition_dao.dart';
 import 'daos/settings_dao.dart';
 import 'daos/workout_dao.dart';
 import 'enums.dart';
@@ -12,11 +13,13 @@ import 'tables/body_tables.dart';
 import 'tables/common.dart';
 import 'tables/common_tables.dart';
 import 'tables/habit_tables.dart';
+import 'tables/nutrition_tables.dart';
 import 'tables/workout_tables.dart';
 
 export 'tables/body_tables.dart';
 export 'tables/common_tables.dart';
 export 'tables/habit_tables.dart';
+export 'tables/nutrition_tables.dart';
 export 'tables/workout_tables.dart';
 
 part 'app_database.g.dart';
@@ -39,8 +42,15 @@ part 'app_database.g.dart';
     Habits,
     HabitLogs,
     SleepLogs,
+    // Beslenme (v5)
+    Foods,
+    FoodTranslations,
+    FoodPortions,
+    PortionUnits,
+    PortionUnitTranslations,
+    MealEntries,
   ],
-  daos: [SettingsDao, WorkoutDao, BodyDao, HabitsDao],
+  daos: [SettingsDao, WorkoutDao, BodyDao, HabitsDao, NutritionDao],
 )
 class AppDatabase extends _$AppDatabase {
   /// Testlerde `AppDatabase(NativeDatabase.memory())` verilebilir.
@@ -50,7 +60,7 @@ class AppDatabase extends _$AppDatabase {
 
   /// Her şema değişikliğinde 1 artır ve migration'a adım ekle.
   @override
-  int get schemaVersion => 4;
+  int get schemaVersion => 5;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -80,6 +90,15 @@ class AppDatabase extends _$AppDatabase {
             await m.createTable(habits);
             await m.createTable(habitLogs);
             await m.createTable(sleepLogs);
+          }
+          if (from < 5) {
+            // v5: beslenme
+            await m.createTable(foods);
+            await m.createTable(foodTranslations);
+            await m.createTable(portionUnits);
+            await m.createTable(portionUnitTranslations);
+            await m.createTable(foodPortions);
+            await m.createTable(mealEntries);
           }
         },
         beforeOpen: (details) async {

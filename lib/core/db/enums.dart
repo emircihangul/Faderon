@@ -82,3 +82,14 @@ enum BodyMetric {
 /// boolean → yapıldı / yapılmadı (değer 1 / 0).
 /// count → sayısal, günlük hedefe karşı (ör. 20 sayfa).
 enum HabitKind { boolean, count }
+
+// ---------- Beslenme (v5) ----------
+
+/// basic → temel besin (USDA), dish → tariften hesaplanan yemek.
+enum FoodKind { basic, dish }
+
+/// seed → hazır liste, user → kullanıcının eklediği, api → ileride (barkod).
+enum FoodSource { seed, user, api }
+
+/// Öğün. sahur / iftar oruç modu için (sonrası-1).
+enum MealType { breakfast, lunch, dinner, snack, sahur, iftar }

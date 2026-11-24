@@ -11,7 +11,7 @@ from base import B, APPROX
 from portions import P, UNITS
 from recipes import R, H
 
-SEED_VERSION = 1  # v1: 308 temel besin + 191 yemek
+SEED_VERSION = 2  # v1: 308 temel + 191 yemek; v2: sporcu besinleri (+15 temel, +6 yemek)
 NS = uuid.uuid5(uuid.NAMESPACE_URL, "gym_app/seed/foods")
 NUTR = {"1008": "kcal", "1003": "protein", "1005": "carbs", "1004": "fat", "1079": "fiber", "2000": "sugar", "1093": "sodium_mg", "1018": "alcohol"}
 KEYS = ["kcal", "protein", "carbs", "fat", "fiber", "sugar", "sodium_mg", "alcohol"]

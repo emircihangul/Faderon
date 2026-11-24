@@ -15,6 +15,7 @@ B = [
 ("lamb_leg", "meat", "generic", "#17231", "Lamb Leg (Roasted)", "", "Kuzu But (Fırın)", "kuzu eti, kuzu"),  # Lamb, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/8" fa
 ("lamb_chop", "meat", "generic", "#17237", "Lamb Chop (Grilled)", "lamb loin", "Kuzu Pirzola (Izgara)", "pirzola, kuzu kotlet"),  # Lamb, loin, separable lean and fat, trimmed to 1/8" fat, choice, cooked, broiled
 ("lamb_mince_raw", "meat", "generic", "#17224", "Ground Lamb (Raw)", "minced lamb", "Kuzu Kıyma (Çiğ)", "kuzu kıyması"),  # Lamb, ground, raw
+("beef_lean_cooked", "meat", "generic", "#23598", "Lean Beef (Cooked)", "eye of round, lean roast beef", "Yağsız Dana Eti (Pişmiş)", "haşlama et, dana haşlama, yağsız et, dana but, fit et, sporcu"),
 ("veal_cooked", "meat", "generic", "#17100", "Veal (Braised)", "", "Dana Eti, Buzağı (Pişmiş)", "buzağı"),  # Veal, leg (top round), separable lean only, cooked, braised
 ("beef_liver", "meat", "generic", "#13327", "Beef Liver (Pan-Fried)", "", "Dana Ciğer (Tavada)", "ciğer, arnavut ciğeri"),  # Beef, variety meats and by-products, liver, cooked, pan-fried
 ("pork_chop", "meat", "generic", "#10038", "Pork Chop (Grilled)", "", "Domuz Pirzola (Izgara)", "domuz eti"),  # Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked,
@@ -29,7 +30,10 @@ B = [
 ("sausage_hot_dog", "meat", "generic", "#7022", "Hot Dog / Frankfurter", "wiener", "Sosis", "sosis, frankfurter"),  # Frankfurter, beef, unheated
 ("pastirma", "meat", "turkish", "=240,32,3,11", "Cured Dried Beef (Pastirma-style)", "pastrami, bresaola", "Pastırma", "pastırma, kurutulmuş et"),  # tahmin
 # --- poultry
-("chicken_breast_cooked", "poultry", "generic", "#5064", "Chicken Breast (Cooked)", "grilled chicken breast, chicken fillet", "Tavuk Göğsü (Pişmiş)", "tavuk fileto, ızgara tavuk, tavuk göğüs"),  # Chicken, broilers or fryers, breast, meat only, cooked, roasted
+("chicken_breast_cooked", "poultry", "generic", "#5064", "Roasted Chicken Breast", "baked chicken breast, chicken fillet", "Fırın Tavuk Göğsü", "tavuk göğsü pişmiş, tavuk fileto, tavuk göğüs, sporcu"),  # Chicken, broilers or fryers, breast, meat only, cooked, roasted
+("chicken_breast_boiled", "poultry", "generic", "#5065", "Boiled Chicken Breast", "poached chicken, stewed chicken breast, meal prep", "Haşlanmış Tavuk Göğsü", "tavuk haşlama, haşlama tavuk, haşlanmış tavuk, fit tavuk, diyet tavuk, sporcu"),
+("chicken_breast_grilled", "poultry", "generic", "#5747", "Grilled Chicken Breast (Skinless)", "grilled chicken, chicken fillet, meal prep", "Izgara Tavuk Göğsü", "ızgara tavuk, tavuk ızgara, tavuk fileto, fit tavuk, sporcu"),
+("chicken_breast_pan", "poultry", "generic", "#5063", "Pan-Fried Chicken Breast", "sauteed chicken breast", "Tavada Tavuk Göğsü", "tavuk sote, tavada tavuk"),
 ("chicken_breast_raw", "poultry", "generic", "#5062", "Chicken Breast (Raw)", "chicken fillet", "Tavuk Göğsü (Çiğ)", "tavuk fileto"),  # Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw
 ("chicken_thigh_cooked", "poultry", "generic", "#5098", "Chicken Thigh, Skinless (Cooked)", "boneless thigh", "Tavuk But, Derisiz (Pişmiş)", "tavuk pirzola, but"),  # Chicken, broilers or fryers, thigh, meat only, cooked, roasted
 ("chicken_thigh_skin", "poultry", "generic", "#5094", "Chicken Thigh with Skin (Roasted)", "", "Tavuk But, Derili (Fırın)", "but, baget"),  # Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted
@@ -37,13 +41,13 @@ B = [
 ("chicken_wing", "poultry", "generic", "#5103", "Chicken Wing (Roasted)", "wings", "Tavuk Kanat (Fırın)", "kanat"),  # Chicken, broilers or fryers, wing, meat and skin, cooked, roasted
 ("chicken_whole_roast", "poultry", "generic", "#5009", "Roast Chicken, Meat and Skin", "rotisserie chicken", "Fırın Tavuk (Derili)", "bütün tavuk, çevirme tavuk"),  # Chicken, broilers or fryers, meat and skin, cooked, roasted
 ("chicken_mince_raw", "poultry", "generic", "#5332", "Ground Chicken (Raw)", "minced chicken", "Tavuk Kıyma (Çiğ)", "tavuk kıyması"),  # Chicken, ground, raw
-("turkey_breast_roast", "poultry", "generic", "#5220", "Turkey Breast (Roasted)", "", "Hindi Göğsü (Fırın)", "hindi eti"),  # Turkey, whole, breast, meat only, cooked, roasted
+("turkey_breast_roast", "poultry", "generic", "#5220", "Turkey Breast (Roasted)", "", "Hindi Göğsü (Fırın)", "hindi eti, sporcu"),  # Turkey, whole, breast, meat only, cooked, roasted
 ("turkey_mince_raw", "poultry", "generic", "#5665", "Ground Turkey 7% Fat (Raw)", "minced turkey", "Hindi Kıyma (Çiğ)", "hindi kıyması"),  # Turkey, ground, 93% lean, 7% fat, raw
 ("duck_roast", "poultry", "generic", "#5142", "Duck (Roasted)", "", "Ördek (Fırın)", "ördek eti"),  # Duck, domesticated, meat only, cooked, roasted
 # --- fish
-("salmon_cooked", "fish", "generic", "#15237", "Salmon (Cooked)", "atlantic salmon", "Somon (Pişmiş)", "somon balığı, norveç somonu"),  # Fish, salmon, Atlantic, farmed, cooked, dry heat
+("salmon_cooked", "fish", "generic", "#15237", "Salmon (Cooked)", "atlantic salmon", "Somon (Pişmiş)", "somon balığı, norveç somonu, sporcu"),  # Fish, salmon, Atlantic, farmed, cooked, dry heat
 ("salmon_raw", "fish", "generic", "#15236", "Salmon (Raw)", "sashimi salmon", "Somon (Çiğ)", "somon"),  # Fish, salmon, Atlantic, farmed, raw
-("tuna_canned_water", "fish", "generic", "#15121", "Tuna, Canned in Water (Drained)", "canned tuna", "Ton Balığı, Su İçinde (Süzülmüş)", "konserve ton, ton balığı"),  # Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Fo
+("tuna_canned_water", "fish", "generic", "#15121", "Tuna, Canned in Water (Drained)", "canned tuna", "Ton Balığı, Su İçinde (Süzülmüş)", "konserve ton, ton balığı, sporcu"),  # Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Fo
 ("tuna_canned_oil", "fish", "generic", "#15119", "Tuna, Canned in Oil (Drained)", "", "Ton Balığı, Yağlı (Süzülmüş)", "konserve ton, ton balığı"),  # Fish, tuna, light, canned in oil, drained solids
 ("tuna_steak", "fish", "generic", "#15127", "Tuna Steak (Raw)", "yellowfin, ahi", "Taze Ton Balığı (Çiğ)", "ton balığı"),  # Fish, tuna, fresh, yellowfin, raw
 ("sea_bass", "fish", "generic", "#15092", "Sea Bass (Cooked)", "branzino", "Levrek (Pişmiş)", "levrek"),  # Fish, sea bass, mixed species, cooked, dry heat
@@ -62,11 +66,18 @@ B = [
 ("smoked_salmon", "fish", "generic", "#15077", "Smoked Salmon", "lox", "Füme Somon", "somon füme"),  # Fish, salmon, chinook, smoked
 # --- egg
 ("egg_whole", "egg", "generic", "#1123", "Egg", "whole egg", "Yumurta", "yumurta, çiğ yumurta"),  # Egg, whole, raw, fresh
-("egg_boiled", "egg", "generic", "#1129", "Hard-Boiled Egg", "boiled egg", "Haşlanmış Yumurta", "katı yumurta, rafadan"),  # Egg, whole, cooked, hard-boiled
+("egg_boiled", "egg", "generic", "#1129", "Hard-Boiled Egg", "boiled egg", "Haşlanmış Yumurta", "katı yumurta, rafadan, sporcu"),  # Egg, whole, cooked, hard-boiled
 ("egg_fried", "egg", "generic", "#1128", "Fried Egg", "sunny side up", "Sahanda Yumurta", "yağda yumurta, göz yumurta"),  # Egg, whole, cooked, fried
 ("egg_scrambled", "egg", "generic", "#1132", "Scrambled Eggs", "", "Çırpılmış Yumurta", "scrambled"),  # Egg, whole, cooked, scrambled
-("egg_white", "egg", "generic", "#1124", "Egg White", "", "Yumurta Beyazı", "yumurta akı"),  # Egg, white, raw, fresh
+("egg_white", "egg", "generic", "#1124", "Egg White", "egg whites, liquid egg white", "Yumurta Akı", "yumurta beyazı, haşlanmış yumurta akı, sıvı yumurta akı, protein, sporcu"),  # Egg, white, raw, fresh
 ("egg_yolk", "egg", "generic", "#1125", "Egg Yolk", "", "Yumurta Sarısı", ""),  # Egg, yolk, raw, fresh
+# --- sports
+("soy_protein", "sports", "generic", "#14067", "Soy Protein Powder", "vegan protein, plant protein", "Soya Protein Tozu", "bitkisel protein, vegan protein, protein tozu, sporcu"),
+("casein_protein", "sports", "generic", "=360,80,6,1.5", "Casein Protein Powder", "micellar casein, night protein", "Kazein Protein Tozu", "kazein, gece proteini, protein tozu, sporcu"),
+("mass_gainer", "sports", "generic", "=380,20,70,3", "Mass Gainer", "weight gainer", "Kilo Aldırıcı (Gainer)", "gainer, mass gainer, karbonhidrat tozu, sporcu"),
+("egg_white_powder", "sports", "generic", "#1173", "Egg White Powder", "albumen powder", "Yumurta Akı Tozu", "albumin, yumurta proteini, sporcu"),
+("protein_bar", "sports", "generic", "#25067", "Protein Bar", "protein snack bar", "Protein Bar", "protein barı, bar, sporcu"),
+("beef_jerky", "sports", "generic", "#19002", "Beef Jerky", "dried beef snack", "Kurutulmuş Et (Jerky)", "jerky, et kurusu, sporcu"),
 # --- dairy
 ("milk_whole", "dairy", "generic", "#1077", "Whole Milk", "full-fat milk", "Tam Yağlı Süt", "süt"),  # Milk, whole, 3.25% milkfat, with added vitamin D
 ("milk_semi", "dairy", "generic", "#1079", "Semi-Skimmed Milk (2%)", "reduced fat milk", "Yarım Yağlı Süt", "süt, light süt"),  # Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D
@@ -74,7 +85,7 @@ B = [
 ("yogurt_whole", "dairy", "generic", "#1116", "Plain Yogurt (Whole Milk)", "", "Tam Yağlı Yoğurt", "yoğurt"),  # Yogurt, plain, whole milk
 ("yogurt_low", "dairy", "generic", "#1117", "Plain Yogurt (Low Fat)", "", "Az Yağlı Yoğurt", "light yoğurt, yoğurt"),  # Yogurt, plain, low fat
 ("yogurt_greek", "dairy", "generic", "#1293", "Greek Yogurt (Whole Milk)", "strained yogurt", "Süzme Yoğurt", "süzme, greek yoğurt"),  # Yogurt, Greek, plain, whole milk
-("yogurt_greek_nonfat", "dairy", "generic", "#1256", "Greek Yogurt (Nonfat)", "", "Yağsız Süzme Yoğurt", "süzme, greek yoğurt, protein"),  # Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Progra
+("yogurt_greek_nonfat", "dairy", "generic", "#1256", "Greek Yogurt (Nonfat)", "", "Yağsız Süzme Yoğurt", "süzme, greek yoğurt, protein, sporcu"),  # Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Progra
 ("ayran", "dairy", "turkish", "#1088", "Ayran / Buttermilk", "yogurt drink, kefir", "Ayran", "ayran, yayık"),  # Milk, buttermilk, fluid, cultured, lowfat
 ("kefir", "dairy", "generic", "#1289", "Kefir", "", "Kefir", "kefir"),  # Kefir, lowfat, plain, LIFEWAY
 ("cheese_feta", "dairy", "turkish", "#1019", "Feta Cheese", "white cheese", "Beyaz Peynir", "feta, ezine, beyaz peynir"),  # Cheese, feta
@@ -83,7 +94,10 @@ B = [
 ("cheese_mozzarella", "dairy", "generic", "#1026", "Mozzarella", "", "Mozzarella", "mozarella"),  # Cheese, mozzarella, whole milk
 ("cheese_mozzarella_light", "dairy", "generic", "#1028", "Mozzarella (Part-Skim)", "light mozzarella", "Light Mozzarella", "mozarella, light peynir"),  # Cheese, mozzarella, part skim milk
 ("cheese_parmesan", "dairy", "generic", "#1032", "Parmesan (Grated)", "parmigiano", "Parmesan (Rendelenmiş)", "parmesan"),  # Cheese, parmesan, grated
-("cheese_cottage", "dairy", "generic", "#1015", "Cottage Cheese (Low Fat)", "", "Lor / Cottage Peyniri", "lor, çökelek, cottage"),  # Cheese, cottage, lowfat, 2% milkfat
+("milk_1", "dairy", "generic", "#1082", "Low-Fat Milk (1%)", "light milk", "Light Süt (%1)", "az yağlı süt, light süt, süt"),
+("yogurt_greek_low", "dairy", "generic", "#1287", "Greek Yogurt (Low Fat)", "", "Az Yağlı Süzme Yoğurt", "süzme, light süzme, greek yoğurt, protein"),
+("cheese_cottage_nonfat", "dairy", "generic", "#1014", "Cottage Cheese (Nonfat)", "", "Yağsız Lor", "lor, yağsız lor peyniri, çökelek, cottage, protein, sporcu"),
+("cheese_cottage", "dairy", "generic", "#1015", "Cottage Cheese (Low Fat)", "", "Lor / Cottage Peyniri", "lor, çökelek, cottage, sporcu"),  # Cheese, cottage, lowfat, 2% milkfat
 ("cheese_cream", "dairy", "generic", "#1017", "Cream Cheese", "philadelphia", "Krem Peynir", "labne, krem peynir"),  # Cheese, cream
 ("cheese_ricotta", "dairy", "generic", "#1036", "Ricotta", "", "Ricotta (Lor)", "lor peyniri"),  # Cheese, ricotta, whole milk
 ("cheese_gravyer", "dairy", "generic", "#1040", "Hard Cheese (Swiss-style)", "swiss, emmental, gruyere", "Gravyer Peyniri", "gravyer, tulum"),  # Cheese, swiss
@@ -91,9 +105,9 @@ B = [
 ("cream_heavy", "dairy", "generic", "#1053", "Heavy Cream", "whipping cream", "Krema (Sıvı)", "şanti krema, sıvı krema"),  # Cream, fluid, heavy whipping
 ("sour_cream", "dairy", "generic", "#1056", "Sour Cream", "", "Ekşi Krema", ""),  # Cream, sour, cultured
 ("kaymak", "dairy", "turkish", "#1053", "Clotted Cream (Kaymak)", "clotted cream", "Kaymak", "kaymak"),  # Cream, fluid, heavy whipping
-("whey_protein", "dairy", "generic", "#14058", "Whey Protein Powder", "protein shake, isolate", "Whey Protein Tozu", "protein tozu, protein, whey"),  # Beverages, Whey protein powder isolate
+("whey_protein", "dairy", "generic", "#14066", "Whey Protein Powder", "protein shake, whey concentrate", "Whey Protein Tozu", "protein tozu, protein, whey, sporcu"),  # Beverages, Whey protein powder isolate
 # --- grain
-("rice_white_cooked", "grain", "generic", "#20045", "White Rice (Cooked)", "steamed rice", "Beyaz Pirinç (Pişmiş)", "pilav, pirinç, haşlanmış pirinç"),  # Rice, white, long-grain, regular, enriched, cooked
+("rice_white_cooked", "grain", "generic", "#20045", "White Rice (Cooked)", "steamed rice", "Beyaz Pirinç (Pişmiş)", "pilav, pirinç, haşlanmış pirinç, sporcu"),  # Rice, white, long-grain, regular, enriched, cooked
 ("rice_white_dry", "grain", "generic", "#20044", "White Rice (Uncooked)", "", "Beyaz Pirinç (Çiğ)", "pirinç"),  # Rice, white, long-grain, regular, raw, enriched
 ("rice_brown_cooked", "grain", "generic", "#20037", "Brown Rice (Cooked)", "", "Esmer Pirinç (Pişmiş)", "esmer pirinç, kahverengi pirinç"),  # Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Pro
 ("rice_basmati", "grain", "generic", "#20047", "Basmati / Parboiled Rice (Cooked)", "basmati", "Basmati Pirinç (Pişmiş)", "baldo, basmati"),  # Rice, white, long-grain, parboiled, enriched, cooked
@@ -105,7 +119,8 @@ B = [
 ("egg_noodles", "grain", "generic", "#20310", "Egg Noodles (Cooked)", "", "Erişte (Haşlanmış)", "erişte"),  # Noodles, egg, cooked, enriched, with added salt
 ("rice_noodles", "grain", "generic", "#20134", "Rice Noodles (Cooked)", "", "Pirinç Eriştesi (Haşlanmış)", "noodle"),  # Rice noodles, cooked
 ("couscous", "grain", "generic", "#20029", "Couscous (Cooked)", "", "Kuskus (Pişmiş)", "kuskus"),  # Couscous, cooked
-("oats", "grain", "generic", "#8120", "Rolled Oats", "oatmeal, porridge oats", "Yulaf Ezmesi", "yulaf"),  # Cereals, oats, regular and quick, not fortified, dry
+("oats", "grain", "generic", "#8120", "Rolled Oats", "oatmeal, porridge oats", "Yulaf Ezmesi", "yulaf, sporcu"),  # Cereals, oats, regular and quick, not fortified, dry
+("oats_instant", "grain", "generic", "#8122", "Instant Oats", "quick oats, instant oatmeal", "Hazır Yulaf (Instant)", "yulaf, instant yulaf, hazır yulaf ezmesi"),
 ("oatmeal_cooked", "grain", "generic", "#8121", "Oatmeal (Cooked with Water)", "porridge", "Yulaf Lapası (Suyla)", "lapa"),  # Cereals, oats, regular and quick, unenriched, cooked with water (includes boilin
 ("quinoa", "grain", "generic", "#20137", "Quinoa (Cooked)", "", "Kinoa (Pişmiş)", "kinoa"),  # Quinoa, cooked
 ("buckwheat", "grain", "generic", "#20010", "Buckwheat (Cooked)", "kasha", "Karabuğday (Pişmiş)", "karabuğday"),  # Buckwheat groats, roasted, cooked
@@ -128,7 +143,7 @@ B = [
 ("bagel", "bread", "generic", "#18001", "Bagel", "", "Bagel", ""),  # Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)
 ("croissant", "bread", "generic", "#18239", "Croissant", "", "Kruvasan", "kruvasan, croissant"),  # Croissants, butter
 ("crackers", "bread", "generic", "#18228", "Crackers", "saltines", "Kraker", "kraker, tuzlu kraker"),  # Crackers, saltines (includes oyster, soda, soup)
-("rice_cake", "bread", "generic", "#19816", "Rice Cake", "", "Pirinç Patlağı", "pirinç keki, galeta"),  # Snacks, rice cakes, brown rice, plain, unsalted
+("rice_cake", "bread", "generic", "#19816", "Rice Cake", "", "Pirinç Patlağı", "pirinç keki, galeta, sporcu"),  # Snacks, rice cakes, brown rice, plain, unsalted
 ("breadsticks", "bread", "generic", "#18080", "Breadsticks", "grissini", "Grissini / Galeta", "grissini, galeta"),  # Bread, sticks, plain
 # --- legume
 ("lentils_cooked", "legume", "generic", "#16070", "Lentils (Cooked)", "", "Mercimek (Haşlanmış)", "kırmızı mercimek, yeşil mercimek"),  # Lentils, mature seeds, cooked, boiled, without salt
@@ -148,7 +163,7 @@ B = [
 ("hummus_plain", "legume", "generic", "#16158", "Hummus", "houmous", "Humus", "humus"),  # Hummus, commercial
 # --- nut
 ("peanuts", "nut", "generic", "#16390", "Peanuts (Roasted)", "", "Yer Fıstığı (Kavrulmuş)", "fıstık, yer fıstığı"),  # Peanuts, all types, dry-roasted, without salt
-("peanut_butter", "nut", "generic", "#16398", "Peanut Butter", "", "Fıstık Ezmesi", "fıstık ezmesi"),  # Peanut butter, smooth style, without salt
+("peanut_butter", "nut", "generic", "#16398", "Peanut Butter", "", "Fıstık Ezmesi", "fıstık ezmesi, sporcu"),  # Peanut butter, smooth style, without salt
 ("almonds", "nut", "generic", "#12061", "Almonds", "", "Badem", "badem, çiğ badem"),  # Nuts, almonds
 ("walnuts", "nut", "generic", "#12155", "Walnuts", "", "Ceviz", "ceviz içi"),  # Nuts, walnuts, english
 ("hazelnuts", "nut", "generic", "#12120", "Hazelnuts", "filberts", "Fındık", "fındık"),  # Nuts, hazelnuts or filberts
@@ -178,17 +193,17 @@ B = [
 ("pepper_red", "vegetable", "generic", "#11821", "Red Bell Pepper", "capsicum", "Kırmızı Biber", "kapya biber, kırmızı dolmalık"),  # Peppers, sweet, red, raw
 ("chili_pepper", "vegetable", "generic", "#11670", "Hot Chili Pepper", "", "Acı Biber", "acı sivri"),  # Peppers, hot chili, green, raw
 ("carrot", "vegetable", "generic", "#11124", "Carrot", "", "Havuç", "havuç"),  # Carrots, raw
-("potato_boiled", "vegetable", "generic", "#11365", "Potato (Boiled)", "", "Patates (Haşlanmış)", "haşlanmış patates"),  # Potatoes, boiled, cooked in skin, flesh, without salt
+("potato_boiled", "vegetable", "generic", "#11365", "Potato (Boiled)", "", "Patates (Haşlanmış)", "haşlanmış patates, sporcu"),  # Potatoes, boiled, cooked in skin, flesh, without salt
 ("potato_baked", "vegetable", "generic", "#11674", "Baked Potato", "jacket potato", "Fırın Patates", "kumpir patates"),  # Potatoes, baked, flesh and skin, without salt
 ("potato_raw", "vegetable", "generic", "#11352", "Potato (Raw)", "", "Patates (Çiğ)", "patates"),  # Potatoes, flesh and skin, raw
 ("french_fries", "vegetable", "generic", "#11360", "French Fries (Oven)", "chips", "Patates Kızartması (Fırın)", "cips patates, patates kızartması"),  # Potatoes, french fried, crinkle or regular cut, salt added in processing, frozen
 ("french_fries_fried", "vegetable", "generic", "#21138", "French Fries (Fried)", "fast food fries", "Patates Kızartması (Kızartma)", "patates kızartması"),  # Fast foods, potato, french fried in vegetable oil
-("sweet_potato", "vegetable", "generic", "#11508", "Sweet Potato (Baked)", "", "Tatlı Patates (Fırın)", "tatlı patates"),  # Sweet potato, cooked, baked in skin, flesh, without salt
+("sweet_potato", "vegetable", "generic", "#11508", "Sweet Potato (Baked)", "", "Tatlı Patates (Fırın)", "tatlı patates, sporcu"),  # Sweet potato, cooked, baked in skin, flesh, without salt
 ("eggplant", "vegetable", "generic", "#11209", "Eggplant", "aubergine", "Patlıcan", "patlıcan, kemer patlıcan"),  # Eggplant, raw
 ("eggplant_cooked", "vegetable", "generic", "#11210", "Eggplant (Cooked)", "", "Patlıcan (Pişmiş)", "közlenmiş patlıcan"),  # Eggplant, cooked, boiled, drained, without salt
 ("zucchini", "vegetable", "generic", "#11477", "Zucchini", "courgette", "Kabak", "sakız kabağı, kabak"),  # Squash, summer, zucchini, includes skin, raw
 ("broccoli_raw", "vegetable", "generic", "#11090", "Broccoli (Raw)", "", "Brokoli (Çiğ)", "brokoli"),  # Broccoli, raw
-("broccoli_cooked", "vegetable", "generic", "#11091", "Broccoli (Cooked)", "", "Brokoli (Haşlanmış)", "brokoli"),  # Broccoli, cooked, boiled, drained, without salt
+("broccoli_cooked", "vegetable", "generic", "#11091", "Broccoli (Cooked)", "", "Brokoli (Haşlanmış)", "brokoli, sporcu"),  # Broccoli, cooked, boiled, drained, without salt
 ("cauliflower", "vegetable", "generic", "#11135", "Cauliflower", "", "Karnabahar", "karnabahar"),  # Cauliflower, raw
 ("cabbage", "vegetable", "generic", "#11109", "Cabbage", "", "Lahana", "beyaz lahana"),  # Cabbage, raw
 ("red_cabbage", "vegetable", "generic", "#11112", "Red Cabbage", "", "Kırmızı Lahana", "mor lahana"),  # Cabbage, red, raw

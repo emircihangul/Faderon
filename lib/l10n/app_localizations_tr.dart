@@ -567,4 +567,181 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get saved => 'Kaydedildi';
+
+  @override
+  String get nutritionCalories => 'Kalori';
+
+  @override
+  String get nutritionMacros => 'Makrolar';
+
+  @override
+  String get nutritionProtein => 'Protein';
+
+  @override
+  String get nutritionCarbs => 'Karbonhidrat';
+
+  @override
+  String get nutritionFat => 'Yağ';
+
+  @override
+  String get nutritionProteinShort => 'P';
+
+  @override
+  String get nutritionCarbsShort => 'K';
+
+  @override
+  String get nutritionFatShort => 'Y';
+
+  @override
+  String nutritionRemaining(String kcal) {
+    return 'Kalan $kcal kcal';
+  }
+
+  @override
+  String nutritionOver(String kcal) {
+    return 'Hedef aşıldı +$kcal kcal';
+  }
+
+  @override
+  String nutritionGoalKcal(String kcal) {
+    return 'Hedef $kcal kcal';
+  }
+
+  @override
+  String get nutritionGoals => 'Hedefler';
+
+  @override
+  String get nutritionGoalsTitle => 'Günlük hedefler';
+
+  @override
+  String get nutritionGoalsDefault =>
+      'Bunlar varsayılan hedefler. Kendi hedefini Hedefler tuşundan gir.';
+
+  @override
+  String nutritionGoalsMacroSum(String kcal) {
+    return 'Makrolar toplam $kcal kcal ediyor';
+  }
+
+  @override
+  String get nutritionGoalsInvalid =>
+      'Kalori 800–8000, makrolar 0–1000 g arasında olmalı.';
+
+  @override
+  String get nutritionLast => 'Son';
+
+  @override
+  String get mealBreakfast => 'Kahvaltı';
+
+  @override
+  String get mealLunch => 'Öğle yemeği';
+
+  @override
+  String get mealDinner => 'Akşam yemeği';
+
+  @override
+  String get mealSnack => 'Ara öğün';
+
+  @override
+  String get mealSahur => 'Sahur';
+
+  @override
+  String get mealIftar => 'İftar';
+
+  @override
+  String get mealBreakfastShort => 'Kahv';
+
+  @override
+  String get mealLunchShort => 'Öğle';
+
+  @override
+  String get mealDinnerShort => 'Akşam';
+
+  @override
+  String get mealSnackShort => 'Ara';
+
+  @override
+  String get nutritionFrequent => 'Sık kullanılanlar';
+
+  @override
+  String get nutritionFrequentEmpty =>
+      'Eklediğin besinler burada görünür. Tekrar eklemek için pada dokun, miktarı değiştirmek için basılı tut.';
+
+  @override
+  String get nutritionAddFood => 'Besin ekle';
+
+  @override
+  String get nutritionAdd => 'Ekle';
+
+  @override
+  String nutritionAdded(String name) {
+    return 'Eklendi: $name';
+  }
+
+  @override
+  String get nutritionUndone => 'Geri alındı';
+
+  @override
+  String get nutritionUndoLast => 'Son kaydı geri al';
+
+  @override
+  String get nutritionNoEntries => 'Bugün henüz kayıt yok.';
+
+  @override
+  String get nutritionSearch => 'Besin ara';
+
+  @override
+  String get nutritionFilterDishes => 'Yemek';
+
+  @override
+  String get nutritionFilterBasics => 'Temel';
+
+  @override
+  String get nutritionFilterFit => 'Fit';
+
+  @override
+  String get nutritionFilterMine => 'Benim';
+
+  @override
+  String get nutritionNoResults => 'Besin bulunamadı';
+
+  @override
+  String get nutritionCreateCustom => 'Kendi besinini ekle';
+
+  @override
+  String get nutritionCustomFood => 'Kendi besinin';
+
+  @override
+  String get nutritionFoodName => 'Besin adı';
+
+  @override
+  String get nutritionPer100g => '100 g için değerler';
+
+  @override
+  String get nutritionServingGrams => '1 porsiyon (isteğe bağlı)';
+
+  @override
+  String get nutritionServing => 'porsiyon';
+
+  @override
+  String get nutritionInvalidFood => 'Adı ve 100 g değerlerini kontrol et.';
+
+  @override
+  String nutritionArchiveQuestion(String name) {
+    return '\"$name\" besinlerinden kaldırılsın mı? Geçmiş kayıtlar kalır.';
+  }
+
+  @override
+  String get nutritionByWeight => 'Tartarak';
+
+  @override
+  String get nutritionLess => 'Azalt';
+
+  @override
+  String get nutritionMore => 'Artır';
+
+  @override
+  String get nutritionApprox => 'yaklaşık değer';
+
+  @override
+  String get nutritionMoveTo => 'Öğünü değiştir';
 }

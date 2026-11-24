@@ -1123,6 +1123,330 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Saved'**
   String get saved;
+
+  /// No description provided for @nutritionCalories.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories'**
+  String get nutritionCalories;
+
+  /// No description provided for @nutritionMacros.
+  ///
+  /// In en, this message translates to:
+  /// **'Macros'**
+  String get nutritionMacros;
+
+  /// No description provided for @nutritionProtein.
+  ///
+  /// In en, this message translates to:
+  /// **'Protein'**
+  String get nutritionProtein;
+
+  /// No description provided for @nutritionCarbs.
+  ///
+  /// In en, this message translates to:
+  /// **'Carbs'**
+  String get nutritionCarbs;
+
+  /// No description provided for @nutritionFat.
+  ///
+  /// In en, this message translates to:
+  /// **'Fat'**
+  String get nutritionFat;
+
+  /// No description provided for @nutritionProteinShort.
+  ///
+  /// In en, this message translates to:
+  /// **'P'**
+  String get nutritionProteinShort;
+
+  /// No description provided for @nutritionCarbsShort.
+  ///
+  /// In en, this message translates to:
+  /// **'C'**
+  String get nutritionCarbsShort;
+
+  /// No description provided for @nutritionFatShort.
+  ///
+  /// In en, this message translates to:
+  /// **'F'**
+  String get nutritionFatShort;
+
+  /// No description provided for @nutritionRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Left {kcal} kcal'**
+  String nutritionRemaining(String kcal);
+
+  /// No description provided for @nutritionOver.
+  ///
+  /// In en, this message translates to:
+  /// **'Over by {kcal} kcal'**
+  String nutritionOver(String kcal);
+
+  /// No description provided for @nutritionGoalKcal.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal {kcal} kcal'**
+  String nutritionGoalKcal(String kcal);
+
+  /// No description provided for @nutritionGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Goals'**
+  String get nutritionGoals;
+
+  /// No description provided for @nutritionGoalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goals'**
+  String get nutritionGoalsTitle;
+
+  /// No description provided for @nutritionGoalsDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'These are default goals. Tap Goals to set your own.'**
+  String get nutritionGoalsDefault;
+
+  /// No description provided for @nutritionGoalsMacroSum.
+  ///
+  /// In en, this message translates to:
+  /// **'Macros add up to {kcal} kcal'**
+  String nutritionGoalsMacroSum(String kcal);
+
+  /// No description provided for @nutritionGoalsInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories must be between 800 and 8000, macros 0–1000 g.'**
+  String get nutritionGoalsInvalid;
+
+  /// No description provided for @nutritionLast.
+  ///
+  /// In en, this message translates to:
+  /// **'Last'**
+  String get nutritionLast;
+
+  /// No description provided for @mealBreakfast.
+  ///
+  /// In en, this message translates to:
+  /// **'Breakfast'**
+  String get mealBreakfast;
+
+  /// No description provided for @mealLunch.
+  ///
+  /// In en, this message translates to:
+  /// **'Lunch'**
+  String get mealLunch;
+
+  /// No description provided for @mealDinner.
+  ///
+  /// In en, this message translates to:
+  /// **'Dinner'**
+  String get mealDinner;
+
+  /// No description provided for @mealSnack.
+  ///
+  /// In en, this message translates to:
+  /// **'Snack'**
+  String get mealSnack;
+
+  /// No description provided for @mealSahur.
+  ///
+  /// In en, this message translates to:
+  /// **'Suhoor'**
+  String get mealSahur;
+
+  /// No description provided for @mealIftar.
+  ///
+  /// In en, this message translates to:
+  /// **'Iftar'**
+  String get mealIftar;
+
+  /// No description provided for @mealBreakfastShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Bkfst'**
+  String get mealBreakfastShort;
+
+  /// No description provided for @mealLunchShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Lunch'**
+  String get mealLunchShort;
+
+  /// No description provided for @mealDinnerShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Dinner'**
+  String get mealDinnerShort;
+
+  /// No description provided for @mealSnackShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Snack'**
+  String get mealSnackShort;
+
+  /// No description provided for @nutritionFrequent.
+  ///
+  /// In en, this message translates to:
+  /// **'Frequent'**
+  String get nutritionFrequent;
+
+  /// No description provided for @nutritionFrequentEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Foods you add show up here. Tap a pad to log it again, long-press to change the amount.'**
+  String get nutritionFrequentEmpty;
+
+  /// No description provided for @nutritionAddFood.
+  ///
+  /// In en, this message translates to:
+  /// **'Add food'**
+  String get nutritionAddFood;
+
+  /// No description provided for @nutritionAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get nutritionAdd;
+
+  /// No description provided for @nutritionAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Added: {name}'**
+  String nutritionAdded(String name);
+
+  /// No description provided for @nutritionUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'Undone'**
+  String get nutritionUndone;
+
+  /// No description provided for @nutritionUndoLast.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo last entry'**
+  String get nutritionUndoLast;
+
+  /// No description provided for @nutritionNoEntries.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing logged today yet.'**
+  String get nutritionNoEntries;
+
+  /// No description provided for @nutritionSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search foods'**
+  String get nutritionSearch;
+
+  /// No description provided for @nutritionFilterDishes.
+  ///
+  /// In en, this message translates to:
+  /// **'Dishes'**
+  String get nutritionFilterDishes;
+
+  /// No description provided for @nutritionFilterBasics.
+  ///
+  /// In en, this message translates to:
+  /// **'Basics'**
+  String get nutritionFilterBasics;
+
+  /// No description provided for @nutritionFilterFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit'**
+  String get nutritionFilterFit;
+
+  /// No description provided for @nutritionFilterMine.
+  ///
+  /// In en, this message translates to:
+  /// **'Mine'**
+  String get nutritionFilterMine;
+
+  /// No description provided for @nutritionNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No foods found'**
+  String get nutritionNoResults;
+
+  /// No description provided for @nutritionCreateCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your own food'**
+  String get nutritionCreateCustom;
+
+  /// No description provided for @nutritionCustomFood.
+  ///
+  /// In en, this message translates to:
+  /// **'Your own food'**
+  String get nutritionCustomFood;
+
+  /// No description provided for @nutritionFoodName.
+  ///
+  /// In en, this message translates to:
+  /// **'Food name'**
+  String get nutritionFoodName;
+
+  /// No description provided for @nutritionPer100g.
+  ///
+  /// In en, this message translates to:
+  /// **'Values per 100 g'**
+  String get nutritionPer100g;
+
+  /// No description provided for @nutritionServingGrams.
+  ///
+  /// In en, this message translates to:
+  /// **'1 serving (optional)'**
+  String get nutritionServingGrams;
+
+  /// No description provided for @nutritionServing.
+  ///
+  /// In en, this message translates to:
+  /// **'serving'**
+  String get nutritionServing;
+
+  /// No description provided for @nutritionInvalidFood.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the name and the values per 100 g.'**
+  String get nutritionInvalidFood;
+
+  /// No description provided for @nutritionArchiveQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove \"{name}\" from your foods? Past entries stay.'**
+  String nutritionArchiveQuestion(String name);
+
+  /// No description provided for @nutritionByWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'By weight'**
+  String get nutritionByWeight;
+
+  /// No description provided for @nutritionLess.
+  ///
+  /// In en, this message translates to:
+  /// **'Less'**
+  String get nutritionLess;
+
+  /// No description provided for @nutritionMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get nutritionMore;
+
+  /// No description provided for @nutritionApprox.
+  ///
+  /// In en, this message translates to:
+  /// **'approximate'**
+  String get nutritionApprox;
+
+  /// No description provided for @nutritionMoveTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Move to'**
+  String get nutritionMoveTo;
 }
 
 class _AppLocalizationsDelegate

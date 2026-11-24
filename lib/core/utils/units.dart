@@ -5,6 +5,7 @@ enum UnitSystem { metric, imperial }
 
 const double _kgPerLb = 0.45359237;
 const double _cmPerInch = 2.54;
+const double _gPerOz = 28.349523125;
 
 double kgToLb(double kg) => kg / _kgPerLb;
 double lbToKg(double lb) => lb * _kgPerLb;
@@ -34,3 +35,6 @@ String formatLength(double cm, UnitSystem system, String locale) {
   final formatted = NumberFormat('#,##0.#', locale).format(value);
   return '$formatted ${isMetric ? 'cm' : 'in'}';
 }
+
+double gramsToOz(double g) => g / _gPerOz;
+double ozToGrams(double oz) => oz * _gPerOz;

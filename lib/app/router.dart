@@ -6,6 +6,9 @@ import '../core/widgets/konsol/konsol_gallery_screen.dart';
 import '../features/body/presentation/body_screen.dart';
 import '../features/habits/presentation/habits_screen.dart';
 import '../features/habits/presentation/sleep_screen.dart';
+import '../core/db/enums.dart';
+import '../features/nutrition/data/nutrition_models.dart';
+import '../features/nutrition/presentation/add_food_screen.dart';
 import '../features/nutrition/presentation/nutrition_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/today/presentation/today_screen.dart';
@@ -31,6 +34,10 @@ abstract final class Routes {
   /// Antrenmana egzersiz seçme (kütüphane, seçim modu). Seçilen id ile döner.
   static const pickExercise = '/pick-exercise';
   static const nutrition = '/nutrition';
+
+  /// Besin arama + ekleme (tam ekran). ?meal=lunch
+  static const addFood = '/add-food';
+  static String addFoodFor(MealType meal) => '$addFood?meal=${meal.name}';
   static const body = '/body';
   static const habits = '/habits';
 
@@ -103,6 +110,15 @@ GoRouter router(Ref ref) {
         path: Routes.pickExercise,
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const ExerciseLibraryScreen(pickMode: true),
+      ),
+      GoRoute(
+        path: Routes.addFood,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => AddFoodScreen(
+          meal: MealType.values
+                  .asNameMap()[state.uri.queryParameters['meal']] ??
+              mealForHour(DateTime.now().hour),
+        ),
       ),
       GoRoute(
         path: Routes.konsolGallery,

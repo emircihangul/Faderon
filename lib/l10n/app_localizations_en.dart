@@ -585,4 +585,181 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get saved => 'Saved';
+
+  @override
+  String get nutritionCalories => 'Calories';
+
+  @override
+  String get nutritionMacros => 'Macros';
+
+  @override
+  String get nutritionProtein => 'Protein';
+
+  @override
+  String get nutritionCarbs => 'Carbs';
+
+  @override
+  String get nutritionFat => 'Fat';
+
+  @override
+  String get nutritionProteinShort => 'P';
+
+  @override
+  String get nutritionCarbsShort => 'C';
+
+  @override
+  String get nutritionFatShort => 'F';
+
+  @override
+  String nutritionRemaining(String kcal) {
+    return 'Left $kcal kcal';
+  }
+
+  @override
+  String nutritionOver(String kcal) {
+    return 'Over by $kcal kcal';
+  }
+
+  @override
+  String nutritionGoalKcal(String kcal) {
+    return 'Goal $kcal kcal';
+  }
+
+  @override
+  String get nutritionGoals => 'Goals';
+
+  @override
+  String get nutritionGoalsTitle => 'Daily goals';
+
+  @override
+  String get nutritionGoalsDefault =>
+      'These are default goals. Tap Goals to set your own.';
+
+  @override
+  String nutritionGoalsMacroSum(String kcal) {
+    return 'Macros add up to $kcal kcal';
+  }
+
+  @override
+  String get nutritionGoalsInvalid =>
+      'Calories must be between 800 and 8000, macros 0–1000 g.';
+
+  @override
+  String get nutritionLast => 'Last';
+
+  @override
+  String get mealBreakfast => 'Breakfast';
+
+  @override
+  String get mealLunch => 'Lunch';
+
+  @override
+  String get mealDinner => 'Dinner';
+
+  @override
+  String get mealSnack => 'Snack';
+
+  @override
+  String get mealSahur => 'Suhoor';
+
+  @override
+  String get mealIftar => 'Iftar';
+
+  @override
+  String get mealBreakfastShort => 'Bkfst';
+
+  @override
+  String get mealLunchShort => 'Lunch';
+
+  @override
+  String get mealDinnerShort => 'Dinner';
+
+  @override
+  String get mealSnackShort => 'Snack';
+
+  @override
+  String get nutritionFrequent => 'Frequent';
+
+  @override
+  String get nutritionFrequentEmpty =>
+      'Foods you add show up here. Tap a pad to log it again, long-press to change the amount.';
+
+  @override
+  String get nutritionAddFood => 'Add food';
+
+  @override
+  String get nutritionAdd => 'Add';
+
+  @override
+  String nutritionAdded(String name) {
+    return 'Added: $name';
+  }
+
+  @override
+  String get nutritionUndone => 'Undone';
+
+  @override
+  String get nutritionUndoLast => 'Undo last entry';
+
+  @override
+  String get nutritionNoEntries => 'Nothing logged today yet.';
+
+  @override
+  String get nutritionSearch => 'Search foods';
+
+  @override
+  String get nutritionFilterDishes => 'Dishes';
+
+  @override
+  String get nutritionFilterBasics => 'Basics';
+
+  @override
+  String get nutritionFilterFit => 'Fit';
+
+  @override
+  String get nutritionFilterMine => 'Mine';
+
+  @override
+  String get nutritionNoResults => 'No foods found';
+
+  @override
+  String get nutritionCreateCustom => 'Add your own food';
+
+  @override
+  String get nutritionCustomFood => 'Your own food';
+
+  @override
+  String get nutritionFoodName => 'Food name';
+
+  @override
+  String get nutritionPer100g => 'Values per 100 g';
+
+  @override
+  String get nutritionServingGrams => '1 serving (optional)';
+
+  @override
+  String get nutritionServing => 'serving';
+
+  @override
+  String get nutritionInvalidFood => 'Check the name and the values per 100 g.';
+
+  @override
+  String nutritionArchiveQuestion(String name) {
+    return 'Remove \"$name\" from your foods? Past entries stay.';
+  }
+
+  @override
+  String get nutritionByWeight => 'By weight';
+
+  @override
+  String get nutritionLess => 'Less';
+
+  @override
+  String get nutritionMore => 'More';
+
+  @override
+  String get nutritionApprox => 'approximate';
+
+  @override
+  String get nutritionMoveTo => 'Move to';
 }

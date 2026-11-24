@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'app/app.dart';
 import 'core/db/database_provider.dart';
 import 'core/db/seed/exercise_seed.dart';
+import 'core/db/seed/food_seed.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -20,6 +21,17 @@ Future<void> main() async {
   } catch (e, st) {
     // Yükleme başarısız olsa da uygulama açılsın.
     debugPrint('Egzersiz seed hatası: $e\n$st');
+  }
+
+  // Hazır besinleri yükle (ilk açılışta ~500 besin; sonra sürüm aynıysa geçer).
+  try {
+    final json = await rootBundle.loadString(FoodSeed.assetPath);
+    await seedFoods(
+      container.read(appDatabaseProvider),
+      FoodSeed.fromJsonString(json),
+    );
+  } catch (e, st) {
+    debugPrint('Besin seed hatası: $e\n$st');
   }
 
   runApp(UncontrolledProviderScope(container: container, child: const App()));
