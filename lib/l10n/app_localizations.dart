@@ -661,6 +661,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'min'**
   String get unitMin;
+
+  /// No description provided for @bodyMetricWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get bodyMetricWeight;
+
+  /// No description provided for @bodyMetricWaist.
+  ///
+  /// In en, this message translates to:
+  /// **'Waist'**
+  String get bodyMetricWaist;
+
+  /// No description provided for @bodyMetricChest.
+  ///
+  /// In en, this message translates to:
+  /// **'Chest'**
+  String get bodyMetricChest;
+
+  /// No description provided for @bodyMetricArm.
+  ///
+  /// In en, this message translates to:
+  /// **'Arm'**
+  String get bodyMetricArm;
+
+  /// No description provided for @bodyMetricHip.
+  ///
+  /// In en, this message translates to:
+  /// **'Hips'**
+  String get bodyMetricHip;
+
+  /// No description provided for @bodyMetricBodyFat.
+  ///
+  /// In en, this message translates to:
+  /// **'Body fat'**
+  String get bodyMetricBodyFat;
+
+  /// No description provided for @bodyMetricNeck.
+  ///
+  /// In en, this message translates to:
+  /// **'Neck'**
+  String get bodyMetricNeck;
+
+  /// No description provided for @bodyMetricThigh.
+  ///
+  /// In en, this message translates to:
+  /// **'Thigh'**
+  String get bodyMetricThigh;
+
+  /// No description provided for @bodyMetricShoulder.
+  ///
+  /// In en, this message translates to:
+  /// **'Shoulders'**
+  String get bodyMetricShoulder;
+
+  /// No description provided for @bodySelectMetric.
+  ///
+  /// In en, this message translates to:
+  /// **'Measurement'**
+  String get bodySelectMetric;
+
+  /// No description provided for @bodyLastChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Last · change'**
+  String get bodyLastChange;
+
+  /// No description provided for @bodyLastEntries.
+  ///
+  /// In en, this message translates to:
+  /// **'Last {count} entries'**
+  String bodyLastEntries(int count);
+
+  /// No description provided for @bodyNoEntries.
+  ///
+  /// In en, this message translates to:
+  /// **'No entries yet. Set the dial and save.'**
+  String get bodyNoEntries;
+
+  /// No description provided for @bodyChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get bodyChange;
+
+  /// No description provided for @bodyLogged.
+  ///
+  /// In en, this message translates to:
+  /// **'Logged'**
+  String get bodyLogged;
+
+  /// No description provided for @bodyFirstEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'First entry'**
+  String get bodyFirstEntry;
+
+  /// No description provided for @bodyLast.
+  ///
+  /// In en, this message translates to:
+  /// **'Last'**
+  String get bodyLast;
+
+  /// No description provided for @bodyGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal'**
+  String get bodyGoal;
+
+  /// No description provided for @bodyToGo.
+  ///
+  /// In en, this message translates to:
+  /// **'To go'**
+  String get bodyToGo;
+
+  /// No description provided for @bodySaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get bodySaved;
+
+  /// No description provided for @bodyUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'Removed'**
+  String get bodyUndone;
+
+  /// No description provided for @decreaseBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrease by {value}'**
+  String decreaseBy(String value);
+
+  /// No description provided for @increaseBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Increase by {value}'**
+  String increaseBy(String value);
 }
 
 class _AppLocalizationsDelegate

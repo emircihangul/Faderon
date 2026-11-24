@@ -2,6 +2,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../../core/db/database_provider.dart';
 import '../../../core/db/enums.dart';
+import '../../../core/utils/dates.dart';
 import 'body_models.dart';
 import 'body_repository.dart';
 
@@ -20,3 +21,18 @@ Stream<List<BodyMetricSummary>> bodySummaries(Ref ref) =>
 @riverpod
 Stream<List<BodyEntry>> bodyHistory(Ref ref, BodyMetric metric) =>
     ref.watch(bodyRepositoryProvider).watchHistory(metric);
+
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+@riverpod
+Stream<double?> targetWeightKg(Ref ref) => ref
+        .watch(appDatabaseProvider)
+        .settingsDao
+        .watchGoalsFor(todayKey())
+        .map((goals) {
+      for (final g in goals) {
+        if (g.type == GoalType.targetWeightKg && g.dayType == DayType.all) {
+          return g.value;
+        }
+      }
+      return null;
+    });

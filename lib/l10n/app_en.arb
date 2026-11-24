@@ -124,5 +124,49 @@
   "deleteWorkoutQuestion": "Delete this workout?",
   "volume": "Volume",
   "unitSec": "s",
-  "unitMin": "min"
+  "unitMin": "min",
+  "bodyMetricWeight": "Weight",
+  "bodyMetricWaist": "Waist",
+  "bodyMetricChest": "Chest",
+  "bodyMetricArm": "Arm",
+  "bodyMetricHip": "Hips",
+  "bodyMetricBodyFat": "Body fat",
+  "bodyMetricNeck": "Neck",
+  "bodyMetricThigh": "Thigh",
+  "bodyMetricShoulder": "Shoulders",
+  "bodySelectMetric": "Measurement",
+  "bodyLastChange": "Last · change",
+  "bodyLastEntries": "Last {count} entries",
+  "@bodyLastEntries": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bodyNoEntries": "No entries yet. Set the dial and save.",
+  "bodyChange": "Change",
+  "bodyLogged": "Logged",
+  "bodyFirstEntry": "First entry",
+  "bodyLast": "Last",
+  "bodyGoal": "Goal",
+  "bodyToGo": "To go",
+  "bodySaved": "Saved",
+  "bodyUndone": "Removed",
+  "decreaseBy": "Decrease by {value}",
+  "@decreaseBy": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "increaseBy": "Increase by {value}",
+  "@increaseBy": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

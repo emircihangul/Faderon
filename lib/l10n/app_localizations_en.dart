@@ -311,4 +311,79 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get unitMin => 'min';
+
+  @override
+  String get bodyMetricWeight => 'Weight';
+
+  @override
+  String get bodyMetricWaist => 'Waist';
+
+  @override
+  String get bodyMetricChest => 'Chest';
+
+  @override
+  String get bodyMetricArm => 'Arm';
+
+  @override
+  String get bodyMetricHip => 'Hips';
+
+  @override
+  String get bodyMetricBodyFat => 'Body fat';
+
+  @override
+  String get bodyMetricNeck => 'Neck';
+
+  @override
+  String get bodyMetricThigh => 'Thigh';
+
+  @override
+  String get bodyMetricShoulder => 'Shoulders';
+
+  @override
+  String get bodySelectMetric => 'Measurement';
+
+  @override
+  String get bodyLastChange => 'Last · change';
+
+  @override
+  String bodyLastEntries(int count) {
+    return 'Last $count entries';
+  }
+
+  @override
+  String get bodyNoEntries => 'No entries yet. Set the dial and save.';
+
+  @override
+  String get bodyChange => 'Change';
+
+  @override
+  String get bodyLogged => 'Logged';
+
+  @override
+  String get bodyFirstEntry => 'First entry';
+
+  @override
+  String get bodyLast => 'Last';
+
+  @override
+  String get bodyGoal => 'Goal';
+
+  @override
+  String get bodyToGo => 'To go';
+
+  @override
+  String get bodySaved => 'Saved';
+
+  @override
+  String get bodyUndone => 'Removed';
+
+  @override
+  String decreaseBy(String value) {
+    return 'Decrease by $value';
+  }
+
+  @override
+  String increaseBy(String value) {
+    return 'Increase by $value';
+  }
 }

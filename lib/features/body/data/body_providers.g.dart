@@ -179,3 +179,41 @@ final class BodyHistoryFamily extends $Family
   @override
   String toString() => r'bodyHistoryProvider';
 }
+
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+
+@ProviderFor(targetWeightKg)
+final targetWeightKgProvider = TargetWeightKgProvider._();
+
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+
+final class TargetWeightKgProvider
+    extends $FunctionalProvider<AsyncValue<double?>, double?, Stream<double?>>
+    with $FutureModifier<double?>, $StreamProvider<double?> {
+  /// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+  TargetWeightKgProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'targetWeightKgProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$targetWeightKgHash();
+
+  @$internal
+  @override
+  $StreamProviderElement<double?> $createElement($ProviderPointer pointer) =>
+      $StreamProviderElement(pointer);
+
+  @override
+  Stream<double?> create(Ref ref) {
+    return targetWeightKg(ref);
+  }
+}
+
+String _$targetWeightKgHash() => r'87c33551c2073e868aaa68f91ff28330f6bd9816';

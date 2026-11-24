@@ -300,4 +300,79 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get unitMin => 'dk';
+
+  @override
+  String get bodyMetricWeight => 'Kilo';
+
+  @override
+  String get bodyMetricWaist => 'Bel';
+
+  @override
+  String get bodyMetricChest => 'Göğüs';
+
+  @override
+  String get bodyMetricArm => 'Kol';
+
+  @override
+  String get bodyMetricHip => 'Kalça';
+
+  @override
+  String get bodyMetricBodyFat => 'Yağ';
+
+  @override
+  String get bodyMetricNeck => 'Boyun';
+
+  @override
+  String get bodyMetricThigh => 'Bacak';
+
+  @override
+  String get bodyMetricShoulder => 'Omuz';
+
+  @override
+  String get bodySelectMetric => 'Ölçü seç';
+
+  @override
+  String get bodyLastChange => 'Son kayıt · fark';
+
+  @override
+  String bodyLastEntries(int count) {
+    return 'Son $count kayıt';
+  }
+
+  @override
+  String get bodyNoEntries => 'Henüz kayıt yok. Düğmeyi ayarla ve kaydet.';
+
+  @override
+  String get bodyChange => 'Fark';
+
+  @override
+  String get bodyLogged => 'Kayıtlı';
+
+  @override
+  String get bodyFirstEntry => 'İlk kayıt';
+
+  @override
+  String get bodyLast => 'Son';
+
+  @override
+  String get bodyGoal => 'Hedef';
+
+  @override
+  String get bodyToGo => 'Kalan';
+
+  @override
+  String get bodySaved => 'Kaydedildi';
+
+  @override
+  String get bodyUndone => 'Geri alındı';
+
+  @override
+  String decreaseBy(String value) {
+    return '$value azalt';
+  }
+
+  @override
+  String increaseBy(String value) {
+    return '$value artır';
+  }
 }
