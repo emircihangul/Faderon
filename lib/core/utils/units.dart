@@ -22,3 +22,15 @@ String formatWeight(double kg, UnitSystem system, String locale) {
   final formatted = NumberFormat('#,##0.#', locale).format(value);
   return '$formatted ${isMetric ? 'kg' : 'lb'}';
 }
+
+/// Kullanıcının girdiği uzunluğu (seçili birimde) cm'ye çevirir.
+double lengthToCm(double value, UnitSystem system) =>
+    system == UnitSystem.metric ? value : inchToCm(value);
+
+/// cm değerini seçili birime ve dile göre biçimler: "86,5 cm" / "34.1 in".
+String formatLength(double cm, UnitSystem system, String locale) {
+  final isMetric = system == UnitSystem.metric;
+  final value = isMetric ? cm : cmToInch(cm);
+  final formatted = NumberFormat('#,##0.#', locale).format(value);
+  return '$formatted ${isMetric ? 'cm' : 'in'}';
+}

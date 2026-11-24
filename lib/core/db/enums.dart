@@ -60,3 +60,25 @@ enum ExerciseTracking {
   duration, // süre (plank)
   distanceDuration, // mesafe + süre (koşu)
 }
+
+// ---------- Vücut ölçüleri (v4) ----------
+
+/// Kaydedilen ölçü türü. Saklama birimi: weight → kg, bodyFat → %,
+/// diğerleri → cm.
+enum BodyMetric {
+  weight,
+  waist,
+  chest,
+  arm,
+  hip,
+  bodyFat,
+  neck,
+  thigh,
+  shoulder,
+}
+
+// ---------- Alışkanlıklar (v4) ----------
+
+/// boolean → yapıldı / yapılmadı (değer 1 / 0).
+/// count → sayısal, günlük hedefe karşı (ör. 20 sayfa).
+enum HabitKind { boolean, count }

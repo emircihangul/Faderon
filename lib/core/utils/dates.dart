@@ -18,3 +18,23 @@ DateTime parseDayKey(String key) {
 
 /// Şu an, UTC epoch ms (zaman damgaları hep böyle saklanır).
 int nowMs() => DateTime.now().toUtc().millisecondsSinceEpoch;
+
+/// Gün anahtarına [days] gün ekler (negatif olabilir). Yaz saati
+/// geçişlerinden etkilenmez.
+String addDays(String day, int days) {
+  final d = parseDayKey(day);
+  return dayKey(DateTime(d.year, d.month, d.day + days));
+}
+
+/// [from]'dan [to]'ya kadar (ikisi dahil) tüm gün anahtarları.
+Iterable<String> daysBetween(String from, String to) sync* {
+  var day = from;
+  while (day.compareTo(to) <= 0) {
+    yield day;
+    day = addDays(day, 1);
+  }
+}
+
+/// UTC epoch ms zaman damgasının yerel gün anahtarı.
+String dayOfMs(int ms) =>
+    dayKey(DateTime.fromMillisecondsSinceEpoch(ms, isUtc: true));
