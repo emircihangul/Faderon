@@ -50,3 +50,6 @@ app.*.map.json
 # Claude icin test / analiz ciktilari
 analyze.txt
 test.txt
+
+# USDA ham verisi (buyuk, repoya girmez)
+tool/data/
