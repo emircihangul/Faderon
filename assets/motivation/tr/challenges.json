@@ -1,0 +1,486 @@
+{
+ "version": 1,
+ "lang": "tr",
+ "items": [
+  {
+   "id": "c001",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "10 dakika yürü",
+   "detail": "Gün içinde bir yerde 10 dakika yürü. Tek seferde ya da ikiye bölerek."
+  },
+  {
+   "id": "c002",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Merdiven günü",
+   "detail": "Bugün en az bir kez asansör yerine merdiveni kullan."
+  },
+  {
+   "id": "c003",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Saat başı kalk",
+   "detail": "Oturarak geçirdiğin her saatin sonunda 2 dakika kalk; yürü ya da esne."
+  },
+  {
+   "id": "c004",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Yemekten sonra yürü",
+   "detail": "Bir öğünden sonra 10–15 dakika hafif tempoda yürü."
+  },
+  {
+   "id": "c005",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "5 dakika esne",
+   "detail": "Boyun, omuz, kalça ve bacaklar için 5 dakika hafifçe esne."
+  },
+  {
+   "id": "c006",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Bir tekrar fazlası",
+   "detail": "Bir egzersizin son setinde geçen seferden bir tekrar fazla yap; formu bozmadan."
+  },
+  {
+   "id": "c007",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Yeni bir egzersiz",
+   "detail": "Kütüphaneden daha önce hiç yapmadığın bir egzersiz seç ve bugünkü antrenmana ekle."
+  },
+  {
+   "id": "c008",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Isınmayı uzat",
+   "detail": "Antrenmandan önce 5–10 dakika ısın: hafif kardiyo ve birkaç hafif set."
+  },
+  {
+   "id": "c009",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Timer'a sadık kal",
+   "detail": "Bugün her setten sonra dinlenme timer'ını kullan."
+  },
+  {
+   "id": "c010",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Yavaş iniş",
+   "detail": "Bir egzersizde her tekrarın iniş kısmını 3 saniyede yap."
+  },
+  {
+   "id": "c011",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Evde 3 hareket",
+   "detail": "Ekipmansız 3 hareket seç (şınav, squat, plank gibi) ve her birinden 2 set yap."
+  },
+  {
+   "id": "c012",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Plank testi",
+   "detail": "Düzgün formla ne kadar plank tutabildiğini ölç ve süreyi kaydet."
+  },
+  {
+   "id": "c013",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Her seti kaydet",
+   "detail": "Bugünkü antrenmanın her setini uygulamaya kaydet."
+  },
+  {
+   "id": "c014",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Zayıf halkaya bir set",
+   "detail": "En çok ihmal ettiğin kas grubu için antrenmana fazladan bir set ekle."
+  },
+  {
+   "id": "c015",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Form kontrolü",
+   "detail": "Bir egzersiz sırasında kendini videoya çek ya da aynadan izleyip formuna bak."
+  },
+  {
+   "id": "c016",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Bir renk ekle",
+   "detail": "Bugün öğünlerinden birine bir sebze ya da meyve ekle."
+  },
+  {
+   "id": "c017",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Her öğünde protein",
+   "detail": "Bugünkü her ana öğünde bir protein kaynağı olsun: yumurta, yoğurt, et, balık ya da baklagil."
+  },
+  {
+   "id": "c018",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Tüm öğünleri kaydet",
+   "detail": "Bugün yediğin her öğünü uygulamaya kaydet. Yargılamak yok, sadece kayıt."
+  },
+  {
+   "id": "c019",
+   "area": "nutrition",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Yarına hazırlık",
+   "detail": "Yarın için bir öğünü ya da atıştırmalığı bu akşamdan hazırla."
+  },
+  {
+   "id": "c020",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Yeni bir sebze",
+   "detail": "Uzun zamandır yemediğin bir sebze ya da meyve dene."
+  },
+  {
+   "id": "c021",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Acelesiz bir öğün",
+   "detail": "Bir öğünü ekransız ve acele etmeden ye; kendine en az 15 dakika ayır."
+  },
+  {
+   "id": "c022",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Baklagil günü",
+   "detail": "Bugün öğünlerinden birinde mercimek, nohut ya da fasulye olsun."
+  },
+  {
+   "id": "c023",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Akıllı atıştırmalık",
+   "detail": "Atıştırmalık olarak bir avuç kuruyemiş ya da bir meyve seç."
+  },
+  {
+   "id": "c024",
+   "area": "nutrition",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Evde pişir",
+   "detail": "Bugün en az bir öğünü kendin pişir."
+  },
+  {
+   "id": "c025",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "İlk öğünde protein",
+   "detail": "Günün ilk öğününe yumurta, peynir ya da yoğurt gibi bir protein ekle."
+  },
+  {
+   "id": "c026",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Tam tahıl dene",
+   "detail": "Bir öğünde beyaz ekmek ya da pirinç yerine tam tahıllı bir seçenek dene."
+  },
+  {
+   "id": "c027",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Uyanınca bir bardak",
+   "detail": "Güne bir bardak suyla başla."
+  },
+  {
+   "id": "c028",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Her öğünde bir bardak",
+   "detail": "Her öğünün yanında bir bardak su iç."
+  },
+  {
+   "id": "c029",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Şişe göz önünde",
+   "detail": "Su şişeni bugün masanda ya da çantanda görünür bir yerde tut."
+  },
+  {
+   "id": "c030",
+   "area": "water",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Öğlene kadar yarısı",
+   "detail": "Su hedefinin yarısını öğle saatine kadar tamamla."
+  },
+  {
+   "id": "c031",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Antrenman suyu",
+   "detail": "Antrenmandan önce ve sonra birer bardak su iç."
+  },
+  {
+   "id": "c032",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Bitki çayı molası",
+   "detail": "Akşamüstü bir fincan kafeinsiz bitki çayı iç."
+  },
+  {
+   "id": "c033",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Ekransız son yarım saat",
+   "detail": "Yatmadan önceki son 30 dakikayı ekransız geçir."
+  },
+  {
+   "id": "c034",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "15 dakika erken",
+   "detail": "Bu gece her zamankinden 15 dakika erken yat."
+  },
+  {
+   "id": "c035",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Kafein saati",
+   "detail": "Bugün saat 14.00'ten sonra kahve ve enerji içeceğine ara ver."
+  },
+  {
+   "id": "c036",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Uykunu kaydet",
+   "detail": "Dün geceki uykunu uygulamaya kaydet."
+  },
+  {
+   "id": "c037",
+   "area": "sleep",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Sabit kalkış",
+   "detail": "Yarın her zamanki saatinde kalk, hafta sonu olsa bile."
+  },
+  {
+   "id": "c038",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Karanlık oda",
+   "detail": "Bu gece odanı karart: perdeyi kapat, ışıkları söndür, telefonu ters çevir."
+  },
+  {
+   "id": "c039",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Gün ışığı",
+   "detail": "Sabah ya da öğlen en az 10 dakika açık havada, gün ışığında kal."
+  },
+  {
+   "id": "c040",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Listenin tamamı",
+   "detail": "Bugün tüm alışkanlıklarını tamamla."
+  },
+  {
+   "id": "c041",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Tek alışkanlık",
+   "detail": "Listeden bir alışkanlık seç ve bugün sadece ona odaklan."
+  },
+  {
+   "id": "c042",
+   "area": "habits",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Yeni bir alışkanlık",
+   "detail": "Uygulamaya küçük ve yeni bir alışkanlık ekle, bugün ilk kez yap."
+  },
+  {
+   "id": "c043",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Alışkanlığı bağla",
+   "detail": "Yeni bir alışkanlığı zaten yaptığın bir şeye bağla: \"Kahvemi koyunca 10 şınav\" gibi."
+  },
+  {
+   "id": "c044",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Eğer–o zaman planı",
+   "detail": "Yarın için bir plan cümlesi kur: \"Saat 18.00 olunca spor çantamı alıp çıkacağım.\""
+  },
+  {
+   "id": "c045",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Haftana bak",
+   "detail": "Bu haftaki serilerine ve kayıtlarına göz at; iyi gidenleri fark et."
+  },
+  {
+   "id": "c046",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Ölçümünü kaydet",
+   "detail": "Bugün kilonu ya da bel ölçünü kaydet. Tek rakama değil, zamanla oluşan eğilime bak."
+  },
+  {
+   "id": "c047",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Aynı koşullarda tartıl",
+   "detail": "Tartılacaksan sabah, tuvaletten sonra ve kahvaltıdan önce tartıl; karşılaştırma daha tutarlı olur."
+  },
+  {
+   "id": "c048",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Duruş kontrolü",
+   "detail": "Gün içinde üç kez omuzlarını geriye al ve sırtını dikleştir."
+  },
+  {
+   "id": "c049",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Bir dakika nefes",
+   "detail": "Gün içinde bir kez, 1 dakika boyunca yavaş ve derin nefes al."
+  },
+  {
+   "id": "c050",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Üç iyi şey",
+   "detail": "Bugün iyi giden üç şeyi düşün ya da bir yere yaz."
+  },
+  {
+   "id": "c051",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Telefon molası",
+   "detail": "Bir saatliğine telefonu sessize al ve başka bir şeyle ilgilen."
+  },
+  {
+   "id": "c052",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Yeşilde 15 dakika",
+   "detail": "Bugün parkta, sahilde ya da yeşil bir yerde 15 dakika geçir."
+  },
+  {
+   "id": "c053",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Bir arkadaşı davet et",
+   "detail": "Bir arkadaşını yürüyüşe ya da antrenmana davet et."
+  },
+  {
+   "id": "c054",
+   "area": "movement",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Hareket atıştırmalığı",
+   "detail": "Gün içinde 3 kez, 1–2 dakika tempolu hareket et: merdiven, hızlı yürüyüş ya da squat."
+  },
+  {
+   "id": "c055",
+   "area": "movement",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "30 dakika hareket",
+   "detail": "Bugün toplamda 30 dakika orta tempoda hareket et."
+  },
+  {
+   "id": "c056",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Bir şarkılık hareket",
+   "detail": "Sevdiğin bir şarkıyı aç ve şarkı boyunca hareket et. Dans da sayılır."
+  },
+  {
+   "id": "c057",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Haftanı planla",
+   "detail": "Bu haftanın antrenman günlerini belirle ve hedeflerine ekle."
+  },
+  {
+   "id": "c058",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Proteinli atıştırmalık",
+   "detail": "Yoğurt ve meyve ya da haşlanmış yumurta gibi kolay, proteinli bir atıştırmalık hazırla."
+  },
+  {
+   "id": "c059",
+   "area": "water",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Su hedefi tam",
+   "detail": "Bugün su hedefini eksiksiz tamamla."
+  },
+  {
+   "id": "c060",
+   "area": "sleep",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Uyku hedefine göre yat",
+   "detail": "Bu gece uyku hedefin kadar uyuyabilmek için yatma saatini ona göre ayarla."
+  }
+ ]
+}

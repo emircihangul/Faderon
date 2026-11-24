@@ -1,0 +1,172 @@
+{
+ "version": 1,
+ "lang": "tr",
+ "items": [
+  {
+   "id": "t_water_streak",
+   "kind": "data",
+   "text": "Su hedefini {n} gündür üst üste tutturuyorsun.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_habit_streak",
+   "kind": "data",
+   "text": "“{habit}” serisi: {n} gün. Devam!",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_sleep_streak",
+   "kind": "data",
+   "text": "{n} gecedir uyku hedefine ulaşıyorsun.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_workouts_week",
+   "kind": "data",
+   "text": "Bu hafta {n} antrenman yaptın. Ritim iyi.",
+   "min": {
+    "n": 2
+   }
+  },
+  {
+   "id": "t_volume_week",
+   "kind": "data",
+   "text": "Bu hafta toplam {volume} kaldırdın."
+  },
+  {
+   "id": "t_protein_days",
+   "kind": "data",
+   "text": "Son 7 günün {n} gününde protein hedefine ulaştın.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_sleep_avg",
+   "kind": "data",
+   "text": "Son 7 gecede ortalama {hours} uyudun."
+  },
+  {
+   "id": "t_meals_week",
+   "kind": "data",
+   "text": "Bu hafta {n} öğün kaydettin. Kayıt tutmak işin yarısı.",
+   "min": {
+    "n": 5
+   }
+  },
+  {
+   "id": "t_habits_all_week",
+   "kind": "data",
+   "text": "Bu hafta {n} gün tüm alışkanlıklarını tamamladın.",
+   "min": {
+    "n": 3
+   }
+  },
+  {
+   "id": "t_lift_1m",
+   "kind": "lookback",
+   "text": "1 ay önce bugün {exercise}: {then}. Şimdi: {now}."
+  },
+  {
+   "id": "t_lift_3m",
+   "kind": "lookback",
+   "text": "3 ay önce {exercise} için en iyi derecen {then} idi. Şimdi {now}."
+  },
+  {
+   "id": "t_workouts_month",
+   "kind": "lookback",
+   "text": "Geçen ay toplam {then} antrenman yaptın; bu ay şimdiden {now} oldu.",
+   "min": {
+    "then": 2,
+    "now": 2
+   }
+  },
+  {
+   "id": "t_first_workout",
+   "kind": "lookback",
+   "text": "İlk antrenmanını {days} gün önce kaydettin. O günden beri {n} antrenman yaptın.",
+   "min": {
+    "days": 30,
+    "n": 2
+   }
+  },
+  {
+   "id": "t_water_month",
+   "kind": "lookback",
+   "text": "Bu ay su hedefini {n} gün tutturdun.",
+   "min": {
+    "n": 2
+   }
+  },
+  {
+   "id": "t_cel_first_workout",
+   "kind": "celebration",
+   "text": "İlk antrenmanın kayıtta! Her şey böyle başlar."
+  },
+  {
+   "id": "t_cel_workouts",
+   "kind": "celebration",
+   "text": "Toplam {n} antrenman! Bu artık bir alışkanlık.",
+   "at": [
+    10,
+    25,
+    50,
+    100,
+    250,
+    500
+   ]
+  },
+  {
+   "id": "t_cel_streak",
+   "kind": "celebration",
+   "text": "{habit}: {n} günlük seri! Tebrikler.",
+   "at": [
+    7,
+    30,
+    100,
+    365
+   ]
+  },
+  {
+   "id": "t_cel_water_week",
+   "kind": "celebration",
+   "text": "7 gün üst üste su hedefi! Harika bir hafta."
+  },
+  {
+   "id": "t_cel_new_pr",
+   "kind": "celebration",
+   "text": "{exercise} için yeni rekor: {value}!"
+  },
+  {
+   "id": "t_cel_target_weight",
+   "kind": "celebration",
+   "text": "Hedef kilona ulaştın! Bu emeğin tamamı senin."
+  },
+  {
+   "id": "t_cel_first_meal",
+   "kind": "celebration",
+   "text": "İlk öğün kaydın tamam. Başlamak en zor adımdı."
+  },
+  {
+   "id": "t_cel_first_body",
+   "kind": "celebration",
+   "text": "İlk ölçümün kaydedildi. Artık karşılaştıracak bir başlangıç noktan var."
+  },
+  {
+   "id": "t_cel_app_days",
+   "kind": "celebration",
+   "text": "Uygulamayla {n} gün! Burada olduğun için teşekkürler.",
+   "at": [
+    30,
+    100,
+    365
+   ]
+  }
+ ]
+}

@@ -72,6 +72,9 @@ flutter:
 
   assets:
     - assets/seed/
+    # Günlük motivasyon içeriği (tool/gen_motivation.py üretir)
+    - assets/motivation/tr/
+    - assets/motivation/en/
 
   # Konsol tasarım dili fontları (SIL OFL 1.1 — assets/fonts/OFL.txt)
   fonts:

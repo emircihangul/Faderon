@@ -1,0 +1,486 @@
+{
+ "version": 1,
+ "lang": "en",
+ "items": [
+  {
+   "id": "c001",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Take a 10-minute walk",
+   "detail": "Fit a 10-minute walk into your day, in one go or split in two."
+  },
+  {
+   "id": "c002",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Stairs day",
+   "detail": "Take the stairs instead of the elevator at least once today."
+  },
+  {
+   "id": "c003",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Stand up every hour",
+   "detail": "For every hour you sit, get up for 2 minutes to walk or stretch."
+  },
+  {
+   "id": "c004",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Walk after a meal",
+   "detail": "After one meal today, go for an easy 10–15 minute walk."
+  },
+  {
+   "id": "c005",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Stretch for 5 minutes",
+   "detail": "Spend 5 minutes gently stretching your neck, shoulders, hips and legs."
+  },
+  {
+   "id": "c006",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "One more rep",
+   "detail": "On the last set of one exercise, beat last time by one rep without breaking form."
+  },
+  {
+   "id": "c007",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Try a new exercise",
+   "detail": "Pick an exercise from the library you've never done and add it to today's session."
+  },
+  {
+   "id": "c008",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Warm up properly",
+   "detail": "Before training, warm up for 5–10 minutes: light cardio and a few light sets."
+  },
+  {
+   "id": "c009",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Stick to the timer",
+   "detail": "Use the rest timer after every set today."
+  },
+  {
+   "id": "c010",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Slow negatives",
+   "detail": "In one exercise, take 3 seconds to lower the weight on every rep."
+  },
+  {
+   "id": "c011",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Three moves at home",
+   "detail": "Pick 3 no-equipment moves (push-ups, squats, plank) and do 2 sets of each."
+  },
+  {
+   "id": "c012",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Plank test",
+   "detail": "See how long you can hold a plank with good form and log the time."
+  },
+  {
+   "id": "c013",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Log every set",
+   "detail": "Log every single set of today's workout in the app."
+  },
+  {
+   "id": "c014",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "One set for the weak link",
+   "detail": "Add one extra set for the muscle group you neglect the most."
+  },
+  {
+   "id": "c015",
+   "area": "workout",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Form check",
+   "detail": "Film yourself or use a mirror during one exercise and check your form."
+  },
+  {
+   "id": "c016",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Add a color",
+   "detail": "Add one vegetable or fruit to one of today's meals."
+  },
+  {
+   "id": "c017",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Protein at every meal",
+   "detail": "Include a protein source in every main meal today: eggs, yogurt, meat, fish or beans."
+  },
+  {
+   "id": "c018",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Log every meal",
+   "detail": "Log everything you eat today. No judging, just tracking."
+  },
+  {
+   "id": "c019",
+   "area": "nutrition",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Prep for tomorrow",
+   "detail": "Prepare one meal or snack for tomorrow this evening."
+  },
+  {
+   "id": "c020",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Try a new veggie",
+   "detail": "Try a vegetable or fruit you haven't had in a long time."
+  },
+  {
+   "id": "c021",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "An unhurried meal",
+   "detail": "Eat one meal without a screen and without rushing. Give it at least 15 minutes."
+  },
+  {
+   "id": "c022",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Bean day",
+   "detail": "Have lentils, chickpeas or beans in one of today's meals."
+  },
+  {
+   "id": "c023",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Smart snack",
+   "detail": "Pick a handful of nuts or a piece of fruit as your snack."
+  },
+  {
+   "id": "c024",
+   "area": "nutrition",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Cook at home",
+   "detail": "Cook at least one meal yourself today."
+  },
+  {
+   "id": "c025",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Protein first",
+   "detail": "Add a protein like eggs, cheese or yogurt to your first meal of the day."
+  },
+  {
+   "id": "c026",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Go whole grain",
+   "detail": "In one meal, try a whole-grain option instead of white bread or rice."
+  },
+  {
+   "id": "c027",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "A glass when you wake up",
+   "detail": "Start your day with a glass of water."
+  },
+  {
+   "id": "c028",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "A glass with every meal",
+   "detail": "Drink a glass of water with every meal."
+  },
+  {
+   "id": "c029",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Bottle in sight",
+   "detail": "Keep your water bottle somewhere you can see it all day."
+  },
+  {
+   "id": "c030",
+   "area": "water",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Halfway by lunch",
+   "detail": "Reach half of your water goal by lunchtime."
+  },
+  {
+   "id": "c031",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Training water",
+   "detail": "Drink a glass of water before and after your workout."
+  },
+  {
+   "id": "c032",
+   "area": "water",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Herbal tea break",
+   "detail": "Have a cup of caffeine-free herbal tea in the late afternoon."
+  },
+  {
+   "id": "c033",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Screen-free last half hour",
+   "detail": "Spend the last 30 minutes before bed without screens."
+  },
+  {
+   "id": "c034",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "15 minutes earlier",
+   "detail": "Go to bed 15 minutes earlier than usual tonight."
+  },
+  {
+   "id": "c035",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Caffeine cutoff",
+   "detail": "Skip coffee and energy drinks after 2 p.m. today."
+  },
+  {
+   "id": "c036",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Log your sleep",
+   "detail": "Log last night's sleep in the app."
+  },
+  {
+   "id": "c037",
+   "area": "sleep",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Same wake-up time",
+   "detail": "Get up at your usual time tomorrow, even if it's the weekend."
+  },
+  {
+   "id": "c038",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Dark room",
+   "detail": "Make your room dark tonight: close the curtains, turn off the lights, flip your phone over."
+  },
+  {
+   "id": "c039",
+   "area": "sleep",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Daylight",
+   "detail": "Spend at least 10 minutes outside in daylight in the morning or at noon."
+  },
+  {
+   "id": "c040",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "The whole list",
+   "detail": "Complete all of your habits today."
+  },
+  {
+   "id": "c041",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Just one habit",
+   "detail": "Pick one habit from your list and focus only on that today."
+  },
+  {
+   "id": "c042",
+   "area": "habits",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "A brand-new habit",
+   "detail": "Add a small new habit to the app and do it for the first time today."
+  },
+  {
+   "id": "c043",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Link a habit",
+   "detail": "Attach a new habit to something you already do, like \"10 push-ups after I make coffee\"."
+  },
+  {
+   "id": "c044",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "If–then plan",
+   "detail": "Write a plan for tomorrow: \"When it's 6 p.m., I'll grab my gym bag and go.\""
+  },
+  {
+   "id": "c045",
+   "area": "habits",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Look back at your week",
+   "detail": "Look over this week's streaks and logs, and notice what went well."
+  },
+  {
+   "id": "c046",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Log a measurement",
+   "detail": "Log your weight or waist today. Watch the trend over time, not a single number."
+  },
+  {
+   "id": "c047",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Weigh in the same way",
+   "detail": "If you weigh yourself, do it in the morning, after the bathroom and before breakfast, so readings compare fairly."
+  },
+  {
+   "id": "c048",
+   "area": "body",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Posture check",
+   "detail": "Three times today, roll your shoulders back and straighten up."
+  },
+  {
+   "id": "c049",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "One minute of breathing",
+   "detail": "Once today, breathe slowly and deeply for one minute."
+  },
+  {
+   "id": "c050",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Three good things",
+   "detail": "Think of or write down three things that went well today."
+  },
+  {
+   "id": "c051",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "Phone break",
+   "detail": "Put your phone on silent for an hour and do something else."
+  },
+  {
+   "id": "c052",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "15 minutes of green",
+   "detail": "Spend 15 minutes in a park, by the water or somewhere green today."
+  },
+  {
+   "id": "c053",
+   "area": "mind",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Invite a friend",
+   "detail": "Invite a friend for a walk or a workout."
+  },
+  {
+   "id": "c054",
+   "area": "movement",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Movement snacks",
+   "detail": "Three times today, move briskly for 1–2 minutes: stairs, fast walking or squats."
+  },
+  {
+   "id": "c055",
+   "area": "movement",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "30 minutes of movement",
+   "detail": "Get 30 minutes of moderate movement in total today."
+  },
+  {
+   "id": "c056",
+   "area": "movement",
+   "effort": "easy",
+   "hard_day_ok": true,
+   "title": "One song of movement",
+   "detail": "Put on a song you like and keep moving until it ends. Dancing counts."
+  },
+  {
+   "id": "c057",
+   "area": "workout",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Plan your week",
+   "detail": "Pick this week's training days and add them to your goals."
+  },
+  {
+   "id": "c058",
+   "area": "nutrition",
+   "effort": "easy",
+   "hard_day_ok": false,
+   "title": "Protein snack",
+   "detail": "Make an easy protein snack, like yogurt with fruit or a boiled egg."
+  },
+  {
+   "id": "c059",
+   "area": "water",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Full water goal",
+   "detail": "Hit your full water goal today."
+  },
+  {
+   "id": "c060",
+   "area": "sleep",
+   "effort": "medium",
+   "hard_day_ok": false,
+   "title": "Bedtime for your goal",
+   "detail": "Set tonight's bedtime so you can sleep as long as your sleep goal."
+  }
+ ]
+}
