@@ -17,6 +17,9 @@ void main() {
   test('dönüşüm gidiş-dönüş', () {
     expect(bodyToDisplay(BodyMetric.weight, 80, metric), 80);
     expect(bodyToDisplay(BodyMetric.waist, 2.54, imperial), closeTo(1, 1e-9));
+    // Düğmenin çentiğine oturur: 75,3 kg = 166,007 lb → 166,0; 85 cm → 33,5 in.
+    expect(bodyToDisplay(BodyMetric.weight, 75.3, imperial), 166.0);
+    expect(bodyToDisplay(BodyMetric.waist, 85, imperial), 33.5);
     expect(bodyToMetric(BodyMetric.weight, 176.4, imperial),
         closeTo(80.01, 0.01));
     expect(bodyToMetric(BodyMetric.bodyFat, 18.2, imperial), 18.2);

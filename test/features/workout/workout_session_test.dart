@@ -76,6 +76,38 @@ void main() {
       expect(s.setCount, 0);
     });
 
+    test('unutulan antrenman: son setin saatiyle kapanır', () async {
+      final id = await repo.startWorkout();
+      final we = await repo.addExercise(id, bench);
+      await repo.logSet(we, weightKg: 60, reps: 10);
+
+      // Son setten bu yana 6 saat geçmediyse sorulmaz.
+      expect(await repo.staleWorkout(), isNull);
+
+      final later = DateTime.now().add(const Duration(hours: 7));
+      final stale = (await repo.staleWorkout(now: later))!;
+      expect(stale.id, id);
+      expect(stale.setCount, 1);
+      expect(stale.lastSetAt, isNotNull);
+
+      await repo.closeStaleWorkout(stale);
+      expect(await active(), isNull);
+      final done = (await repo.watchHistory('tr').first).single;
+      expect(done.endedAt!.millisecondsSinceEpoch,
+          stale.lastSetAt!.millisecondsSinceEpoch);
+    });
+
+    test('unutulan boş antrenman silinir', () async {
+      await repo.startWorkout();
+      final later = DateTime.now().add(const Duration(hours: 7));
+      final stale = (await repo.staleWorkout(now: later))!;
+      expect(stale.lastSetAt, isNull);
+
+      await repo.closeStaleWorkout(stale);
+      expect(await active(), isNull);
+      expect(await repo.watchHistory('tr').first, isEmpty);
+    });
+
     test('bitirince geçmişe düşer, aktif kalmaz', () async {
       final id = await repo.startWorkout();
       final we = await repo.addExercise(id, plank);

@@ -85,3 +85,20 @@ class ExerciseHistory {
 
   static const empty = ExerciseHistory();
 }
+
+/// Bitirilmesi unutulmuş antrenman (son hareketin üzerinden uzun süre geçmiş).
+class StaleWorkout {
+  const StaleWorkout({
+    required this.id,
+    required this.startedAt,
+    required this.lastSetAt,
+    required this.setCount,
+  });
+
+  final String id;
+  final DateTime startedAt;
+
+  /// Son tamamlanan setin saati; hiç set yoksa null.
+  final DateTime? lastSetAt;
+  final int setCount;
+}

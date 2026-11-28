@@ -91,6 +91,22 @@
   "exercisesCount": "{count} egzersiz",
   "deleteWorkout": "Antrenmanı sil",
   "deleteWorkoutQuestion": "Bu antrenman silinsin mi?",
+  "staleWorkoutTitle": "Antrenmanı bitirmeyi unuttun mu?",
+  "staleWorkoutBody": "{start} tarihinde başlayan antrenman hâlâ açık. Son setin saatiyle ({end}) bitirelim mi?",
+  "@staleWorkoutBody": {
+    "placeholders": {
+      "start": {"type": "String"},
+      "end": {"type": "String"}
+    }
+  },
+  "staleWorkoutEmptyBody": "{start} tarihinde başlayan antrenman hâlâ açık ve hiç set yok. Silelim mi?",
+  "@staleWorkoutEmptyBody": {
+    "placeholders": {
+      "start": {"type": "String"}
+    }
+  },
+  "staleWorkoutFinish": "Son setle bitir",
+  "staleWorkoutKeep": "Devam ediyor",
   "volume": "Hacim",
   "unitSec": "sn",
   "unitMin": "dk",
@@ -250,8 +266,8 @@
   "nutritionNoResultsHint": "Farklı bir yazım dene ya da aşağıdan kendi besinini oluştur.",
   "settingsProfileGoals": "Profil ve hedefler",
   "settingsHello": "Merhaba, {name}",
-  "unitsMetricKey": "kg · cm",
-  "unitsImperialKey": "lb · in",
+  "unitsMetricKey": "KG · CM",
+  "unitsImperialKey": "LB · IN",
   "edit": "Düzenle",
   "settingsAbout": "Hakkında",
   "settingsVersion": "Sürüm {version}",

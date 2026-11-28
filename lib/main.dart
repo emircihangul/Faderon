@@ -37,11 +37,15 @@ Future<void> main() async {
   }
 
   // Profil yüklensin: router ilk açılışta karşılama ekranını göstermeli mi
-  // diye buna bakar.
+  // diye buna bakar. Riverpod 3 dinleyicisi olmayan sağlayıcıyı duraklatır;
+  // `read(...future)` bu yüzden hiç tamamlanmaz → önce dinleyici ekle.
+  final profileSub = container.listen(profileProvider.future, (_, _) {});
   try {
-    await container.read(profileProvider.future);
+    await profileSub.read().timeout(const Duration(seconds: 5));
   } catch (e, st) {
     debugPrint('Profil okunamadı: $e\n$st');
+  } finally {
+    profileSub.close();
   }
 
   // Gömülü yazı tipinin lisansı (Ayarlar → Hakkında → Lisanslar).

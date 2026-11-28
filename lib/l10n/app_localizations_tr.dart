@@ -293,6 +293,25 @@ class AppLocalizationsTr extends AppLocalizations {
   String get deleteWorkoutQuestion => 'Bu antrenman silinsin mi?';
 
   @override
+  String get staleWorkoutTitle => 'Antrenmanı bitirmeyi unuttun mu?';
+
+  @override
+  String staleWorkoutBody(String start, String end) {
+    return '$start tarihinde başlayan antrenman hâlâ açık. Son setin saatiyle ($end) bitirelim mi?';
+  }
+
+  @override
+  String staleWorkoutEmptyBody(String start) {
+    return '$start tarihinde başlayan antrenman hâlâ açık ve hiç set yok. Silelim mi?';
+  }
+
+  @override
+  String get staleWorkoutFinish => 'Son setle bitir';
+
+  @override
+  String get staleWorkoutKeep => 'Devam ediyor';
+
+  @override
   String get volume => 'Hacim';
 
   @override
@@ -827,10 +846,10 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get unitsMetricKey => 'kg · cm';
+  String get unitsMetricKey => 'KG · CM';
 
   @override
-  String get unitsImperialKey => 'lb · in';
+  String get unitsImperialKey => 'LB · IN';
 
   @override
   String get edit => 'Düzenle';
