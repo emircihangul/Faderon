@@ -66,7 +66,7 @@ class ProfileDraft {
     String locale,
   ) {
     final f = NumberFormat('0.#', locale);
-    return ProfileDraft(
+    final draft = ProfileDraft(
       name: p.displayName ?? '',
       birthYear: p.birthYear?.toString() ?? '',
       height: p.heightCm == null
@@ -84,7 +84,16 @@ class ProfileDraft {
       easyDayScale: p.easyDayScale,
       easyDaysPerMonth: p.easyDaysPerMonth,
     );
+    // Dokunulmayan alan kayıtlı metrik değeri korusun: imperial'de
+    // kg → lb → kg dönüşümü yuvarlama yüzünden değeri kaydırır
+    // (75 kg → "165,3 lb" → 74,98 kg).
+    draft._loadedHeight = (draft.height, p.heightCm);
+    draft._loadedTarget = (draft.targetWeight, g.targetWeightKg);
+    return draft;
   }
+
+  (String, double?)? _loadedHeight;
+  (String, double?)? _loadedTarget;
 
   String name;
   String birthYear;
@@ -141,7 +150,9 @@ class ProfileDraft {
 
     final h = number(height);
     double? heightCm;
-    if (h != null) {
+    if (_loadedHeight != null && height.trim() == _loadedHeight!.$1) {
+      heightCm = _loadedHeight!.$2;
+    } else if (h != null) {
       heightCm = double.parse(lengthToCm(h, units).toStringAsFixed(1));
       if (heightCm < ProfileLimits.minHeightCm ||
           heightCm > ProfileLimits.maxHeightCm) {
@@ -154,7 +165,10 @@ class ProfileDraft {
       birthYear: year,
       heightCm: heightCm,
       currentWeightKg: weightKg(currentWeight),
-      targetWeightKg: weightKg(targetWeight),
+      targetWeightKg:
+          _loadedTarget != null && targetWeight.trim() == _loadedTarget!.$1
+              ? _loadedTarget!.$2
+              : weightKg(targetWeight),
       waterMl: waterMl.clamp(ProfileLimits.minWaterMl, ProfileLimits.maxWaterMl),
       sleepMinutes: sleepMinutes.clamp(
           ProfileLimits.minSleepMinutes, ProfileLimits.maxSleepMinutes),
