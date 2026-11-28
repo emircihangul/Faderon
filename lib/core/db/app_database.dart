@@ -5,6 +5,7 @@ import '../utils/dates.dart';
 import '../utils/units.dart';
 import 'daos/body_dao.dart';
 import 'daos/habits_dao.dart';
+import 'daos/motivation_dao.dart';
 import 'daos/nutrition_dao.dart';
 import 'daos/settings_dao.dart';
 import 'daos/workout_dao.dart';
@@ -13,12 +14,14 @@ import 'tables/body_tables.dart';
 import 'tables/common.dart';
 import 'tables/common_tables.dart';
 import 'tables/habit_tables.dart';
+import 'tables/motivation_tables.dart';
 import 'tables/nutrition_tables.dart';
 import 'tables/workout_tables.dart';
 
 export 'tables/body_tables.dart';
 export 'tables/common_tables.dart';
 export 'tables/habit_tables.dart';
+export 'tables/motivation_tables.dart';
 export 'tables/nutrition_tables.dart';
 export 'tables/workout_tables.dart';
 
@@ -49,8 +52,18 @@ part 'app_database.g.dart';
     PortionUnits,
     PortionUnitTranslations,
     MealEntries,
+    // Günlük motivasyon (v6)
+    DailyMotivation,
+    Milestones,
   ],
-  daos: [SettingsDao, WorkoutDao, BodyDao, HabitsDao, NutritionDao],
+  daos: [
+    SettingsDao,
+    WorkoutDao,
+    BodyDao,
+    HabitsDao,
+    NutritionDao,
+    MotivationDao,
+  ],
 )
 class AppDatabase extends _$AppDatabase {
   /// Testlerde `AppDatabase(NativeDatabase.memory())` verilebilir.
@@ -60,7 +73,7 @@ class AppDatabase extends _$AppDatabase {
 
   /// Her şema değişikliğinde 1 artır ve migration'a adım ekle.
   @override
-  int get schemaVersion => 5;
+  int get schemaVersion => 6;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -99,6 +112,11 @@ class AppDatabase extends _$AppDatabase {
             await m.createTable(portionUnitTranslations);
             await m.createTable(foodPortions);
             await m.createTable(mealEntries);
+          }
+          if (from < 6) {
+            // v6: günlük motivasyon kartı + kutlamalar
+            await m.createTable(dailyMotivation);
+            await m.createTable(milestones);
           }
         },
         beforeOpen: (details) async {

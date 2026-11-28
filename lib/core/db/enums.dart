@@ -93,3 +93,8 @@ enum FoodSource { seed, user, api }
 
 /// Öğün. sahur / iftar oruç modu için (sonrası-1).
 enum MealType { breakfast, lunch, dinner, snack, sahur, iftar }
+
+// ---------- Günlük motivasyon (v6) ----------
+
+/// Bugün sekmesindeki günün kartının türü (bkz. claude/motivasyon-icerigi.md).
+enum MotivationCardType { quote, challenge, fact, data, lookback, celebration }

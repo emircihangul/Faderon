@@ -405,5 +405,31 @@
   "nutritionLess": "Less",
   "nutritionMore": "More",
   "nutritionApprox": "approximate",
-  "nutritionMoveTo": "Move to"
+  "nutritionMoveTo": "Move to",
+  "todayMix": "Today's mix",
+  "todayBalance": "Balance",
+  "todayBalanceHint": "Average of the 4 channels",
+  "todayWorkoutDone": "Done",
+  "todayWorkoutActive": "In progress",
+  "todayWorkoutNone": "Not yet",
+  "todayOpenChannel": "Open {name}",
+  "@todayOpenChannel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "motivationTitle": "Card of the day",
+  "motivationQuote": "Thought",
+  "motivationChallenge": "Mini challenge",
+  "motivationFact": "Good to know",
+  "motivationData": "From your data",
+  "motivationLookback": "Looking back",
+  "motivationCelebration": "Milestone",
+  "challengeComplete": "Mark done",
+  "challengeCompleted": "Completed",
+  "challengeEasy": "Easy",
+  "challengeMedium": "Medium",
+  "factNote": "General information, not medical advice."
 }

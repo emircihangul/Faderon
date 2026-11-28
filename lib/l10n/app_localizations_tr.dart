@@ -744,4 +744,63 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get nutritionMoveTo => 'Öğünü değiştir';
+
+  @override
+  String get todayMix => 'Bugünün miksi';
+
+  @override
+  String get todayBalance => 'Denge';
+
+  @override
+  String get todayBalanceHint => '4 kanalın ortalaması';
+
+  @override
+  String get todayWorkoutDone => 'Yapıldı';
+
+  @override
+  String get todayWorkoutActive => 'Sürüyor';
+
+  @override
+  String get todayWorkoutNone => 'Henüz yok';
+
+  @override
+  String todayOpenChannel(String name) {
+    return '$name sekmesini aç';
+  }
+
+  @override
+  String get motivationTitle => 'Günün kartı';
+
+  @override
+  String get motivationQuote => 'Söz';
+
+  @override
+  String get motivationChallenge => 'Mini meydan okuma';
+
+  @override
+  String get motivationFact => 'Bilgi';
+
+  @override
+  String get motivationData => 'Senin verinden';
+
+  @override
+  String get motivationLookback => 'Geçmişe bakış';
+
+  @override
+  String get motivationCelebration => 'Kutlama';
+
+  @override
+  String get challengeComplete => 'Tamamla';
+
+  @override
+  String get challengeCompleted => 'Tamamlandı';
+
+  @override
+  String get challengeEasy => 'Kolay';
+
+  @override
+  String get challengeMedium => 'Orta';
+
+  @override
+  String get factNote => 'Genel bilgidir, tıbbi tavsiye değildir.';
 }
