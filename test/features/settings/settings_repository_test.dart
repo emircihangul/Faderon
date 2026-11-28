@@ -164,6 +164,22 @@ void main() {
       expect(p.targetWeightKg, closeTo(74.84, 0.01));
     });
 
+    test('imperial: dokunulmayan alan kayıtlı değeri korur', () async {
+      await repo.saveProfile(heightCm: 180);
+      await repo.setDailyGoals(
+          waterMl: 2500, sleepMinutes: 480, targetWeightKg: 75);
+      final d = ProfileDraft.from(
+          await profile(), await goals(), UnitSystem.imperial, 'tr');
+      expect(d.targetWeight, '165,3');
+      expect(d.height, '70,9');
+      var p = d.parse(UnitSystem.imperial, now: at);
+      expect(p.targetWeightKg, 75);
+      expect(p.heightCm, 180);
+      d.targetWeight = '160';
+      p = d.parse(UnitSystem.imperial, now: at);
+      expect(p.targetWeightKg, closeTo(72.57, 0.01));
+    });
+
     test('hatalı değerler FormatException', () {
       for (final d in [
         ProfileDraft(birthYear: '1850'),

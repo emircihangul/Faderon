@@ -25,7 +25,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
 
   int _step = 0;
   bool _busy = false;
-  final _draft = ProfileDraft();
+  var _draft = ProfileDraft();
   bool _draftLoaded = false;
 
   @override
@@ -38,18 +38,10 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
 
     // Daha önce girilmiş değerler varsa (ayarlardan tekrar açıldıysa) getir.
     final goals = ref.watch(dailyGoalsProvider).value;
-    if (!_draftLoaded && profile != null && goals != null) {
+    if (!_draftLoaded && _step == 0 && profile != null && goals != null) {
       _draftLoaded = true;
-      final from = ProfileDraft.from(profile, goals, units, locale.languageCode);
-      _draft
-        ..name = from.name
-        ..birthYear = from.birthYear
-        ..height = from.height
-        ..targetWeight = from.targetWeight
-        ..waterMl = from.waterMl
-        ..sleepMinutes = from.sleepMinutes
-        ..easyDayScale = from.easyDayScale
-        ..easyDaysPerMonth = from.easyDaysPerMonth;
+      // Adım 1'de form alanı yok; taslağı değiştirmek güvenli.
+      _draft = ProfileDraft.from(profile, goals, units, locale.languageCode);
     }
 
     final last = _step == WelcomeScreen.steps - 1;
