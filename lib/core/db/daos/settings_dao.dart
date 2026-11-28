@@ -30,7 +30,10 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
     final query = select(goals)
       ..where((t) =>
           t.deletedAt.isNull() & t.effectiveFrom.isSmallerOrEqualValue(day))
-      ..orderBy([(t) => OrderingTerm.desc(t.effectiveFrom)]);
+      ..orderBy([
+        (t) => OrderingTerm.desc(t.effectiveFrom),
+        (t) => OrderingTerm.desc(t.createdAt),
+      ]);
 
     return query.watch().map((rows) {
       final latest = <(GoalType, DayType), GoalRow>{};
@@ -41,17 +44,34 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
     });
   }
 
+  /// Hedefi [from] gününden (varsayılan: bugün) itibaren geçerli yapar.
+  /// Aynı gün için zaten satır varsa yeni satır eklenmez, o güncellenir
+  /// (gün içinde birkaç kez değiştirmek geçmişi şişirmesin).
   Future<void> setGoal(
     GoalType type,
     double value, {
     DayType dayType = DayType.all,
     String? from,
-  }) {
-    return into(goals).insert(GoalsCompanion.insert(
+  }) async {
+    final day = from ?? todayKey();
+    final existing = await (select(goals)
+          ..where((t) =>
+              t.deletedAt.isNull() &
+              t.type.equalsValue(type) &
+              t.dayType.equalsValue(dayType) &
+              t.effectiveFrom.equals(day)))
+        .get();
+    if (existing.isNotEmpty) {
+      await (update(goals)
+            ..where((t) => t.id.isIn([for (final g in existing) g.id])))
+          .write(GoalsCompanion(value: Value(value), updatedAt: Value(nowMs())));
+      return;
+    }
+    await into(goals).insert(GoalsCompanion.insert(
       type: type,
       value: value,
       dayType: Value(dayType),
-      effectiveFrom: from ?? todayKey(),
+      effectiveFrom: day,
     ));
   }
 }

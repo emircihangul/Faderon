@@ -401,9 +401,10 @@ class _BodyScreenState extends ConsumerState<BodyScreen> {
       double step, AppLocalizations l10n) {
     final k = context.konsol;
     if (h.isEmpty) {
-      return Padding(
-        padding: const EdgeInsets.symmetric(vertical: KonsolSpacing.m),
-        child: Text(l10n.bodyNoEntries, style: TextStyle(color: k.inkMuted)),
+      return KonsolEmptyState(
+        compact: true,
+        color: k.body,
+        message: l10n.bodyNoEntries,
       );
     }
     const segments = 7;

@@ -140,6 +140,17 @@ class $UserProfileTable extends UserProfile
     requiredDuringInsert: false,
     defaultValue: const Constant(4),
   );
+  static const VerificationMeta _onboardingDoneAtMeta = const VerificationMeta(
+    'onboardingDoneAt',
+  );
+  @override
+  late final GeneratedColumn<int> onboardingDoneAt = GeneratedColumn<int>(
+    'onboarding_done_at',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
   @override
   List<GeneratedColumn> get $columns => [
     id,
@@ -154,6 +165,7 @@ class $UserProfileTable extends UserProfile
     themePreference,
     easyDayScale,
     easyDaysPerMonth,
+    onboardingDoneAt,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -233,6 +245,15 @@ class $UserProfileTable extends UserProfile
         ),
       );
     }
+    if (data.containsKey('onboarding_done_at')) {
+      context.handle(
+        _onboardingDoneAtMeta,
+        onboardingDoneAt.isAcceptableOrUnknown(
+          data['onboarding_done_at']!,
+          _onboardingDoneAtMeta,
+        ),
+      );
+    }
     return context;
   }
 
@@ -294,6 +315,10 @@ class $UserProfileTable extends UserProfile
         DriftSqlType.int,
         data['${effectivePrefix}easy_days_per_month'],
       )!,
+      onboardingDoneAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}onboarding_done_at'],
+      ),
     );
   }
 
@@ -323,6 +348,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
   final Value<ThemePreference> themePreference;
   final Value<double> easyDayScale;
   final Value<int> easyDaysPerMonth;
+  final Value<int?> onboardingDoneAt;
   final Value<int> rowid;
   const UserProfileCompanion({
     this.id = const Value.absent(),
@@ -337,6 +363,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     this.themePreference = const Value.absent(),
     this.easyDayScale = const Value.absent(),
     this.easyDaysPerMonth = const Value.absent(),
+    this.onboardingDoneAt = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   UserProfileCompanion.insert({
@@ -352,6 +379,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     this.themePreference = const Value.absent(),
     this.easyDayScale = const Value.absent(),
     this.easyDaysPerMonth = const Value.absent(),
+    this.onboardingDoneAt = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   static Insertable<UserProfileRow> custom({
@@ -367,6 +395,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     Expression<String>? themePreference,
     Expression<double>? easyDayScale,
     Expression<int>? easyDaysPerMonth,
+    Expression<int>? onboardingDoneAt,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
@@ -382,6 +411,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
       if (themePreference != null) 'theme_preference': themePreference,
       if (easyDayScale != null) 'easy_day_scale': easyDayScale,
       if (easyDaysPerMonth != null) 'easy_days_per_month': easyDaysPerMonth,
+      if (onboardingDoneAt != null) 'onboarding_done_at': onboardingDoneAt,
       if (rowid != null) 'rowid': rowid,
     });
   }
@@ -399,6 +429,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     Value<ThemePreference>? themePreference,
     Value<double>? easyDayScale,
     Value<int>? easyDaysPerMonth,
+    Value<int?>? onboardingDoneAt,
     Value<int>? rowid,
   }) {
     return UserProfileCompanion(
@@ -414,6 +445,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
       themePreference: themePreference ?? this.themePreference,
       easyDayScale: easyDayScale ?? this.easyDayScale,
       easyDaysPerMonth: easyDaysPerMonth ?? this.easyDaysPerMonth,
+      onboardingDoneAt: onboardingDoneAt ?? this.onboardingDoneAt,
       rowid: rowid ?? this.rowid,
     );
   }
@@ -463,6 +495,9 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
     if (easyDaysPerMonth.present) {
       map['easy_days_per_month'] = Variable<int>(easyDaysPerMonth.value);
     }
+    if (onboardingDoneAt.present) {
+      map['onboarding_done_at'] = Variable<int>(onboardingDoneAt.value);
+    }
     if (rowid.present) {
       map['rowid'] = Variable<int>(rowid.value);
     }
@@ -484,6 +519,7 @@ class UserProfileCompanion extends UpdateCompanion<UserProfileRow> {
           ..write('themePreference: $themePreference, ')
           ..write('easyDayScale: $easyDayScale, ')
           ..write('easyDaysPerMonth: $easyDaysPerMonth, ')
+          ..write('onboardingDoneAt: $onboardingDoneAt, ')
           ..write('rowid: $rowid')
           ..write(')'))
         .toString();
@@ -11051,6 +11087,7 @@ typedef $$UserProfileTableCreateCompanionBuilder =
       Value<ThemePreference> themePreference,
       Value<double> easyDayScale,
       Value<int> easyDaysPerMonth,
+      Value<int?> onboardingDoneAt,
       Value<int> rowid,
     });
 typedef $$UserProfileTableUpdateCompanionBuilder =
@@ -11067,6 +11104,7 @@ typedef $$UserProfileTableUpdateCompanionBuilder =
       Value<ThemePreference> themePreference,
       Value<double> easyDayScale,
       Value<int> easyDaysPerMonth,
+      Value<int?> onboardingDoneAt,
       Value<int> rowid,
     });
 
@@ -11140,6 +11178,11 @@ class $$UserProfileTableFilterComposer
     column: $table.easyDaysPerMonth,
     builder: (column) => ColumnFilters(column),
   );
+
+  ColumnFilters<int> get onboardingDoneAt => $composableBuilder(
+    column: $table.onboardingDoneAt,
+    builder: (column) => ColumnFilters(column),
+  );
 }
 
 class $$UserProfileTableOrderingComposer
@@ -11210,6 +11253,11 @@ class $$UserProfileTableOrderingComposer
     column: $table.easyDaysPerMonth,
     builder: (column) => ColumnOrderings(column),
   );
+
+  ColumnOrderings<int> get onboardingDoneAt => $composableBuilder(
+    column: $table.onboardingDoneAt,
+    builder: (column) => ColumnOrderings(column),
+  );
 }
 
 class $$UserProfileTableAnnotationComposer
@@ -11268,6 +11316,11 @@ class $$UserProfileTableAnnotationComposer
     column: $table.easyDaysPerMonth,
     builder: (column) => column,
   );
+
+  GeneratedColumn<int> get onboardingDoneAt => $composableBuilder(
+    column: $table.onboardingDoneAt,
+    builder: (column) => column,
+  );
 }
 
 class $$UserProfileTableTableManager
@@ -11313,6 +11366,7 @@ class $$UserProfileTableTableManager
                 Value<ThemePreference> themePreference = const Value.absent(),
                 Value<double> easyDayScale = const Value.absent(),
                 Value<int> easyDaysPerMonth = const Value.absent(),
+                Value<int?> onboardingDoneAt = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => UserProfileCompanion(
                 id: id,
@@ -11327,6 +11381,7 @@ class $$UserProfileTableTableManager
                 themePreference: themePreference,
                 easyDayScale: easyDayScale,
                 easyDaysPerMonth: easyDaysPerMonth,
+                onboardingDoneAt: onboardingDoneAt,
                 rowid: rowid,
               ),
           createCompanionCallback:
@@ -11343,6 +11398,7 @@ class $$UserProfileTableTableManager
                 Value<ThemePreference> themePreference = const Value.absent(),
                 Value<double> easyDayScale = const Value.absent(),
                 Value<int> easyDaysPerMonth = const Value.absent(),
+                Value<int?> onboardingDoneAt = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => UserProfileCompanion.insert(
                 id: id,
@@ -11357,6 +11413,7 @@ class $$UserProfileTableTableManager
                 themePreference: themePreference,
                 easyDayScale: easyDayScale,
                 easyDaysPerMonth: easyDaysPerMonth,
+                onboardingDoneAt: onboardingDoneAt,
                 rowid: rowid,
               ),
           withReferenceMapper: (p0) => p0

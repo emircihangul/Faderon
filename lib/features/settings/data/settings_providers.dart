@@ -6,6 +6,7 @@ import '../../../core/db/app_database.dart';
 import '../../../core/db/database_provider.dart';
 import '../../../core/db/enums.dart';
 import '../../../core/utils/units.dart';
+import 'settings_models.dart';
 import 'settings_repository.dart';
 
 part 'settings_providers.g.dart';
@@ -18,6 +19,11 @@ SettingsRepository settingsRepository(Ref ref) =>
 @Riverpod(keepAlive: true)
 Stream<UserProfileRow> profile(Ref ref) =>
     ref.watch(settingsRepositoryProvider).watchProfile();
+
+/// Bugün geçerli su / uyku / hedef kilo hedefleri (Profil ve hedefler).
+@riverpod
+Stream<DailyGoals> dailyGoals(Ref ref) =>
+    ref.watch(settingsRepositoryProvider).watchDailyGoals();
 
 /// Seçili dil. null → telefonun dili.
 @riverpod

@@ -89,13 +89,9 @@ class WorkoutScreen extends ConsumerWidget {
             ),
             error: (e, _) => Text('$e'),
             data: (list) => list.isEmpty
-                ? Padding(
-                    padding: const EdgeInsets.symmetric(vertical: KonsolSpacing.xl),
-                    child: Text(
-                      l10n.noWorkoutsYet,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(color: k.inkMuted),
-                    ),
+                ? KonsolEmptyState(
+                    color: k.workout,
+                    message: l10n.noWorkoutsYet,
                   )
                 : Column(
                     children: [

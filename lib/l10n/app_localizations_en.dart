@@ -821,4 +821,171 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get factNote => 'General information, not medical advice.';
+
+  @override
+  String get emptyNoSignal => 'No signal';
+
+  @override
+  String get exerciseSearchHint =>
+      'Try another word, or add your own exercise with the button below.';
+
+  @override
+  String get nutritionFrequentEmptyTitle => 'No pads yet';
+
+  @override
+  String get nutritionNoResultsHint =>
+      'Try a different spelling, or create your own food below.';
+
+  @override
+  String get settingsProfileGoals => 'Profile & goals';
+
+  @override
+  String settingsHello(String name) {
+    return 'Hi, $name';
+  }
+
+  @override
+  String get unitsMetricKey => 'kg · cm';
+
+  @override
+  String get unitsImperialKey => 'lb · in';
+
+  @override
+  String get edit => 'Edit';
+
+  @override
+  String get settingsAbout => 'About';
+
+  @override
+  String settingsVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String get settingsAboutBody =>
+      'Workouts, nutrition, water, habits and body measurements on one console. Everything stays on your phone; no account, no internet needed.';
+
+  @override
+  String get settingsDataSource =>
+      'Food values: USDA FoodData Central (SR Legacy, CC0 public domain). Dishes are calculated from recipes.';
+
+  @override
+  String get settingsFonts =>
+      'Typefaces: Geist and Geist Mono (SIL Open Font License 1.1).';
+
+  @override
+  String get settingsDisclaimer => 'This app does not give medical advice.';
+
+  @override
+  String get settingsLicenses => 'Licenses';
+
+  @override
+  String get profileSection => 'Profile';
+
+  @override
+  String get profileName => 'Your name';
+
+  @override
+  String get profileOptional => 'Optional';
+
+  @override
+  String get profileBirthYear => 'Birth year';
+
+  @override
+  String get profileHeight => 'Height';
+
+  @override
+  String get profileCurrentWeight => 'Current weight';
+
+  @override
+  String get profileCurrentWeightHint => 'Saved as your first weigh-in';
+
+  @override
+  String get profileInvalid =>
+      'Some values look off. Check height, weight and birth year.';
+
+  @override
+  String get goalsDaily => 'Daily goals';
+
+  @override
+  String get goalTargetWeight => 'Target weight';
+
+  @override
+  String get goalTargetWeightHint => 'Leave empty for no target';
+
+  @override
+  String get goalsCalories => 'Calories & macros';
+
+  @override
+  String get goalsCaloriesNote =>
+      'Calorie and macro goals live under GOALS on the Nutrition tab.';
+
+  @override
+  String get goalsOpenNutrition => 'Open Nutrition';
+
+  @override
+  String get goalsFromToday =>
+      'New goals apply from today. Past days keep their old goals.';
+
+  @override
+  String get easyDayInfo => 'Streak protected';
+
+  @override
+  String get easyDayScaleLabel => 'On an easy day, goals drop to';
+
+  @override
+  String get easyDayPerMonthLabel => 'Easy days per month';
+
+  @override
+  String easyDaysPerMonthValue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count per month',
+      one: '1 per month',
+      zero: 'None',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String welcomeStep(int step, int total) {
+    return 'Step $step/$total';
+  }
+
+  @override
+  String get welcomeSkip => 'Skip';
+
+  @override
+  String get welcomeBack => 'Back';
+
+  @override
+  String get welcomeNext => 'Next';
+
+  @override
+  String get welcomeStart => 'Let\'s go';
+
+  @override
+  String get welcomeTitle => 'Mix your health.';
+
+  @override
+  String get welcomeBody =>
+      'Five channels on one console: workouts, nutrition, water, habits and body. Push the faders up a little every day. Everything stays on your phone.';
+
+  @override
+  String get welcomeReady => 'Ready';
+
+  @override
+  String get welcomeProfileTitle => 'About you';
+
+  @override
+  String get welcomeProfileBody =>
+      'All optional. You can change these later in Settings.';
+
+  @override
+  String get welcomeGoalsTitle => 'Your daily goals';
+
+  @override
+  String get welcomeGoalsBody =>
+      'The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab.';
 }

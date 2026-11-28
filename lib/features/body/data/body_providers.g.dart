@@ -180,17 +180,20 @@ final class BodyHistoryFamily extends $Family
   String toString() => r'bodyHistoryProvider';
 }
 
-/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemiş ya da kaldırılmışsa
+/// null.
 
 @ProviderFor(targetWeightKg)
 final targetWeightKgProvider = TargetWeightKgProvider._();
 
-/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemiş ya da kaldırılmışsa
+/// null.
 
 final class TargetWeightKgProvider
     extends $FunctionalProvider<AsyncValue<double?>, double?, Stream<double?>>
     with $FutureModifier<double?>, $StreamProvider<double?> {
-  /// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+  /// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemiş ya da kaldırılmışsa
+  /// null.
   TargetWeightKgProvider._()
     : super(
         from: null,
@@ -216,4 +219,4 @@ final class TargetWeightKgProvider
   }
 }
 
-String _$targetWeightKgHash() => r'87c33551c2073e868aaa68f91ff28330f6bd9816';
+String _$targetWeightKgHash() => r'bd96bce19ef08a58f147e5c801d2fb5f5f744f56';
