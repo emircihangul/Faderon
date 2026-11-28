@@ -310,7 +310,7 @@ class _ChannelBootState extends State<_ChannelBoot>
       (KonsolChannel.workout, l10n.tabWorkout, k.workout),
       (KonsolChannel.nutrition, l10n.tabNutrition, k.nutrition),
       (KonsolChannel.water, l10n.water, k.water),
-      (KonsolChannel.habits, l10n.tabHabits, k.habits),
+      (KonsolChannel.habits, l10n.channelHabitsShort, k.habits),
       (KonsolChannel.body, l10n.tabBody, k.body),
     ];
     final lcd = KonsolText.lcd.copyWith(color: k.lcdForeground);

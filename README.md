@@ -4,14 +4,20 @@
 
 > 🇹🇷 Türkçe özet aşağıda: [Türkçe](#türkçe)
 
-<!-- Screenshots: add images to docs/screenshots/ and uncomment.
 <p>
-  <img src="docs/screenshots/today.png" width="200" alt="Today">
-  <img src="docs/screenshots/workout.png" width="200" alt="Workout session">
-  <img src="docs/screenshots/nutrition.png" width="200" alt="Nutrition">
-  <img src="docs/screenshots/habits.png" width="200" alt="Water and habits">
+  <img src="docs/screenshots/today.png" width="200" alt="Today: channel strips and Master balance meter">
+  <img src="docs/screenshots/workout.png" width="200" alt="Workout session with the weight knob">
+  <img src="docs/screenshots/nutrition.png" width="200" alt="Nutrition: calories and macro faders">
+  <img src="docs/screenshots/habits.png" width="200" alt="Water, habits and sleep">
 </p>
--->
+<p>
+  <img src="docs/screenshots/sleep.png" width="200" alt="Sleep log with the 24-hour dial">
+  <img src="docs/screenshots/body.png" width="200" alt="Body measurements">
+  <img src="docs/screenshots/welcome.png" width="200" alt="First-run setup">
+  <img src="docs/screenshots/today-tr-dark.png" width="200" alt="Today in Turkish, dark theme">
+</p>
+
+*Light and dark themes, English and Turkish. More in [`docs/screenshots/`](docs/screenshots/).*
 
 ## Features
 
@@ -119,7 +125,7 @@ After changing a list, bump its seed version so existing installs pick up the up
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved.
+Copyright © 2026 Emir Cihan Gül. **All rights reserved.** The source is public for viewing only; copying, modifying, redistributing or using it requires written permission. See [LICENSE](LICENSE). Fonts and USDA data keep their own licenses (listed above).
 
 ---
 
@@ -135,3 +141,5 @@ No license has been chosen yet. Until one is added, all rights are reserved.
 - **Ortak:** Türkçe + İngilizce, kg/lb, açık/koyu tema, profil ve hedefler, ilk açılış ekranı
 
 Teknoloji: Flutter, Drift (SQLite), Riverpod 3, go_router, gen_l10n. Kurulum ve komutlar için yukarıdaki *Getting started* bölümüne bak.
+
+**Lisans:** Tüm hakları saklıdır. Kod sadece incelemek için açık; kopyalamak, değiştirmek, dağıtmak ya da kullanmak için yazılı izin gerekir. Ayrıntı: [LICENSE](LICENSE).

@@ -258,6 +258,13 @@ void main() {
       expect(PortionSheet.stepCount(0.5, false), 0.25);
       expect(PortionSheet.stepCount(0.25, true), 0.5);
       expect(PortionSheet.stepCount(0.25, false), 0.25);
+      // Adetli birimler (yumurta) tam sayı adımla, en az 1.
+      expect(PortionSheet.stepCount(1, true, whole: true), 2);
+      expect(PortionSheet.stepCount(2, false, whole: true), 1);
+      expect(PortionSheet.stepCount(1, false, whole: true), 1);
+      expect(PortionSheet.stepCount(1.5, true, whole: true), 2);
+      expect(PortionSheet.isWhole('piece_m'), isTrue);
+      expect(PortionSheet.isWhole('ladle'), isFalse);
     });
   });
 }

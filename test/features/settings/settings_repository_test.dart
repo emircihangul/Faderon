@@ -193,6 +193,24 @@ void main() {
             throwsFormatException);
       }
     });
+
+    test('hatalı alan işaretlenir, düzelince temizlenir', () {
+      final cases = {
+        ProfileField.birthYear: ProfileDraft(birthYear: '1850'),
+        ProfileField.height: ProfileDraft(height: 'abc'),
+        ProfileField.currentWeight: ProfileDraft(currentWeight: '500'),
+        ProfileField.targetWeight: ProfileDraft(targetWeight: '10'),
+      };
+      cases.forEach((field, d) {
+        expect(() => d.parse(UnitSystem.metric, now: at),
+            throwsA(isA<ProfileFieldError>()
+                .having((e) => e.field, 'field', field)));
+        expect(d.invalid.value, field);
+      });
+      final d = cases[ProfileField.height]!..height = '180';
+      d.parse(UnitSystem.metric, now: at);
+      expect(d.invalid.value, isNull);
+    });
   });
 
   test('dayKey ile bugün aynı', () => expect(dayKey(now), today));

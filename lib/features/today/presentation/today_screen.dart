@@ -151,7 +151,7 @@ class _TodayScreenState extends ConsumerState<TodayScreen> {
       ),
       TodayChannel(
         channel: KonsolChannel.habits,
-        name: l10n.habits,
+        name: l10n.channelHabitsShort,
         progress: habitsDone / habitsTotal,
         value: '$habitsDone/$habitsTotal',
         route: Routes.habits,

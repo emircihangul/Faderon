@@ -95,14 +95,20 @@
   "staleWorkoutBody": "{start} tarihinde başlayan antrenman hâlâ açık. Son setin saatiyle ({end}) bitirelim mi?",
   "@staleWorkoutBody": {
     "placeholders": {
-      "start": {"type": "String"},
-      "end": {"type": "String"}
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
     }
   },
   "staleWorkoutEmptyBody": "{start} tarihinde başlayan antrenman hâlâ açık ve hiç set yok. Silelim mi?",
   "@staleWorkoutEmptyBody": {
     "placeholders": {
-      "start": {"type": "String"}
+      "start": {
+        "type": "String"
+      }
     }
   },
   "staleWorkoutFinish": "Son setle bitir",
@@ -306,5 +312,7 @@
   "welcomeProfileTitle": "Seni tanıyalım",
   "welcomeProfileBody": "Hepsi isteğe bağlı. Sonra Ayarlar'dan değiştirebilirsin.",
   "welcomeGoalsTitle": "Günlük hedeflerin",
-  "welcomeGoalsBody": "Bugün sekmesindeki kanallar bu hedeflere göre dolar. Kaloriyi sonra Beslenme sekmesinde ayarlarsın."
+  "welcomeGoalsBody": "Bugün sekmesindeki kanallar bu hedeflere göre dolar. Kaloriyi sonra Beslenme sekmesinde ayarlarsın.",
+  "channelHabitsShort": "Rutin",
+  "fieldRange": "{min}–{max} arası"
 }

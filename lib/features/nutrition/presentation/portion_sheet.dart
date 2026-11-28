@@ -43,8 +43,18 @@ class PortionSheet extends ConsumerStatefulWidget {
   static const gramStep = 10.0;
   static const ozStep = 0.5;
 
+  /// Tane tane sayılan birimler (yumurta, diş sarımsak...): adım 1, en az 1.
+  static const wholeUnits = {'piece', 'piece_s', 'piece_m', 'piece_l', 'clove'};
+
+  static bool isWhole(String unitKey) => wholeUnits.contains(unitKey);
+
   /// Adedi bir adım değiştirir: 0,25 ↔ 0,5 ↔ 1 ↔ 1,5 ...
-  static double stepCount(double c, bool up) {
+  /// [whole] birimlerde 1 ↔ 2 ↔ 3 (araya düşmüş bir değer en yakın tama oturur).
+  static double stepCount(double c, bool up, {bool whole = false}) {
+    if (whole) {
+      final base = up ? c.floorToDouble() : c.ceilToDouble();
+      return (base + (up ? 1 : -1)).clamp(1.0, maxCount);
+    }
     if (up) return c < countStep ? countStep : (c + countStep).clamp(minCount, maxCount);
     return c <= countStep ? minCount : (c - countStep).clamp(minCount, maxCount);
   }
@@ -188,9 +198,10 @@ class _PortionSheetState extends ConsumerState<PortionSheet> {
       amount = Row(
         children: [
           nudge('−', l10n.nutritionLess,
-              _count > PortionSheet.minCount
-                  ? () => setState(
-                      () => _count = PortionSheet.stepCount(_count, false))
+              _count > (PortionSheet.isWhole(p.unitKey) ? 1 : PortionSheet.minCount)
+                  ? () => setState(() => _count = PortionSheet.stepCount(
+                      _count, false,
+                      whole: PortionSheet.isWhole(p.unitKey)))
                   : null),
           Expanded(
             child: Text(
@@ -201,8 +212,9 @@ class _PortionSheetState extends ConsumerState<PortionSheet> {
           ),
           nudge('+', l10n.nutritionMore,
               _count < PortionSheet.maxCount
-                  ? () => setState(
-                      () => _count = PortionSheet.stepCount(_count, true))
+                  ? () => setState(() => _count = PortionSheet.stepCount(
+                      _count, true,
+                      whole: PortionSheet.isWhole(p.unitKey)))
                   : null),
         ],
       );

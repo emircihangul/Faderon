@@ -70,10 +70,15 @@ String entryPortionText(MealEntryItem e, UnitSystem units, String locale) =>
     );
 
 /// "P 12 · K 30 · Y 5"
-String macroLine(AppLocalizations l10n, Macros m, String locale) =>
-    '${l10n.nutritionProteinShort} ${formatGrams(m.protein, locale)} · '
-    '${l10n.nutritionCarbsShort} ${formatGrams(m.carbs, locale)} · '
-    '${l10n.nutritionFatShort} ${formatGrams(m.fat, locale)}';
+/// Harf ile değeri bölünmez boşlukla bağlar ("Y 12 g" satır sonunda ikiye
+/// ayrılmasın); satır gerekirse sadece " · " ayıraçlarında kırılır.
+String macroLine(AppLocalizations l10n, Macros m, String locale) {
+  String part(String letter, double g) =>
+      '$letter ${formatGrams(g, locale)}'.replaceAll(' ', '\u00A0');
+  return '${part(l10n.nutritionProteinShort, m.protein)} · '
+      '${part(l10n.nutritionCarbsShort, m.carbs)} · '
+      '${part(l10n.nutritionFatShort, m.fat)}';
+}
 
 /// Arama listesindeki alt satır: varsayılan porsiyon ya da 100 g.
 String foodSubtitle(AppLocalizations l10n, FoodItem f, UnitSystem units,
