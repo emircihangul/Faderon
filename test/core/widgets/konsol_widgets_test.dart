@@ -2,9 +2,9 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/app/theme.dart';
-import 'package:gym_app/core/widgets/konsol/konsol_gallery_screen.dart';
-import 'package:gym_app/core/widgets/konsol/konsol_widgets.dart';
+import 'package:faderon/app/theme.dart';
+import 'package:faderon/core/widgets/konsol/konsol_gallery_screen.dart';
+import 'package:faderon/core/widgets/konsol/konsol_widgets.dart';
 
 Widget _wrap(Widget child, {ThemeData? theme, bool reduced = false}) =>
     MaterialApp(

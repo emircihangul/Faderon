@@ -1,11 +1,11 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/utils/units.dart';
-import 'package:gym_app/features/workout/data/session_models.dart';
-import 'package:gym_app/features/workout/data/workout_repository.dart';
-import 'package:gym_app/features/workout/presentation/workout_format.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/utils/units.dart';
+import 'package:faderon/features/workout/data/session_models.dart';
+import 'package:faderon/features/workout/data/workout_repository.dart';
+import 'package:faderon/features/workout/presentation/workout_format.dart';
 
 void main() {
   late AppDatabase db;

@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// Temporary app name until the final name is chosen
   ///
   /// In en, this message translates to:
-  /// **'Gym App'**
+  /// **'Faderon'**
   String get appTitle;
 
   /// No description provided for @tabToday.

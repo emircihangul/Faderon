@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/features/habits/presentation/add_habit_sheet.dart';
-import 'package:gym_app/features/habits/presentation/habit_format.dart';
-import 'package:gym_app/features/habits/presentation/sleep_dial.dart';
-import 'package:gym_app/features/habits/presentation/sleep_screen.dart';
+import 'package:faderon/features/habits/presentation/add_habit_sheet.dart';
+import 'package:faderon/features/habits/presentation/habit_format.dart';
+import 'package:faderon/features/habits/presentation/sleep_dial.dart';
+import 'package:faderon/features/habits/presentation/sleep_screen.dart';
 
 void main() {
   test('uyku süresi gece yarısını geçer', () {

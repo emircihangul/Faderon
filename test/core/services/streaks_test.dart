@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/services/goal_progress.dart';
-import 'package:gym_app/core/services/streaks.dart';
-import 'package:gym_app/core/utils/dates.dart';
+import 'package:faderon/core/services/goal_progress.dart';
+import 'package:faderon/core/services/streaks.dart';
+import 'package:faderon/core/utils/dates.dart';
 
 void main() {
   const today = '2026-11-23';

@@ -1,12 +1,12 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/utils/dates.dart';
-import 'package:gym_app/core/utils/units.dart';
-import 'package:gym_app/features/settings/data/settings_models.dart';
-import 'package:gym_app/features/settings/data/settings_repository.dart';
-import 'package:gym_app/features/settings/presentation/profile_form.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/utils/dates.dart';
+import 'package:faderon/core/utils/units.dart';
+import 'package:faderon/features/settings/data/settings_models.dart';
+import 'package:faderon/features/settings/data/settings_repository.dart';
+import 'package:faderon/features/settings/presentation/profile_form.dart';
 
 void main() {
   const today = '2026-11-28';

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/features/workout/data/workout_models.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/features/workout/data/workout_models.dart';
 
 ExerciseItem _ex(String name, MuscleGroup m, {String? aliases}) => ExerciseItem(
       id: name,

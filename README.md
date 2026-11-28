@@ -1,4 +1,6 @@
-# Gym App *(working title)*
+<img src="docs/brand/faderon-icon.png" width="88" alt="Faderon icon">
+
+# Faderon
 
 **Mix your health.** An offline-first healthy-living app for Android and iOS, built with Flutter. Workouts, nutrition, water, habits and body measurements sit on one "mixing console": every module is a channel, every goal is a fader.
 
