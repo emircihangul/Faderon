@@ -2,9 +2,9 @@ import 'dart:io';
 
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/seed/food_seed.dart';
-import 'package:gym_app/features/nutrition/data/nutrition_repository.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/seed/food_seed.dart';
+import 'package:faderon/features/nutrition/data/nutrition_repository.dart';
 
 import 'nutrition_test_seed.dart';
 

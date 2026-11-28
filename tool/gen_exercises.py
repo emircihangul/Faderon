@@ -1,6 +1,7 @@
 # Hazir egzersiz listesini uretir: python tool/gen_exercises.py assets/seed/exercises.json
 # ID = uuid5(isim alani, key) -> key degismedikce ID sabit kalir. Listeyi degistirince "version"u artir.
 import json, uuid, sys
+# Eski proje adı bilerek duruyor: hazır içerik id'leri bu ad alanından üretilir, değişirse id'ler kayar.
 NS = uuid.uuid5(uuid.NAMESPACE_URL, "gym_app/seed/exercises")
 SEED_VERSION = 2  # v1: 120 hareket, v2: genişletilmiş liste
 W, R, D, DD = "weightReps", "reps", "duration", "distanceDuration"

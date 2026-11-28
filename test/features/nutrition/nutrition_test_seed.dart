@@ -1,5 +1,5 @@
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/db/seed/food_seed.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/db/seed/food_seed.dart';
 
 /// Testlerde kullanılan küçük hazır besin listesi.
 const lentilSoupId = '00000000-0000-5000-8000-0000000000a1';

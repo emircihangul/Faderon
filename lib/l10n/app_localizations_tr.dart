@@ -10,7 +10,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'Gym App';
+  String get appTitle => 'Faderon';
 
   @override
   String get tabToday => 'Bugün';

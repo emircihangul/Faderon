@@ -1,4 +1,4 @@
-package com.emircihangul.gym_app
+package com.emircihangul.faderon
 
 import io.flutter.embedding.android.FlutterActivity
 

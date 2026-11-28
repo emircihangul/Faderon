@@ -3,17 +3,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:gym_app/app/router.dart';
-import 'package:gym_app/app/theme.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/database_provider.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/widgets/konsol/konsol_widgets.dart';
-import 'package:gym_app/features/onboarding/presentation/welcome_screen.dart';
-import 'package:gym_app/features/settings/data/settings_repository.dart';
-import 'package:gym_app/features/settings/presentation/profile_goals_screen.dart';
-import 'package:gym_app/features/settings/presentation/settings_screen.dart';
-import 'package:gym_app/l10n/app_localizations.dart';
+import 'package:faderon/app/router.dart';
+import 'package:faderon/app/theme.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/database_provider.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/widgets/konsol/konsol_widgets.dart';
+import 'package:faderon/features/onboarding/presentation/welcome_screen.dart';
+import 'package:faderon/features/settings/data/settings_repository.dart';
+import 'package:faderon/features/settings/presentation/profile_goals_screen.dart';
+import 'package:faderon/features/settings/presentation/settings_screen.dart';
+import 'package:faderon/l10n/app_localizations.dart';
 
 /// Veritabanı işleri gerçek zamanda çalışsın diye kısa gerçek beklemeler.
 Future<void> _settle(WidgetTester tester) async {

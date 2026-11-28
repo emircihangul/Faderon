@@ -2,17 +2,17 @@ import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/app/theme.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/database_provider.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/db/seed/food_seed.dart';
-import 'package:gym_app/core/utils/dates.dart';
-import 'package:gym_app/core/widgets/konsol/konsol_widgets.dart';
-import 'package:gym_app/features/nutrition/data/nutrition_repository.dart';
-import 'package:gym_app/features/nutrition/presentation/add_food_screen.dart';
-import 'package:gym_app/features/nutrition/presentation/nutrition_screen.dart';
-import 'package:gym_app/l10n/app_localizations.dart';
+import 'package:faderon/app/theme.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/database_provider.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/db/seed/food_seed.dart';
+import 'package:faderon/core/utils/dates.dart';
+import 'package:faderon/core/widgets/konsol/konsol_widgets.dart';
+import 'package:faderon/features/nutrition/data/nutrition_repository.dart';
+import 'package:faderon/features/nutrition/presentation/add_food_screen.dart';
+import 'package:faderon/features/nutrition/presentation/nutrition_screen.dart';
+import 'package:faderon/l10n/app_localizations.dart';
 
 import 'nutrition_test_seed.dart';
 

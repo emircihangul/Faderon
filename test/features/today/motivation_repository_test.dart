@@ -3,12 +3,12 @@ import 'dart:io';
 import 'package:drift/drift.dart' show Value;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/db/tables/common.dart';
-import 'package:gym_app/core/services/motivation_picker.dart';
-import 'package:gym_app/core/utils/dates.dart';
-import 'package:gym_app/features/today/data/motivation_repository.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/db/tables/common.dart';
+import 'package:faderon/core/services/motivation_picker.dart';
+import 'package:faderon/core/utils/dates.dart';
+import 'package:faderon/features/today/data/motivation_repository.dart';
 
 /// Test için içerik doğrudan dosyalardan.
 Future<MotivationContent> fileMotivationLoader(String lang) async {

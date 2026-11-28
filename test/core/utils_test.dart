@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/utils/dates.dart';
-import 'package:gym_app/core/utils/units.dart';
+import 'package:faderon/core/utils/dates.dart';
+import 'package:faderon/core/utils/units.dart';
 
 void main() {
   group('dates', () {

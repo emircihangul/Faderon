@@ -2,13 +2,13 @@ import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/app/theme.dart';
-import 'package:gym_app/core/db/app_database.dart';
-import 'package:gym_app/core/db/database_provider.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/features/workout/data/workout_repository.dart';
-import 'package:gym_app/features/workout/presentation/workout_session_screen.dart';
-import 'package:gym_app/l10n/app_localizations.dart';
+import 'package:faderon/app/theme.dart';
+import 'package:faderon/core/db/app_database.dart';
+import 'package:faderon/core/db/database_provider.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/features/workout/data/workout_repository.dart';
+import 'package:faderon/features/workout/presentation/workout_session_screen.dart';
+import 'package:faderon/l10n/app_localizations.dart';
 
 /// Veritabanı işleri gerçek zamanda çalışsın diye kısa gerçek beklemeler.
 Future<void> _settle(WidgetTester tester) async {

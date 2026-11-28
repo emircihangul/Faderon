@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/seed/exercise_seed.dart';
+import 'package:faderon/core/db/seed/exercise_seed.dart';
 
 /// assets/seed/exercises.json'un bozulmadığını kontrol eder.
 void main() {

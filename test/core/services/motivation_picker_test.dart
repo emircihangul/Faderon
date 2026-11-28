@@ -1,10 +1,10 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gym_app/core/db/enums.dart';
-import 'package:gym_app/core/services/motivation_picker.dart';
-import 'package:gym_app/core/services/motivation_stats.dart';
-import 'package:gym_app/core/utils/dates.dart';
+import 'package:faderon/core/db/enums.dart';
+import 'package:faderon/core/services/motivation_picker.dart';
+import 'package:faderon/core/services/motivation_stats.dart';
+import 'package:faderon/core/utils/dates.dart';
 
 MotivationContent _content(String lang) {
   String f(String name) =>

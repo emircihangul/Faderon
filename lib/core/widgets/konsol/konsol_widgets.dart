@@ -1,5 +1,5 @@
 // Konsol bileşenleri — tek import:
-//   import 'package:gym_app/core/widgets/konsol/konsol_widgets.dart';
+//   import 'package:faderon/core/widgets/konsol/konsol_widgets.dart';
 // Tasarım kuralları: claude/tasarim-dili.md
 
 export '../../../app/konsol_tokens.dart';
