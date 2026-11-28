@@ -1873,6 +1873,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab.'**
   String get welcomeGoalsBody;
+
+  /// Short CH4 label on mixer strips (Today tab, welcome LCD); must fit about 9 characters.
+  ///
+  /// In en, this message translates to:
+  /// **'Habits'**
+  String get channelHabitsShort;
+
+  /// Shown under an invalid profile field with the allowed range.
+  ///
+  /// In en, this message translates to:
+  /// **'Between {min} and {max}'**
+  String fieldRange(String min, String max);
 }
 
 class _AppLocalizationsDelegate

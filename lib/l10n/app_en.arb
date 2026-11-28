@@ -126,14 +126,20 @@
   "staleWorkoutBody": "The workout you started on {start} is still open. Finish it at your last set ({end})?",
   "@staleWorkoutBody": {
     "placeholders": {
-      "start": {"type": "String"},
-      "end": {"type": "String"}
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
     }
   },
   "staleWorkoutEmptyBody": "The workout you started on {start} is still open and has no sets. Delete it?",
   "@staleWorkoutEmptyBody": {
     "placeholders": {
-      "start": {"type": "String"}
+      "start": {
+        "type": "String"
+      }
     }
   },
   "staleWorkoutFinish": "Finish at last set",
@@ -525,5 +531,21 @@
   "welcomeProfileTitle": "About you",
   "welcomeProfileBody": "All optional. You can change these later in Settings.",
   "welcomeGoalsTitle": "Your daily goals",
-  "welcomeGoalsBody": "The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab."
+  "welcomeGoalsBody": "The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab.",
+  "channelHabitsShort": "Habits",
+  "@channelHabitsShort": {
+    "description": "Short CH4 label on mixer strips (Today tab, welcome LCD); must fit about 9 characters."
+  },
+  "fieldRange": "Between {min} and {max}",
+  "@fieldRange": {
+    "description": "Shown under an invalid profile field with the allowed range.",
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  }
 }

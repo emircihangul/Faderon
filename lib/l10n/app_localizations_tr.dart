@@ -988,4 +988,12 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get welcomeGoalsBody =>
       'Bugün sekmesindeki kanallar bu hedeflere göre dolar. Kaloriyi sonra Beslenme sekmesinde ayarlarsın.';
+
+  @override
+  String get channelHabitsShort => 'Rutin';
+
+  @override
+  String fieldRange(String min, String max) {
+    return '$min–$max arası';
+  }
 }

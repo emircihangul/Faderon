@@ -1,0 +1,17 @@
+Copyright (c) 2026 Emir Cihan Gül. All rights reserved.
+
+This repository is published for viewing only (for example, as a portfolio).
+No license is granted. Without prior written permission from the author, you
+may not copy, modify, merge, publish, distribute, sublicense, sell, or use
+this software, its source code, designs or content (including the motivation
+texts and the generated food list), in whole or in part.
+
+Viewing the source and forking it on GitHub are allowed only to the extent
+required by GitHub's Terms of Service; this grants no further rights.
+
+Third-party components keep their own licenses:
+- Geist and Geist Mono fonts: SIL Open Font License 1.1 (assets/fonts/OFL.txt)
+- USDA FoodData Central SR Legacy data: public domain (CC0 1.0)
+- Flutter and Dart packages: their respective licenses (see pubspec.yaml)
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

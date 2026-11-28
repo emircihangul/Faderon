@@ -20,6 +20,40 @@ import '../../habits/presentation/habit_format.dart';
 import '../data/settings_models.dart';
 import '../data/settings_providers.dart';
 
+/// Formda hatalı olabilecek alanlar.
+enum ProfileField { name, birthYear, height, currentWeight, targetWeight }
+
+/// Hangi alanın hatalı olduğunu da taşıyan [FormatException].
+class ProfileFieldError extends FormatException {
+  const ProfileFieldError(this.field, String source)
+      : super('invalid', source);
+
+  final ProfileField field;
+}
+
+/// Hatalı alanın altında gösterilen geçerli aralık ("1900–2016 arası").
+String profileFieldRange(AppLocalizations l10n, ProfileField field,
+    UnitSystem units, String locale, {DateTime? now}) {
+  switch (field) {
+    case ProfileField.birthYear:
+      return l10n.fieldRange('${ProfileLimits.minBirthYear}',
+          '${ProfileLimits.maxBirthYear(now ?? DateTime.now())}');
+    case ProfileField.height:
+      final metric = units == UnitSystem.metric;
+      int f(double cm) => (metric ? cm : cmToInch(cm)).round();
+      return l10n.fieldRange('${f(ProfileLimits.minHeightCm)}',
+          '${f(ProfileLimits.maxHeightCm)} ${metric ? 'cm' : 'in'}');
+    case ProfileField.currentWeight:
+    case ProfileField.targetWeight:
+      final metric = units == UnitSystem.metric;
+      int f(double kg) => (metric ? kg : kgToLb(kg)).round();
+      return l10n.fieldRange('${f(ProfileLimits.minWeightKg)}',
+          '${f(ProfileLimits.maxWeightKg)} ${metric ? 'kg' : 'lb'}');
+    case ProfileField.name:
+      return l10n.fieldRange('1', '${ProfileLimits.nameMaxLength}');
+  }
+}
+
 /// Doğrulanmış, metrik değerler.
 class ParsedProfile {
   const ParsedProfile({
@@ -111,31 +145,45 @@ class ProfileDraft {
   double easyDayScale;
   int easyDaysPerMonth;
 
-  /// Doğrular ve metriğe çevirir. Hatalı değerde [FormatException].
-  ParsedProfile parse(UnitSystem units, {DateTime? now}) {
-    final today = now ?? DateTime.now();
+  /// Son [parse]'ta hatalı bulunan alan (yoksa null). Form alanları bunu
+  /// dinleyip kendini kırmızı işaretler; alan düzenlenince temizlenir.
+  final invalid = ValueNotifier<ProfileField?>(null);
 
-    double? number(String text) {
+  /// Doğrular ve metriğe çevirir. Hatalı değerde [ProfileFieldError]
+  /// (bir [FormatException]) fırlatır ve [invalid]'i ayarlar.
+  ParsedProfile parse(UnitSystem units, {DateTime? now}) {
+    try {
+      final p = _parse(units, now ?? DateTime.now());
+      invalid.value = null;
+      return p;
+    } on ProfileFieldError catch (e) {
+      invalid.value = e.field;
+      rethrow;
+    }
+  }
+
+  ParsedProfile _parse(UnitSystem units, DateTime today) {
+    double? number(String text, ProfileField field) {
       final t = text.trim();
       if (t.isEmpty) return null;
       final v = double.tryParse(t.replaceAll(',', '.'));
-      if (v == null || !v.isFinite) throw FormatException('number', text);
+      if (v == null || !v.isFinite) throw ProfileFieldError(field, text);
       return v;
     }
 
-    double? weightKg(String text) {
-      final v = number(text);
+    double? weightKg(String text, ProfileField field) {
+      final v = number(text, field);
       if (v == null) return null;
       final kg = double.parse(weightToKg(v, units).toStringAsFixed(2));
       if (kg < ProfileLimits.minWeightKg || kg > ProfileLimits.maxWeightKg) {
-        throw FormatException('weight', text);
+        throw ProfileFieldError(field, text);
       }
       return kg;
     }
 
     final nameText = name.trim();
     if (nameText.length > ProfileLimits.nameMaxLength) {
-      throw FormatException('name', name);
+      throw ProfileFieldError(ProfileField.name, name);
     }
 
     int? year;
@@ -144,11 +192,11 @@ class ProfileDraft {
       if (year == null ||
           year < ProfileLimits.minBirthYear ||
           year > ProfileLimits.maxBirthYear(today)) {
-        throw FormatException('birthYear', birthYear);
+        throw ProfileFieldError(ProfileField.birthYear, birthYear);
       }
     }
 
-    final h = number(height);
+    final h = number(height, ProfileField.height);
     double? heightCm;
     if (_loadedHeight != null && height.trim() == _loadedHeight!.$1) {
       heightCm = _loadedHeight!.$2;
@@ -156,7 +204,7 @@ class ProfileDraft {
       heightCm = double.parse(lengthToCm(h, units).toStringAsFixed(1));
       if (heightCm < ProfileLimits.minHeightCm ||
           heightCm > ProfileLimits.maxHeightCm) {
-        throw FormatException('height', height);
+        throw ProfileFieldError(ProfileField.height, height);
       }
     }
 
@@ -164,11 +212,11 @@ class ProfileDraft {
       displayName: nameText.isEmpty ? null : nameText,
       birthYear: year,
       heightCm: heightCm,
-      currentWeightKg: weightKg(currentWeight),
+      currentWeightKg: weightKg(currentWeight, ProfileField.currentWeight),
       targetWeightKg:
           _loadedTarget != null && targetWeight.trim() == _loadedTarget!.$1
               ? _loadedTarget!.$2
-              : weightKg(targetWeight),
+              : weightKg(targetWeight, ProfileField.targetWeight),
       waterMl: waterMl.clamp(ProfileLimits.minWaterMl, ProfileLimits.maxWaterMl),
       sleepMinutes: sleepMinutes.clamp(
           ProfileLimits.minSleepMinutes, ProfileLimits.maxSleepMinutes),
@@ -245,10 +293,23 @@ class _ProfileFieldsState extends State<ProfileFields> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder(
+        valueListenable: widget.draft.invalid,
+        builder: (context, invalid, _) => _build(context, invalid),
+      );
+
+  Widget _build(BuildContext context, ProfileField? invalid) {
     final l10n = AppLocalizations.of(context);
+    final code = Localizations.localeOf(context).languageCode;
     final metric = widget.units == UnitSystem.metric;
     final d = widget.draft;
+    String? error(ProfileField f) => invalid == f
+        ? profileFieldRange(l10n, f, widget.units, code)
+        : null;
+    void edited(ProfileField f) {
+      if (d.invalid.value == f) d.invalid.value = null;
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -260,9 +321,13 @@ class _ProfileFieldsState extends State<ProfileFields> {
           decoration: InputDecoration(
             labelText: l10n.profileName,
             helperText: l10n.profileOptional,
+            errorText: error(ProfileField.name),
             counterText: '',
           ),
-          onChanged: (v) => d.name = v,
+          onChanged: (v) {
+            d.name = v;
+            edited(ProfileField.name);
+          },
         ),
         const SizedBox(height: KonsolSpacing.s),
         Row(
@@ -277,9 +342,14 @@ class _ProfileFieldsState extends State<ProfileFields> {
                 maxLength: 4,
                 decoration: InputDecoration(
                   labelText: l10n.profileBirthYear,
+                  errorText: error(ProfileField.birthYear),
+                  errorMaxLines: 2,
                   counterText: '',
                 ),
-                onChanged: (v) => d.birthYear = v,
+                onChanged: (v) {
+                  d.birthYear = v;
+                  edited(ProfileField.birthYear);
+                },
               ),
             ),
             const SizedBox(width: KonsolSpacing.s),
@@ -292,8 +362,13 @@ class _ProfileFieldsState extends State<ProfileFields> {
                 decoration: InputDecoration(
                   labelText: l10n.profileHeight,
                   suffixText: metric ? 'cm' : 'in',
+                  errorText: error(ProfileField.height),
+                  errorMaxLines: 2,
                 ),
-                onChanged: (v) => d.height = v,
+                onChanged: (v) {
+                  d.height = v;
+                  edited(ProfileField.height);
+                },
               ),
             ),
           ],
@@ -309,8 +384,12 @@ class _ProfileFieldsState extends State<ProfileFields> {
               labelText: l10n.profileCurrentWeight,
               helperText: l10n.profileCurrentWeightHint,
               suffixText: metric ? 'kg' : 'lb',
+              errorText: error(ProfileField.currentWeight),
             ),
-            onChanged: (v) => d.currentWeight = v,
+            onChanged: (v) {
+              d.currentWeight = v;
+              edited(ProfileField.currentWeight);
+            },
           ),
         ],
       ],
@@ -350,6 +429,45 @@ class _GoalFieldsState extends State<GoalFields> {
         .clamp(ProfileLimits.minWaterMl, ProfileLimits.maxWaterMl);
     HapticFeedback.selectionClick();
     widget.onChanged();
+  }
+
+  Widget _targetField(
+      AppLocalizations l10n, String code, bool metric, bool hasError) {
+    final d = widget.draft;
+    return TextField(
+      key: const Key('goal-target-weight'),
+      controller: _target,
+      keyboardType: _decimalKeyboard,
+      inputFormatters: _decimal,
+      decoration: InputDecoration(
+        labelText:
+            '${KonsolChannel.body.code} · ${l10n.goalTargetWeight}',
+        helperText: l10n.goalTargetWeightHint,
+        suffixText: metric ? 'kg' : 'lb',
+        errorText: hasError
+            ? profileFieldRange(
+                l10n, ProfileField.targetWeight, widget.units, code)
+            : null,
+        suffixIcon: _target.text.isEmpty
+            ? null
+            : IconButton(
+                icon: const Icon(Icons.close),
+                tooltip: l10n.remove,
+                onPressed: () {
+                  _target.clear();
+                  d.targetWeight = '';
+                  if (hasError) d.invalid.value = null;
+                  setState(() {});
+                  widget.onChanged();
+                },
+              ),
+      ),
+      onChanged: (v) {
+        d.targetWeight = v;
+        if (hasError) d.invalid.value = null;
+        setState(() {});
+      },
+    );
   }
 
   void _sleep(int delta) {
@@ -403,33 +521,10 @@ class _GoalFieldsState extends State<GoalFields> {
               : null,
         ),
         const KonsolDivider(),
-        TextField(
-          key: const Key('goal-target-weight'),
-          controller: _target,
-          keyboardType: _decimalKeyboard,
-          inputFormatters: _decimal,
-          decoration: InputDecoration(
-            labelText:
-                '${KonsolChannel.body.code} · ${l10n.goalTargetWeight}',
-            helperText: l10n.goalTargetWeightHint,
-            suffixText: metric ? 'kg' : 'lb',
-            suffixIcon: _target.text.isEmpty
-                ? null
-                : IconButton(
-                    icon: const Icon(Icons.close),
-                    tooltip: l10n.remove,
-                    onPressed: () {
-                      _target.clear();
-                      d.targetWeight = '';
-                      setState(() {});
-                      widget.onChanged();
-                    },
-                  ),
-          ),
-          onChanged: (v) {
-            d.targetWeight = v;
-            setState(() {});
-          },
+        ValueListenableBuilder(
+          valueListenable: d.invalid,
+          builder: (context, invalid, _) => _targetField(
+              l10n, code, metric, invalid == ProfileField.targetWeight),
         ),
       ],
     );

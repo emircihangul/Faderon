@@ -1013,4 +1013,12 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get welcomeGoalsBody =>
       'The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab.';
+
+  @override
+  String get channelHabitsShort => 'Habits';
+
+  @override
+  String fieldRange(String min, String max) {
+    return 'Between $min and $max';
+  }
 }

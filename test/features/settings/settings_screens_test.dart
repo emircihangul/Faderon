@@ -152,6 +152,11 @@ void main() {
     await _settle(tester);
 
     expect(find.textContaining('hatalı görünüyor'), findsOneWidget);
+    // Hatalı alanın altında geçerli aralık yazar (alan yukarıda kaldı).
+    await tester.scrollUntilVisible(
+        find.byKey(const Key('profile-height')), -200, scrollable: _list);
+    await tester.pump();
+    expect(find.text('100–250 cm arası'), findsOneWidget);
     final p = await tester.runAsync(() => repo.watchProfile().first);
     expect(p!.heightCm, isNull);
     await _close(tester, db);
