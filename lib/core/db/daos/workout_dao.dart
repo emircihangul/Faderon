@@ -276,10 +276,12 @@ class WorkoutDao extends DatabaseAccessor<AppDatabase> with _$WorkoutDaoMixin {
     ));
   }
 
-  Future<void> finishWorkout(String id) {
+  /// [endedAt] verilmezse şimdi (unutulan antrenmanı son setin saatiyle
+  /// kapatmak için verilir).
+  Future<void> finishWorkout(String id, {int? endedAt}) {
     final now = nowMs();
     return (update(_db.workouts)..where((w) => w.id.equals(id))).write(
-      WorkoutsCompanion(endedAt: Value(now), updatedAt: Value(now)),
+      WorkoutsCompanion(endedAt: Value(endedAt ?? now), updatedAt: Value(now)),
     );
   }
 

@@ -122,6 +122,22 @@
   },
   "deleteWorkout": "Delete workout",
   "deleteWorkoutQuestion": "Delete this workout?",
+  "staleWorkoutTitle": "Forgot to finish your workout?",
+  "staleWorkoutBody": "The workout you started on {start} is still open. Finish it at your last set ({end})?",
+  "@staleWorkoutBody": {
+    "placeholders": {
+      "start": {"type": "String"},
+      "end": {"type": "String"}
+    }
+  },
+  "staleWorkoutEmptyBody": "The workout you started on {start} is still open and has no sets. Delete it?",
+  "@staleWorkoutEmptyBody": {
+    "placeholders": {
+      "start": {"type": "String"}
+    }
+  },
+  "staleWorkoutFinish": "Finish at last set",
+  "staleWorkoutKeep": "Still going",
   "volume": "Volume",
   "unitSec": "s",
   "unitMin": "min",
@@ -136,7 +152,7 @@
   "bodyMetricShoulder": "Shoulders",
   "bodySelectMetric": "Measurement",
   "bodyLastChange": "Last · change",
-  "bodyLastEntries": "Last {count} entries",
+  "bodyLastEntries": "{count, plural, =1{Last entry} other{Last {count} entries}}",
   "@bodyLastEntries": {
     "placeholders": {
       "count": {
@@ -445,8 +461,8 @@
       }
     }
   },
-  "unitsMetricKey": "kg · cm",
-  "unitsImperialKey": "lb · in",
+  "unitsMetricKey": "KG · CM",
+  "unitsImperialKey": "LB · IN",
   "edit": "Edit",
   "settingsAbout": "About",
   "settingsVersion": "Version {version}",

@@ -29,14 +29,18 @@ String bodyUnitLabel(BodyMetric m, UnitSystem u) {
   };
 }
 
-/// Metrik değer → ekrandaki birim.
+/// Metrik değer → ekrandaki birim. Imperial'de düğmenin çentiğine oturtulur
+/// (75,3 kg → 166,007 lb → 166,0), yoksa kartlar "166,01" gösterip düğmeyle
+/// çelişir.
 double bodyToDisplay(BodyMetric m, double metricValue, UnitSystem u) {
   if (u == UnitSystem.metric) return metricValue;
-  return switch (m.unit) {
+  final v = switch (m.unit) {
     BodyUnit.kg => kgToLb(metricValue),
     BodyUnit.cm => cmToInch(metricValue),
     BodyUnit.percent => metricValue,
   };
+  final step = bodyStep(m, u);
+  return double.parse(((v / step).round() * step).toStringAsFixed(2));
 }
 
 /// Ekrandaki değer → metrik (saklanacak değer, 2 basamağa yuvarlanır).

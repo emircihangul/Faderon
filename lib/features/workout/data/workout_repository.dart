@@ -156,6 +156,39 @@ class WorkoutRepository {
 
   Future<void> finishWorkout(String workoutId) => _dao.finishWorkout(workoutId);
 
+  /// Son hareketinden (son set, set yoksa başlangıç) bu kadar süre geçmiş
+  /// açık antrenman "unutulmuş" sayılır.
+  static const staleAfter = Duration(hours: 6);
+
+  /// Unutulmuş açık antrenman varsa onu döner (uygulama açılınca sorulur).
+  Future<StaleWorkout?> staleWorkout({DateTime? now}) async {
+    final w = await _dao.activeWorkout();
+    if (w == null) return null;
+    final exercises = await _dao.workoutExercisesOf([w.id]);
+    final sets = await _dao.setsOf([for (final e in exercises) e.id]);
+    int? lastSet;
+    for (final s in sets) {
+      final t = s.completedAt!;
+      if (lastSet == null || t > lastSet) lastSet = t;
+    }
+    final lastActivity = lastSet ?? w.startedAt;
+    final nowMs = (now ?? DateTime.now()).toUtc().millisecondsSinceEpoch;
+    if (nowMs - lastActivity < staleAfter.inMilliseconds) return null;
+    return StaleWorkout(
+      id: w.id,
+      startedAt: _time(w.startedAt),
+      lastSetAt: lastSet == null ? null : _time(lastSet),
+      setCount: sets.length,
+    );
+  }
+
+  /// Unutulan antrenmanı kapatır: set varsa son setin saatiyle bitirir
+  /// (süre gerçekçi kalsın), hiç set yoksa siler.
+  Future<void> closeStaleWorkout(StaleWorkout w) => w.lastSetAt == null
+      ? _dao.softDeleteWorkout(w.id)
+      : _dao.finishWorkout(w.id,
+          endedAt: w.lastSetAt!.toUtc().millisecondsSinceEpoch);
+
   /// Devam eden antrenmanı (ör. hiç set yoksa) ya da geçmişteki bir
   /// antrenmanı siler.
   Future<void> deleteWorkout(String workoutId) =>

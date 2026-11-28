@@ -259,6 +259,8 @@ void main() {
       expect(st.usedThisMonth, 1);
       expect(st.remaining, 3);
       expect((await water()).goalMl, 1250);
+      // Uyku hedefi zor günde düşmez.
+      expect((await sleep()).goalMinutes, 480);
 
       expect(await repo.toggleEasyDay(today), EasyDayToggle.disabled);
       expect((await repo.watchEasyDay(today).first).isEasy, isFalse);

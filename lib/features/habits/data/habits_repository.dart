@@ -284,12 +284,11 @@ class HabitsRepository {
     }
     final goals = await _dao.goalHistory(GoalType.sleepMinutes);
     final easy = await _dao.easyDaysBetween(from, today);
-    final scale = await _dao.easyDayScale();
 
-    double goal(String day) => scaledTarget(
-        goalValueOn(goals, day) ?? defaultSleepGoalMinutes,
-        easy: easy.contains(day),
-        scale: scale);
+    // Zor günde uyku hedefi düşmez (dinlenmek o gün daha da önemli); zor gün
+    // sadece seriyi korur.
+    double goal(String day) =>
+        goalValueOn(goals, day) ?? defaultSleepGoalMinutes;
     bool ok(String day) {
       final e = byDay[day];
       return e != null && meetsTarget(e.minutes.toDouble(), goal(day));

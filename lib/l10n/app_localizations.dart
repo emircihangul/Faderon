@@ -644,6 +644,36 @@ abstract class AppLocalizations {
   /// **'Delete this workout?'**
   String get deleteWorkoutQuestion;
 
+  /// No description provided for @staleWorkoutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot to finish your workout?'**
+  String get staleWorkoutTitle;
+
+  /// No description provided for @staleWorkoutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The workout you started on {start} is still open. Finish it at your last set ({end})?'**
+  String staleWorkoutBody(String start, String end);
+
+  /// No description provided for @staleWorkoutEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The workout you started on {start} is still open and has no sets. Delete it?'**
+  String staleWorkoutEmptyBody(String start);
+
+  /// No description provided for @staleWorkoutFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish at last set'**
+  String get staleWorkoutFinish;
+
+  /// No description provided for @staleWorkoutKeep.
+  ///
+  /// In en, this message translates to:
+  /// **'Still going'**
+  String get staleWorkoutKeep;
+
   /// No description provided for @volume.
   ///
   /// In en, this message translates to:
@@ -731,7 +761,7 @@ abstract class AppLocalizations {
   /// No description provided for @bodyLastEntries.
   ///
   /// In en, this message translates to:
-  /// **'Last {count} entries'**
+  /// **'{count, plural, =1{Last entry} other{Last {count} entries}}'**
   String bodyLastEntries(int count);
 
   /// No description provided for @bodyNoEntries.
@@ -1601,13 +1631,13 @@ abstract class AppLocalizations {
   /// No description provided for @unitsMetricKey.
   ///
   /// In en, this message translates to:
-  /// **'kg · cm'**
+  /// **'KG · CM'**
   String get unitsMetricKey;
 
   /// No description provided for @unitsImperialKey.
   ///
   /// In en, this message translates to:
-  /// **'lb · in'**
+  /// **'LB · IN'**
   String get unitsImperialKey;
 
   /// No description provided for @edit.

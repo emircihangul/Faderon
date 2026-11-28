@@ -304,6 +304,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String get deleteWorkoutQuestion => 'Delete this workout?';
 
   @override
+  String get staleWorkoutTitle => 'Forgot to finish your workout?';
+
+  @override
+  String staleWorkoutBody(String start, String end) {
+    return 'The workout you started on $start is still open. Finish it at your last set ($end)?';
+  }
+
+  @override
+  String staleWorkoutEmptyBody(String start) {
+    return 'The workout you started on $start is still open and has no sets. Delete it?';
+  }
+
+  @override
+  String get staleWorkoutFinish => 'Finish at last set';
+
+  @override
+  String get staleWorkoutKeep => 'Still going';
+
+  @override
   String get volume => 'Volume';
 
   @override
@@ -347,7 +366,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String bodyLastEntries(int count) {
-    return 'Last $count entries';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Last $count entries',
+      one: 'Last entry',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -845,10 +870,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get unitsMetricKey => 'kg · cm';
+  String get unitsMetricKey => 'KG · CM';
 
   @override
-  String get unitsImperialKey => 'lb · in';
+  String get unitsImperialKey => 'LB · IN';
 
   @override
   String get edit => 'Edit';
