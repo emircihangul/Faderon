@@ -762,4 +762,63 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get nutritionMoveTo => 'Move to';
+
+  @override
+  String get todayMix => 'Today\'s mix';
+
+  @override
+  String get todayBalance => 'Balance';
+
+  @override
+  String get todayBalanceHint => 'Average of the 4 channels';
+
+  @override
+  String get todayWorkoutDone => 'Done';
+
+  @override
+  String get todayWorkoutActive => 'In progress';
+
+  @override
+  String get todayWorkoutNone => 'Not yet';
+
+  @override
+  String todayOpenChannel(String name) {
+    return 'Open $name';
+  }
+
+  @override
+  String get motivationTitle => 'Card of the day';
+
+  @override
+  String get motivationQuote => 'Thought';
+
+  @override
+  String get motivationChallenge => 'Mini challenge';
+
+  @override
+  String get motivationFact => 'Good to know';
+
+  @override
+  String get motivationData => 'From your data';
+
+  @override
+  String get motivationLookback => 'Looking back';
+
+  @override
+  String get motivationCelebration => 'Milestone';
+
+  @override
+  String get challengeComplete => 'Mark done';
+
+  @override
+  String get challengeCompleted => 'Completed';
+
+  @override
+  String get challengeEasy => 'Easy';
+
+  @override
+  String get challengeMedium => 'Medium';
+
+  @override
+  String get factNote => 'General information, not medical advice.';
 }

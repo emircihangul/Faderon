@@ -10046,6 +10046,872 @@ class MealEntriesCompanion extends UpdateCompanion<MealEntryRow> {
   }
 }
 
+class $DailyMotivationTable extends DailyMotivation
+    with TableInfo<$DailyMotivationTable, DailyMotivationRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $DailyMotivationTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _dayMeta = const VerificationMeta('day');
+  @override
+  late final GeneratedColumn<String> day = GeneratedColumn<String>(
+    'day',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  late final GeneratedColumnWithTypeConverter<MotivationCardType, String>
+  cardType = GeneratedColumn<String>(
+    'card_type',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  ).withConverter<MotivationCardType>($DailyMotivationTable.$convertercardType);
+  static const VerificationMeta _contentIdMeta = const VerificationMeta(
+    'contentId',
+  );
+  @override
+  late final GeneratedColumn<String> contentId = GeneratedColumn<String>(
+    'content_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _paramsMeta = const VerificationMeta('params');
+  @override
+  late final GeneratedColumn<String> params = GeneratedColumn<String>(
+    'params',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _challengeCompletedAtMeta =
+      const VerificationMeta('challengeCompletedAt');
+  @override
+  late final GeneratedColumn<int> challengeCompletedAt = GeneratedColumn<int>(
+    'challenge_completed_at',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _createdAtMeta = const VerificationMeta(
+    'createdAt',
+  );
+  @override
+  late final GeneratedColumn<int> createdAt = GeneratedColumn<int>(
+    'created_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    day,
+    cardType,
+    contentId,
+    params,
+    challengeCompletedAt,
+    createdAt,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'daily_motivation';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<DailyMotivationRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('day')) {
+      context.handle(
+        _dayMeta,
+        day.isAcceptableOrUnknown(data['day']!, _dayMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_dayMeta);
+    }
+    if (data.containsKey('content_id')) {
+      context.handle(
+        _contentIdMeta,
+        contentId.isAcceptableOrUnknown(data['content_id']!, _contentIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_contentIdMeta);
+    }
+    if (data.containsKey('params')) {
+      context.handle(
+        _paramsMeta,
+        params.isAcceptableOrUnknown(data['params']!, _paramsMeta),
+      );
+    }
+    if (data.containsKey('challenge_completed_at')) {
+      context.handle(
+        _challengeCompletedAtMeta,
+        challengeCompletedAt.isAcceptableOrUnknown(
+          data['challenge_completed_at']!,
+          _challengeCompletedAtMeta,
+        ),
+      );
+    }
+    if (data.containsKey('created_at')) {
+      context.handle(
+        _createdAtMeta,
+        createdAt.isAcceptableOrUnknown(data['created_at']!, _createdAtMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_createdAtMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {day};
+  @override
+  DailyMotivationRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return DailyMotivationRow(
+      day: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}day'],
+      )!,
+      cardType: $DailyMotivationTable.$convertercardType.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.string,
+          data['${effectivePrefix}card_type'],
+        )!,
+      ),
+      contentId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}content_id'],
+      )!,
+      params: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}params'],
+      ),
+      challengeCompletedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}challenge_completed_at'],
+      ),
+      createdAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}created_at'],
+      )!,
+    );
+  }
+
+  @override
+  $DailyMotivationTable createAlias(String alias) {
+    return $DailyMotivationTable(attachedDatabase, alias);
+  }
+
+  static JsonTypeConverter2<MotivationCardType, String, String>
+  $convertercardType = const EnumNameConverter<MotivationCardType>(
+    MotivationCardType.values,
+  );
+}
+
+class DailyMotivationRow extends DataClass
+    implements Insertable<DailyMotivationRow> {
+  /// 'YYYY-MM-DD'
+  final String day;
+  final MotivationCardType cardType;
+
+  /// Söz / meydan okuma / bilgi kartı id'si (q001, c001, f001) ya da
+  /// şablon id'si (t_water_streak).
+  final String contentId;
+
+  /// Şablon kartlarında yer tutucu değerleri (JSON, ham değerler; dile göre
+  /// biçimleme ekranda yapılır). Diğer kartlarda null.
+  final String? params;
+
+  /// Meydan okuma tamamlandıysa UTC epoch ms.
+  final int? challengeCompletedAt;
+  final int createdAt;
+  const DailyMotivationRow({
+    required this.day,
+    required this.cardType,
+    required this.contentId,
+    this.params,
+    this.challengeCompletedAt,
+    required this.createdAt,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['day'] = Variable<String>(day);
+    {
+      map['card_type'] = Variable<String>(
+        $DailyMotivationTable.$convertercardType.toSql(cardType),
+      );
+    }
+    map['content_id'] = Variable<String>(contentId);
+    if (!nullToAbsent || params != null) {
+      map['params'] = Variable<String>(params);
+    }
+    if (!nullToAbsent || challengeCompletedAt != null) {
+      map['challenge_completed_at'] = Variable<int>(challengeCompletedAt);
+    }
+    map['created_at'] = Variable<int>(createdAt);
+    return map;
+  }
+
+  DailyMotivationCompanion toCompanion(bool nullToAbsent) {
+    return DailyMotivationCompanion(
+      day: Value(day),
+      cardType: Value(cardType),
+      contentId: Value(contentId),
+      params: params == null && nullToAbsent
+          ? const Value.absent()
+          : Value(params),
+      challengeCompletedAt: challengeCompletedAt == null && nullToAbsent
+          ? const Value.absent()
+          : Value(challengeCompletedAt),
+      createdAt: Value(createdAt),
+    );
+  }
+
+  factory DailyMotivationRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return DailyMotivationRow(
+      day: serializer.fromJson<String>(json['day']),
+      cardType: $DailyMotivationTable.$convertercardType.fromJson(
+        serializer.fromJson<String>(json['cardType']),
+      ),
+      contentId: serializer.fromJson<String>(json['contentId']),
+      params: serializer.fromJson<String?>(json['params']),
+      challengeCompletedAt: serializer.fromJson<int?>(
+        json['challengeCompletedAt'],
+      ),
+      createdAt: serializer.fromJson<int>(json['createdAt']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'day': serializer.toJson<String>(day),
+      'cardType': serializer.toJson<String>(
+        $DailyMotivationTable.$convertercardType.toJson(cardType),
+      ),
+      'contentId': serializer.toJson<String>(contentId),
+      'params': serializer.toJson<String?>(params),
+      'challengeCompletedAt': serializer.toJson<int?>(challengeCompletedAt),
+      'createdAt': serializer.toJson<int>(createdAt),
+    };
+  }
+
+  DailyMotivationRow copyWith({
+    String? day,
+    MotivationCardType? cardType,
+    String? contentId,
+    Value<String?> params = const Value.absent(),
+    Value<int?> challengeCompletedAt = const Value.absent(),
+    int? createdAt,
+  }) => DailyMotivationRow(
+    day: day ?? this.day,
+    cardType: cardType ?? this.cardType,
+    contentId: contentId ?? this.contentId,
+    params: params.present ? params.value : this.params,
+    challengeCompletedAt: challengeCompletedAt.present
+        ? challengeCompletedAt.value
+        : this.challengeCompletedAt,
+    createdAt: createdAt ?? this.createdAt,
+  );
+  DailyMotivationRow copyWithCompanion(DailyMotivationCompanion data) {
+    return DailyMotivationRow(
+      day: data.day.present ? data.day.value : this.day,
+      cardType: data.cardType.present ? data.cardType.value : this.cardType,
+      contentId: data.contentId.present ? data.contentId.value : this.contentId,
+      params: data.params.present ? data.params.value : this.params,
+      challengeCompletedAt: data.challengeCompletedAt.present
+          ? data.challengeCompletedAt.value
+          : this.challengeCompletedAt,
+      createdAt: data.createdAt.present ? data.createdAt.value : this.createdAt,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('DailyMotivationRow(')
+          ..write('day: $day, ')
+          ..write('cardType: $cardType, ')
+          ..write('contentId: $contentId, ')
+          ..write('params: $params, ')
+          ..write('challengeCompletedAt: $challengeCompletedAt, ')
+          ..write('createdAt: $createdAt')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    day,
+    cardType,
+    contentId,
+    params,
+    challengeCompletedAt,
+    createdAt,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is DailyMotivationRow &&
+          other.day == this.day &&
+          other.cardType == this.cardType &&
+          other.contentId == this.contentId &&
+          other.params == this.params &&
+          other.challengeCompletedAt == this.challengeCompletedAt &&
+          other.createdAt == this.createdAt);
+}
+
+class DailyMotivationCompanion extends UpdateCompanion<DailyMotivationRow> {
+  final Value<String> day;
+  final Value<MotivationCardType> cardType;
+  final Value<String> contentId;
+  final Value<String?> params;
+  final Value<int?> challengeCompletedAt;
+  final Value<int> createdAt;
+  final Value<int> rowid;
+  const DailyMotivationCompanion({
+    this.day = const Value.absent(),
+    this.cardType = const Value.absent(),
+    this.contentId = const Value.absent(),
+    this.params = const Value.absent(),
+    this.challengeCompletedAt = const Value.absent(),
+    this.createdAt = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  DailyMotivationCompanion.insert({
+    required String day,
+    required MotivationCardType cardType,
+    required String contentId,
+    this.params = const Value.absent(),
+    this.challengeCompletedAt = const Value.absent(),
+    required int createdAt,
+    this.rowid = const Value.absent(),
+  }) : day = Value(day),
+       cardType = Value(cardType),
+       contentId = Value(contentId),
+       createdAt = Value(createdAt);
+  static Insertable<DailyMotivationRow> custom({
+    Expression<String>? day,
+    Expression<String>? cardType,
+    Expression<String>? contentId,
+    Expression<String>? params,
+    Expression<int>? challengeCompletedAt,
+    Expression<int>? createdAt,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (day != null) 'day': day,
+      if (cardType != null) 'card_type': cardType,
+      if (contentId != null) 'content_id': contentId,
+      if (params != null) 'params': params,
+      if (challengeCompletedAt != null)
+        'challenge_completed_at': challengeCompletedAt,
+      if (createdAt != null) 'created_at': createdAt,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  DailyMotivationCompanion copyWith({
+    Value<String>? day,
+    Value<MotivationCardType>? cardType,
+    Value<String>? contentId,
+    Value<String?>? params,
+    Value<int?>? challengeCompletedAt,
+    Value<int>? createdAt,
+    Value<int>? rowid,
+  }) {
+    return DailyMotivationCompanion(
+      day: day ?? this.day,
+      cardType: cardType ?? this.cardType,
+      contentId: contentId ?? this.contentId,
+      params: params ?? this.params,
+      challengeCompletedAt: challengeCompletedAt ?? this.challengeCompletedAt,
+      createdAt: createdAt ?? this.createdAt,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (day.present) {
+      map['day'] = Variable<String>(day.value);
+    }
+    if (cardType.present) {
+      map['card_type'] = Variable<String>(
+        $DailyMotivationTable.$convertercardType.toSql(cardType.value),
+      );
+    }
+    if (contentId.present) {
+      map['content_id'] = Variable<String>(contentId.value);
+    }
+    if (params.present) {
+      map['params'] = Variable<String>(params.value);
+    }
+    if (challengeCompletedAt.present) {
+      map['challenge_completed_at'] = Variable<int>(challengeCompletedAt.value);
+    }
+    if (createdAt.present) {
+      map['created_at'] = Variable<int>(createdAt.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('DailyMotivationCompanion(')
+          ..write('day: $day, ')
+          ..write('cardType: $cardType, ')
+          ..write('contentId: $contentId, ')
+          ..write('params: $params, ')
+          ..write('challengeCompletedAt: $challengeCompletedAt, ')
+          ..write('createdAt: $createdAt, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $MilestonesTable extends Milestones
+    with TableInfo<$MilestonesTable, MilestoneRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $MilestonesTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<String> id = GeneratedColumn<String>(
+    'id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    clientDefault: newId,
+  );
+  static const VerificationMeta _createdAtMeta = const VerificationMeta(
+    'createdAt',
+  );
+  @override
+  late final GeneratedColumn<int> createdAt = GeneratedColumn<int>(
+    'created_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    clientDefault: nowMs,
+  );
+  static const VerificationMeta _updatedAtMeta = const VerificationMeta(
+    'updatedAt',
+  );
+  @override
+  late final GeneratedColumn<int> updatedAt = GeneratedColumn<int>(
+    'updated_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    clientDefault: nowMs,
+  );
+  static const VerificationMeta _deletedAtMeta = const VerificationMeta(
+    'deletedAt',
+  );
+  @override
+  late final GeneratedColumn<int> deletedAt = GeneratedColumn<int>(
+    'deleted_at',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _milestoneKeyMeta = const VerificationMeta(
+    'milestoneKey',
+  );
+  @override
+  late final GeneratedColumn<String> milestoneKey = GeneratedColumn<String>(
+    'milestone_key',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+    defaultConstraints: GeneratedColumn.constraintIsAlways('UNIQUE'),
+  );
+  static const VerificationMeta _achievedAtMeta = const VerificationMeta(
+    'achievedAt',
+  );
+  @override
+  late final GeneratedColumn<int> achievedAt = GeneratedColumn<int>(
+    'achieved_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    createdAt,
+    updatedAt,
+    deletedAt,
+    milestoneKey,
+    achievedAt,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'milestones';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<MilestoneRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    }
+    if (data.containsKey('created_at')) {
+      context.handle(
+        _createdAtMeta,
+        createdAt.isAcceptableOrUnknown(data['created_at']!, _createdAtMeta),
+      );
+    }
+    if (data.containsKey('updated_at')) {
+      context.handle(
+        _updatedAtMeta,
+        updatedAt.isAcceptableOrUnknown(data['updated_at']!, _updatedAtMeta),
+      );
+    }
+    if (data.containsKey('deleted_at')) {
+      context.handle(
+        _deletedAtMeta,
+        deletedAt.isAcceptableOrUnknown(data['deleted_at']!, _deletedAtMeta),
+      );
+    }
+    if (data.containsKey('milestone_key')) {
+      context.handle(
+        _milestoneKeyMeta,
+        milestoneKey.isAcceptableOrUnknown(
+          data['milestone_key']!,
+          _milestoneKeyMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_milestoneKeyMeta);
+    }
+    if (data.containsKey('achieved_at')) {
+      context.handle(
+        _achievedAtMeta,
+        achievedAt.isAcceptableOrUnknown(data['achieved_at']!, _achievedAtMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_achievedAtMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  MilestoneRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return MilestoneRow(
+      id: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}id'],
+      )!,
+      createdAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}created_at'],
+      )!,
+      updatedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}updated_at'],
+      )!,
+      deletedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}deleted_at'],
+      ),
+      milestoneKey: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}milestone_key'],
+      )!,
+      achievedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}achieved_at'],
+      )!,
+    );
+  }
+
+  @override
+  $MilestonesTable createAlias(String alias) {
+    return $MilestonesTable(attachedDatabase, alias);
+  }
+}
+
+class MilestoneRow extends DataClass implements Insertable<MilestoneRow> {
+  final String id;
+  final int createdAt;
+  final int updatedAt;
+  final int? deletedAt;
+  final String milestoneKey;
+
+  /// UTC epoch ms
+  final int achievedAt;
+  const MilestoneRow({
+    required this.id,
+    required this.createdAt,
+    required this.updatedAt,
+    this.deletedAt,
+    required this.milestoneKey,
+    required this.achievedAt,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<String>(id);
+    map['created_at'] = Variable<int>(createdAt);
+    map['updated_at'] = Variable<int>(updatedAt);
+    if (!nullToAbsent || deletedAt != null) {
+      map['deleted_at'] = Variable<int>(deletedAt);
+    }
+    map['milestone_key'] = Variable<String>(milestoneKey);
+    map['achieved_at'] = Variable<int>(achievedAt);
+    return map;
+  }
+
+  MilestonesCompanion toCompanion(bool nullToAbsent) {
+    return MilestonesCompanion(
+      id: Value(id),
+      createdAt: Value(createdAt),
+      updatedAt: Value(updatedAt),
+      deletedAt: deletedAt == null && nullToAbsent
+          ? const Value.absent()
+          : Value(deletedAt),
+      milestoneKey: Value(milestoneKey),
+      achievedAt: Value(achievedAt),
+    );
+  }
+
+  factory MilestoneRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return MilestoneRow(
+      id: serializer.fromJson<String>(json['id']),
+      createdAt: serializer.fromJson<int>(json['createdAt']),
+      updatedAt: serializer.fromJson<int>(json['updatedAt']),
+      deletedAt: serializer.fromJson<int?>(json['deletedAt']),
+      milestoneKey: serializer.fromJson<String>(json['milestoneKey']),
+      achievedAt: serializer.fromJson<int>(json['achievedAt']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<String>(id),
+      'createdAt': serializer.toJson<int>(createdAt),
+      'updatedAt': serializer.toJson<int>(updatedAt),
+      'deletedAt': serializer.toJson<int?>(deletedAt),
+      'milestoneKey': serializer.toJson<String>(milestoneKey),
+      'achievedAt': serializer.toJson<int>(achievedAt),
+    };
+  }
+
+  MilestoneRow copyWith({
+    String? id,
+    int? createdAt,
+    int? updatedAt,
+    Value<int?> deletedAt = const Value.absent(),
+    String? milestoneKey,
+    int? achievedAt,
+  }) => MilestoneRow(
+    id: id ?? this.id,
+    createdAt: createdAt ?? this.createdAt,
+    updatedAt: updatedAt ?? this.updatedAt,
+    deletedAt: deletedAt.present ? deletedAt.value : this.deletedAt,
+    milestoneKey: milestoneKey ?? this.milestoneKey,
+    achievedAt: achievedAt ?? this.achievedAt,
+  );
+  MilestoneRow copyWithCompanion(MilestonesCompanion data) {
+    return MilestoneRow(
+      id: data.id.present ? data.id.value : this.id,
+      createdAt: data.createdAt.present ? data.createdAt.value : this.createdAt,
+      updatedAt: data.updatedAt.present ? data.updatedAt.value : this.updatedAt,
+      deletedAt: data.deletedAt.present ? data.deletedAt.value : this.deletedAt,
+      milestoneKey: data.milestoneKey.present
+          ? data.milestoneKey.value
+          : this.milestoneKey,
+      achievedAt: data.achievedAt.present
+          ? data.achievedAt.value
+          : this.achievedAt,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('MilestoneRow(')
+          ..write('id: $id, ')
+          ..write('createdAt: $createdAt, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('deletedAt: $deletedAt, ')
+          ..write('milestoneKey: $milestoneKey, ')
+          ..write('achievedAt: $achievedAt')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    id,
+    createdAt,
+    updatedAt,
+    deletedAt,
+    milestoneKey,
+    achievedAt,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is MilestoneRow &&
+          other.id == this.id &&
+          other.createdAt == this.createdAt &&
+          other.updatedAt == this.updatedAt &&
+          other.deletedAt == this.deletedAt &&
+          other.milestoneKey == this.milestoneKey &&
+          other.achievedAt == this.achievedAt);
+}
+
+class MilestonesCompanion extends UpdateCompanion<MilestoneRow> {
+  final Value<String> id;
+  final Value<int> createdAt;
+  final Value<int> updatedAt;
+  final Value<int?> deletedAt;
+  final Value<String> milestoneKey;
+  final Value<int> achievedAt;
+  final Value<int> rowid;
+  const MilestonesCompanion({
+    this.id = const Value.absent(),
+    this.createdAt = const Value.absent(),
+    this.updatedAt = const Value.absent(),
+    this.deletedAt = const Value.absent(),
+    this.milestoneKey = const Value.absent(),
+    this.achievedAt = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  MilestonesCompanion.insert({
+    this.id = const Value.absent(),
+    this.createdAt = const Value.absent(),
+    this.updatedAt = const Value.absent(),
+    this.deletedAt = const Value.absent(),
+    required String milestoneKey,
+    required int achievedAt,
+    this.rowid = const Value.absent(),
+  }) : milestoneKey = Value(milestoneKey),
+       achievedAt = Value(achievedAt);
+  static Insertable<MilestoneRow> custom({
+    Expression<String>? id,
+    Expression<int>? createdAt,
+    Expression<int>? updatedAt,
+    Expression<int>? deletedAt,
+    Expression<String>? milestoneKey,
+    Expression<int>? achievedAt,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (createdAt != null) 'created_at': createdAt,
+      if (updatedAt != null) 'updated_at': updatedAt,
+      if (deletedAt != null) 'deleted_at': deletedAt,
+      if (milestoneKey != null) 'milestone_key': milestoneKey,
+      if (achievedAt != null) 'achieved_at': achievedAt,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  MilestonesCompanion copyWith({
+    Value<String>? id,
+    Value<int>? createdAt,
+    Value<int>? updatedAt,
+    Value<int?>? deletedAt,
+    Value<String>? milestoneKey,
+    Value<int>? achievedAt,
+    Value<int>? rowid,
+  }) {
+    return MilestonesCompanion(
+      id: id ?? this.id,
+      createdAt: createdAt ?? this.createdAt,
+      updatedAt: updatedAt ?? this.updatedAt,
+      deletedAt: deletedAt ?? this.deletedAt,
+      milestoneKey: milestoneKey ?? this.milestoneKey,
+      achievedAt: achievedAt ?? this.achievedAt,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<String>(id.value);
+    }
+    if (createdAt.present) {
+      map['created_at'] = Variable<int>(createdAt.value);
+    }
+    if (updatedAt.present) {
+      map['updated_at'] = Variable<int>(updatedAt.value);
+    }
+    if (deletedAt.present) {
+      map['deleted_at'] = Variable<int>(deletedAt.value);
+    }
+    if (milestoneKey.present) {
+      map['milestone_key'] = Variable<String>(milestoneKey.value);
+    }
+    if (achievedAt.present) {
+      map['achieved_at'] = Variable<int>(achievedAt.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('MilestonesCompanion(')
+          ..write('id: $id, ')
+          ..write('createdAt: $createdAt, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('deletedAt: $deletedAt, ')
+          ..write('milestoneKey: $milestoneKey, ')
+          ..write('achievedAt: $achievedAt, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$AppDatabase extends GeneratedDatabase {
   _$AppDatabase(QueryExecutor e) : super(e);
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
@@ -10077,11 +10943,16 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   late final $PortionUnitTranslationsTable portionUnitTranslations =
       $PortionUnitTranslationsTable(this);
   late final $MealEntriesTable mealEntries = $MealEntriesTable(this);
+  late final $DailyMotivationTable dailyMotivation = $DailyMotivationTable(
+    this,
+  );
+  late final $MilestonesTable milestones = $MilestonesTable(this);
   late final SettingsDao settingsDao = SettingsDao(this as AppDatabase);
   late final WorkoutDao workoutDao = WorkoutDao(this as AppDatabase);
   late final BodyDao bodyDao = BodyDao(this as AppDatabase);
   late final HabitsDao habitsDao = HabitsDao(this as AppDatabase);
   late final NutritionDao nutritionDao = NutritionDao(this as AppDatabase);
+  late final MotivationDao motivationDao = MotivationDao(this as AppDatabase);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -10107,6 +10978,8 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     portionUnits,
     portionUnitTranslations,
     mealEntries,
+    dailyMotivation,
+    milestones,
   ];
   @override
   StreamQueryUpdateRules get streamUpdateRules => const StreamQueryUpdateRules([
@@ -17413,6 +18286,477 @@ typedef $$MealEntriesTableProcessedTableManager =
       MealEntryRow,
       PrefetchHooks Function({bool foodId})
     >;
+typedef $$DailyMotivationTableCreateCompanionBuilder =
+    DailyMotivationCompanion Function({
+      required String day,
+      required MotivationCardType cardType,
+      required String contentId,
+      Value<String?> params,
+      Value<int?> challengeCompletedAt,
+      required int createdAt,
+      Value<int> rowid,
+    });
+typedef $$DailyMotivationTableUpdateCompanionBuilder =
+    DailyMotivationCompanion Function({
+      Value<String> day,
+      Value<MotivationCardType> cardType,
+      Value<String> contentId,
+      Value<String?> params,
+      Value<int?> challengeCompletedAt,
+      Value<int> createdAt,
+      Value<int> rowid,
+    });
+
+class $$DailyMotivationTableFilterComposer
+    extends Composer<_$AppDatabase, $DailyMotivationTable> {
+  $$DailyMotivationTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnWithTypeConverterFilters<MotivationCardType, MotivationCardType, String>
+  get cardType => $composableBuilder(
+    column: $table.cardType,
+    builder: (column) => ColumnWithTypeConverterFilters(column),
+  );
+
+  ColumnFilters<String> get contentId => $composableBuilder(
+    column: $table.contentId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get params => $composableBuilder(
+    column: $table.params,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get challengeCompletedAt => $composableBuilder(
+    column: $table.challengeCompletedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$DailyMotivationTableOrderingComposer
+    extends Composer<_$AppDatabase, $DailyMotivationTable> {
+  $$DailyMotivationTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get cardType => $composableBuilder(
+    column: $table.cardType,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get contentId => $composableBuilder(
+    column: $table.contentId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get params => $composableBuilder(
+    column: $table.params,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get challengeCompletedAt => $composableBuilder(
+    column: $table.challengeCompletedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$DailyMotivationTableAnnotationComposer
+    extends Composer<_$AppDatabase, $DailyMotivationTable> {
+  $$DailyMotivationTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get day =>
+      $composableBuilder(column: $table.day, builder: (column) => column);
+
+  GeneratedColumnWithTypeConverter<MotivationCardType, String> get cardType =>
+      $composableBuilder(column: $table.cardType, builder: (column) => column);
+
+  GeneratedColumn<String> get contentId =>
+      $composableBuilder(column: $table.contentId, builder: (column) => column);
+
+  GeneratedColumn<String> get params =>
+      $composableBuilder(column: $table.params, builder: (column) => column);
+
+  GeneratedColumn<int> get challengeCompletedAt => $composableBuilder(
+    column: $table.challengeCompletedAt,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get createdAt =>
+      $composableBuilder(column: $table.createdAt, builder: (column) => column);
+}
+
+class $$DailyMotivationTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $DailyMotivationTable,
+          DailyMotivationRow,
+          $$DailyMotivationTableFilterComposer,
+          $$DailyMotivationTableOrderingComposer,
+          $$DailyMotivationTableAnnotationComposer,
+          $$DailyMotivationTableCreateCompanionBuilder,
+          $$DailyMotivationTableUpdateCompanionBuilder,
+          (
+            DailyMotivationRow,
+            BaseReferences<
+              _$AppDatabase,
+              $DailyMotivationTable,
+              DailyMotivationRow
+            >,
+          ),
+          DailyMotivationRow,
+          PrefetchHooks Function()
+        > {
+  $$DailyMotivationTableTableManager(
+    _$AppDatabase db,
+    $DailyMotivationTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$DailyMotivationTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$DailyMotivationTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$DailyMotivationTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> day = const Value.absent(),
+                Value<MotivationCardType> cardType = const Value.absent(),
+                Value<String> contentId = const Value.absent(),
+                Value<String?> params = const Value.absent(),
+                Value<int?> challengeCompletedAt = const Value.absent(),
+                Value<int> createdAt = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => DailyMotivationCompanion(
+                day: day,
+                cardType: cardType,
+                contentId: contentId,
+                params: params,
+                challengeCompletedAt: challengeCompletedAt,
+                createdAt: createdAt,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String day,
+                required MotivationCardType cardType,
+                required String contentId,
+                Value<String?> params = const Value.absent(),
+                Value<int?> challengeCompletedAt = const Value.absent(),
+                required int createdAt,
+                Value<int> rowid = const Value.absent(),
+              }) => DailyMotivationCompanion.insert(
+                day: day,
+                cardType: cardType,
+                contentId: contentId,
+                params: params,
+                challengeCompletedAt: challengeCompletedAt,
+                createdAt: createdAt,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$DailyMotivationTable, DailyMotivationRow>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $DailyMotivationTable,
+                    DailyMotivationRow
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$DailyMotivationTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $DailyMotivationTable,
+      DailyMotivationRow,
+      $$DailyMotivationTableFilterComposer,
+      $$DailyMotivationTableOrderingComposer,
+      $$DailyMotivationTableAnnotationComposer,
+      $$DailyMotivationTableCreateCompanionBuilder,
+      $$DailyMotivationTableUpdateCompanionBuilder,
+      (
+        DailyMotivationRow,
+        BaseReferences<
+          _$AppDatabase,
+          $DailyMotivationTable,
+          DailyMotivationRow
+        >,
+      ),
+      DailyMotivationRow,
+      PrefetchHooks Function()
+    >;
+typedef $$MilestonesTableCreateCompanionBuilder = MilestonesCompanion Function({
+  Value<String> id,
+  Value<int> createdAt,
+  Value<int> updatedAt,
+  Value<int?> deletedAt,
+  required String milestoneKey,
+  required int achievedAt,
+  Value<int> rowid,
+});
+typedef $$MilestonesTableUpdateCompanionBuilder = MilestonesCompanion Function({
+  Value<String> id,
+  Value<int> createdAt,
+  Value<int> updatedAt,
+  Value<int?> deletedAt,
+  Value<String> milestoneKey,
+  Value<int> achievedAt,
+  Value<int> rowid,
+});
+
+class $$MilestonesTableFilterComposer
+    extends Composer<_$AppDatabase, $MilestonesTable> {
+  $$MilestonesTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get deletedAt => $composableBuilder(
+    column: $table.deletedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get milestoneKey => $composableBuilder(
+    column: $table.milestoneKey,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get achievedAt => $composableBuilder(
+    column: $table.achievedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$MilestonesTableOrderingComposer
+    extends Composer<_$AppDatabase, $MilestonesTable> {
+  $$MilestonesTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get deletedAt => $composableBuilder(
+    column: $table.deletedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get milestoneKey => $composableBuilder(
+    column: $table.milestoneKey,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get achievedAt => $composableBuilder(
+    column: $table.achievedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$MilestonesTableAnnotationComposer
+    extends Composer<_$AppDatabase, $MilestonesTable> {
+  $$MilestonesTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<int> get createdAt =>
+      $composableBuilder(column: $table.createdAt, builder: (column) => column);
+
+  GeneratedColumn<int> get updatedAt =>
+      $composableBuilder(column: $table.updatedAt, builder: (column) => column);
+
+  GeneratedColumn<int> get deletedAt =>
+      $composableBuilder(column: $table.deletedAt, builder: (column) => column);
+
+  GeneratedColumn<String> get milestoneKey => $composableBuilder(
+    column: $table.milestoneKey,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get achievedAt => $composableBuilder(
+    column: $table.achievedAt,
+    builder: (column) => column,
+  );
+}
+
+class $$MilestonesTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $MilestonesTable,
+          MilestoneRow,
+          $$MilestonesTableFilterComposer,
+          $$MilestonesTableOrderingComposer,
+          $$MilestonesTableAnnotationComposer,
+          $$MilestonesTableCreateCompanionBuilder,
+          $$MilestonesTableUpdateCompanionBuilder,
+          (
+            MilestoneRow,
+            BaseReferences<_$AppDatabase, $MilestonesTable, MilestoneRow>,
+          ),
+          MilestoneRow,
+          PrefetchHooks Function()
+        > {
+  $$MilestonesTableTableManager(_$AppDatabase db, $MilestonesTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$MilestonesTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$MilestonesTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$MilestonesTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> id = const Value.absent(),
+                Value<int> createdAt = const Value.absent(),
+                Value<int> updatedAt = const Value.absent(),
+                Value<int?> deletedAt = const Value.absent(),
+                Value<String> milestoneKey = const Value.absent(),
+                Value<int> achievedAt = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => MilestonesCompanion(
+                id: id,
+                createdAt: createdAt,
+                updatedAt: updatedAt,
+                deletedAt: deletedAt,
+                milestoneKey: milestoneKey,
+                achievedAt: achievedAt,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                Value<String> id = const Value.absent(),
+                Value<int> createdAt = const Value.absent(),
+                Value<int> updatedAt = const Value.absent(),
+                Value<int?> deletedAt = const Value.absent(),
+                required String milestoneKey,
+                required int achievedAt,
+                Value<int> rowid = const Value.absent(),
+              }) => MilestonesCompanion.insert(
+                id: id,
+                createdAt: createdAt,
+                updatedAt: updatedAt,
+                deletedAt: deletedAt,
+                milestoneKey: milestoneKey,
+                achievedAt: achievedAt,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$MilestonesTable, MilestoneRow>(table),
+                  BaseReferences<_$AppDatabase, $MilestonesTable, MilestoneRow>(
+                    db,
+                    table,
+                    e,
+                  ),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$MilestonesTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $MilestonesTable,
+      MilestoneRow,
+      $$MilestonesTableFilterComposer,
+      $$MilestonesTableOrderingComposer,
+      $$MilestonesTableAnnotationComposer,
+      $$MilestonesTableCreateCompanionBuilder,
+      $$MilestonesTableUpdateCompanionBuilder,
+      (
+        MilestoneRow,
+        BaseReferences<_$AppDatabase, $MilestonesTable, MilestoneRow>,
+      ),
+      MilestoneRow,
+      PrefetchHooks Function()
+    >;
 
 class $AppDatabaseManager {
   final _$AppDatabase _db;
@@ -17460,4 +18804,8 @@ class $AppDatabaseManager {
       );
   $$MealEntriesTableTableManager get mealEntries =>
       $$MealEntriesTableTableManager(_db, _db.mealEntries);
+  $$DailyMotivationTableTableManager get dailyMotivation =>
+      $$DailyMotivationTableTableManager(_db, _db.dailyMotivation);
+  $$MilestonesTableTableManager get milestones =>
+      $$MilestonesTableTableManager(_db, _db.milestones);
 }

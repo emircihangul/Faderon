@@ -1447,6 +1447,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Move to'**
   String get nutritionMoveTo;
+
+  /// No description provided for @todayMix.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s mix'**
+  String get todayMix;
+
+  /// No description provided for @todayBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance'**
+  String get todayBalance;
+
+  /// No description provided for @todayBalanceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Average of the 4 channels'**
+  String get todayBalanceHint;
+
+  /// No description provided for @todayWorkoutDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get todayWorkoutDone;
+
+  /// No description provided for @todayWorkoutActive.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get todayWorkoutActive;
+
+  /// No description provided for @todayWorkoutNone.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get todayWorkoutNone;
+
+  /// No description provided for @todayOpenChannel.
+  ///
+  /// In en, this message translates to:
+  /// **'Open {name}'**
+  String todayOpenChannel(String name);
+
+  /// No description provided for @motivationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Card of the day'**
+  String get motivationTitle;
+
+  /// No description provided for @motivationQuote.
+  ///
+  /// In en, this message translates to:
+  /// **'Thought'**
+  String get motivationQuote;
+
+  /// No description provided for @motivationChallenge.
+  ///
+  /// In en, this message translates to:
+  /// **'Mini challenge'**
+  String get motivationChallenge;
+
+  /// No description provided for @motivationFact.
+  ///
+  /// In en, this message translates to:
+  /// **'Good to know'**
+  String get motivationFact;
+
+  /// No description provided for @motivationData.
+  ///
+  /// In en, this message translates to:
+  /// **'From your data'**
+  String get motivationData;
+
+  /// No description provided for @motivationLookback.
+  ///
+  /// In en, this message translates to:
+  /// **'Looking back'**
+  String get motivationLookback;
+
+  /// No description provided for @motivationCelebration.
+  ///
+  /// In en, this message translates to:
+  /// **'Milestone'**
+  String get motivationCelebration;
+
+  /// No description provided for @challengeComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark done'**
+  String get challengeComplete;
+
+  /// No description provided for @challengeCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get challengeCompleted;
+
+  /// No description provided for @challengeEasy.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy'**
+  String get challengeEasy;
+
+  /// No description provided for @challengeMedium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get challengeMedium;
+
+  /// No description provided for @factNote.
+  ///
+  /// In en, this message translates to:
+  /// **'General information, not medical advice.'**
+  String get factNote;
 }
 
 class _AppLocalizationsDelegate
