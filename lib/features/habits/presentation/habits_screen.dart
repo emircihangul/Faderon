@@ -159,11 +159,10 @@ class _HabitsScreenState extends ConsumerState<HabitsScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 if (habits.isEmpty)
-                  Padding(
-                    padding:
-                        const EdgeInsets.symmetric(vertical: KonsolSpacing.m),
-                    child: Text(l10n.habitsEmpty,
-                        style: TextStyle(color: k.inkMuted)),
+                  KonsolEmptyState(
+                    compact: true,
+                    color: k.habits,
+                    message: l10n.habitsEmpty,
                   ),
                 for (final h in habits)
                   _HabitRow(

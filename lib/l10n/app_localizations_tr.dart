@@ -803,4 +803,170 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get factNote => 'Genel bilgidir, tıbbi tavsiye değildir.';
+
+  @override
+  String get emptyNoSignal => 'Sinyal yok';
+
+  @override
+  String get exerciseSearchHint =>
+      'Başka bir kelime dene ya da aşağıdaki tuşla kendi egzersizini ekle.';
+
+  @override
+  String get nutritionFrequentEmptyTitle => 'Henüz pad yok';
+
+  @override
+  String get nutritionNoResultsHint =>
+      'Farklı bir yazım dene ya da aşağıdan kendi besinini oluştur.';
+
+  @override
+  String get settingsProfileGoals => 'Profil ve hedefler';
+
+  @override
+  String settingsHello(String name) {
+    return 'Merhaba, $name';
+  }
+
+  @override
+  String get unitsMetricKey => 'kg · cm';
+
+  @override
+  String get unitsImperialKey => 'lb · in';
+
+  @override
+  String get edit => 'Düzenle';
+
+  @override
+  String get settingsAbout => 'Hakkında';
+
+  @override
+  String settingsVersion(String version) {
+    return 'Sürüm $version';
+  }
+
+  @override
+  String get settingsAboutBody =>
+      'Antrenman, beslenme, su, alışkanlıklar ve vücut ölçüleri tek konsolda. Her şey telefonunda kalır; hesap ve internet gerekmez.';
+
+  @override
+  String get settingsDataSource =>
+      'Besin değerleri: USDA FoodData Central (SR Legacy, CC0 kamu malı). Yemekler tariften hesaplandı.';
+
+  @override
+  String get settingsFonts =>
+      'Yazı tipleri: Geist ve Geist Mono (SIL Open Font License 1.1).';
+
+  @override
+  String get settingsDisclaimer => 'Bu uygulama tıbbi tavsiye vermez.';
+
+  @override
+  String get settingsLicenses => 'Lisanslar';
+
+  @override
+  String get profileSection => 'Profil';
+
+  @override
+  String get profileName => 'Adın';
+
+  @override
+  String get profileOptional => 'İsteğe bağlı';
+
+  @override
+  String get profileBirthYear => 'Doğum yılı';
+
+  @override
+  String get profileHeight => 'Boy';
+
+  @override
+  String get profileCurrentWeight => 'Şimdiki kilo';
+
+  @override
+  String get profileCurrentWeightHint => 'İlk tartı kaydın olarak eklenir';
+
+  @override
+  String get profileInvalid =>
+      'Bazı değerler hatalı görünüyor. Boyu, kiloyu ve doğum yılını kontrol et.';
+
+  @override
+  String get goalsDaily => 'Günlük hedefler';
+
+  @override
+  String get goalTargetWeight => 'Hedef kilo';
+
+  @override
+  String get goalTargetWeightHint => 'Hedef yoksa boş bırak';
+
+  @override
+  String get goalsCalories => 'Kalori ve makrolar';
+
+  @override
+  String get goalsCaloriesNote =>
+      'Kalori ve makro hedefleri Beslenme sekmesindeki HEDEFLER tuşunda.';
+
+  @override
+  String get goalsOpenNutrition => 'Beslenme\'ye git';
+
+  @override
+  String get goalsFromToday =>
+      'Yeni hedefler bugünden itibaren geçerli. Geçmiş günler eski hedefleriyle kalır.';
+
+  @override
+  String get easyDayInfo => 'Seri korunur';
+
+  @override
+  String get easyDayScaleLabel => 'Zor günde hedefler şuna iner';
+
+  @override
+  String get easyDayPerMonthLabel => 'Aylık zor gün hakkı';
+
+  @override
+  String easyDaysPerMonthValue(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ayda $count',
+      zero: 'Yok',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String welcomeStep(int step, int total) {
+    return 'Adım $step/$total';
+  }
+
+  @override
+  String get welcomeSkip => 'Atla';
+
+  @override
+  String get welcomeBack => 'Geri';
+
+  @override
+  String get welcomeNext => 'İleri';
+
+  @override
+  String get welcomeStart => 'Başla';
+
+  @override
+  String get welcomeTitle => 'Sağlığını miksle.';
+
+  @override
+  String get welcomeBody =>
+      'Tek konsolda beş kanal: antrenman, beslenme, su, alışkanlıklar ve vücut. Her gün sürgüleri biraz yukarı it. Her şey telefonunda kalır.';
+
+  @override
+  String get welcomeReady => 'Hazır';
+
+  @override
+  String get welcomeProfileTitle => 'Seni tanıyalım';
+
+  @override
+  String get welcomeProfileBody =>
+      'Hepsi isteğe bağlı. Sonra Ayarlar\'dan değiştirebilirsin.';
+
+  @override
+  String get welcomeGoalsTitle => 'Günlük hedeflerin';
+
+  @override
+  String get welcomeGoalsBody =>
+      'Bugün sekmesindeki kanallar bu hedeflere göre dolar. Kaloriyi sonra Beslenme sekmesinde ayarlarsın.';
 }

@@ -341,10 +341,11 @@ class _NutritionScreenState extends ConsumerState<NutritionScreen> {
       UnitSystem units, String code, Locale locale) {
     final k = context.konsol;
     if (frequent.isEmpty) {
-      return Padding(
-        padding: const EdgeInsets.symmetric(vertical: KonsolSpacing.s),
-        child: Text(l10n.nutritionFrequentEmpty,
-            style: TextStyle(color: k.inkMuted)),
+      return KonsolEmptyState(
+        compact: true,
+        color: k.nutrition,
+        title: l10n.nutritionFrequentEmptyTitle,
+        message: l10n.nutritionFrequentEmpty,
       );
     }
     const perRow = 2;
@@ -397,10 +398,10 @@ class _NutritionScreenState extends ConsumerState<NutritionScreen> {
     if (day.entries.isEmpty) {
       return KonsolPanel(
         title: l10n.tabToday,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: KonsolSpacing.s),
-          child: Text(l10n.nutritionNoEntries,
-              style: TextStyle(color: k.inkMuted)),
+        child: KonsolEmptyState(
+          compact: true,
+          color: k.nutrition,
+          message: l10n.nutritionNoEntries,
         ),
       );
     }

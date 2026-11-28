@@ -25,6 +25,10 @@ class UserProfile extends Table with SyncColumns {
   RealColumn get easyDayScale => real().withDefault(const Constant(0.5))();
   IntColumn get easyDaysPerMonth => integer().withDefault(const Constant(4))();
 
+  /// v7: ilk açılış (karşılama) ekranı ne zaman tamamlandı / atlandı.
+  /// null → uygulama açılınca karşılama ekranı gösterilir.
+  IntColumn get onboardingDoneAt => integer().nullable()();
+
   @override
   Set<Column> get primaryKey => {id};
 }
@@ -42,6 +46,7 @@ class UserProfileRow {
   final ThemePreference themePreference;
   final double easyDayScale;
   final int easyDaysPerMonth;
+  final int? onboardingDoneAt;
 
   const UserProfileRow({
     required this.id,
@@ -56,7 +61,10 @@ class UserProfileRow {
     required this.themePreference,
     required this.easyDayScale,
     required this.easyDaysPerMonth,
+    this.onboardingDoneAt,
   });
+
+  bool get onboardingDone => onboardingDoneAt != null;
 }
 
 /// Hedefler. Hedef değişince eski satır güncellenmez, yeni satır eklenir;

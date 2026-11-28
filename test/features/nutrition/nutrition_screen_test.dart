@@ -151,7 +151,7 @@ void main() {
 
     await tester.enterText(find.byType(TextField), 'Protein bar');
     await _settle(tester);
-    expect(find.text('Besin bulunamadı'), findsOneWidget);
+    expect(find.text('BESİN BULUNAMADI'), findsOneWidget); // boş durum etiketi
     await tester.tap(find.text('KENDİ BESİNİNİ EKLE'));
     await _settle(tester);
 

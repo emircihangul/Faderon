@@ -1,0 +1,492 @@
+// Profil + hedef formu: "Profil ve hedefler" ekranı ve ilk açılış ekranı
+// aynı parçaları kullanır.
+//
+// [ProfileDraft] formdaki ham metni ve sayıları tutar; [ProfileDraft.parse]
+// her şeyi doğrulayıp metrik değerlere çevirir, [ProfileDraft.save] yazar.
+// Doğrulama yazmadan önce yapılır → yarım kayıt olmaz.
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
+
+import '../../../core/db/app_database.dart';
+import '../../../core/db/enums.dart';
+import '../../../core/utils/units.dart';
+import '../../../core/widgets/konsol/konsol_widgets.dart';
+import '../../../l10n/app_localizations.dart';
+import '../../body/data/body_providers.dart';
+import '../../habits/presentation/habit_format.dart';
+import '../data/settings_models.dart';
+import '../data/settings_providers.dart';
+
+/// Doğrulanmış, metrik değerler.
+class ParsedProfile {
+  const ParsedProfile({
+    this.displayName,
+    this.birthYear,
+    this.heightCm,
+    this.currentWeightKg,
+    this.targetWeightKg,
+    required this.waterMl,
+    required this.sleepMinutes,
+    required this.easyDayScale,
+    required this.easyDaysPerMonth,
+  });
+
+  final String? displayName;
+  final int? birthYear;
+  final double? heightCm;
+  final double? currentWeightKg;
+  final double? targetWeightKg;
+  final int waterMl;
+  final int sleepMinutes;
+  final double easyDayScale;
+  final int easyDaysPerMonth;
+}
+
+class ProfileDraft {
+  ProfileDraft({
+    this.name = '',
+    this.birthYear = '',
+    this.height = '',
+    this.currentWeight = '',
+    this.targetWeight = '',
+    this.waterMl = DailyGoals.defaultWaterMl,
+    this.sleepMinutes = DailyGoals.defaultSleepMinutes,
+    this.easyDayScale = 0.5,
+    this.easyDaysPerMonth = 4,
+  });
+
+  /// Kayıtlı değerlerden; sayılar seçili birimde ve dilde yazılır.
+  factory ProfileDraft.from(
+    UserProfileRow p,
+    DailyGoals g,
+    UnitSystem units,
+    String locale,
+  ) {
+    final f = NumberFormat('0.#', locale);
+    return ProfileDraft(
+      name: p.displayName ?? '',
+      birthYear: p.birthYear?.toString() ?? '',
+      height: p.heightCm == null
+          ? ''
+          : f.format(units == UnitSystem.metric
+              ? p.heightCm!
+              : cmToInch(p.heightCm!)),
+      targetWeight: g.targetWeightKg == null
+          ? ''
+          : f.format(units == UnitSystem.metric
+              ? g.targetWeightKg!
+              : kgToLb(g.targetWeightKg!)),
+      waterMl: g.waterMl,
+      sleepMinutes: g.sleepMinutes,
+      easyDayScale: p.easyDayScale,
+      easyDaysPerMonth: p.easyDaysPerMonth,
+    );
+  }
+
+  String name;
+  String birthYear;
+
+  /// Seçili birimde (cm / in).
+  String height;
+
+  /// Seçili birimde (kg / lb). Sadece ilk açılışta kullanılır.
+  String currentWeight;
+
+  /// Seçili birimde (kg / lb). Boş → hedef kilo yok.
+  String targetWeight;
+  int waterMl;
+  int sleepMinutes;
+  double easyDayScale;
+  int easyDaysPerMonth;
+
+  /// Doğrular ve metriğe çevirir. Hatalı değerde [FormatException].
+  ParsedProfile parse(UnitSystem units, {DateTime? now}) {
+    final today = now ?? DateTime.now();
+
+    double? number(String text) {
+      final t = text.trim();
+      if (t.isEmpty) return null;
+      final v = double.tryParse(t.replaceAll(',', '.'));
+      if (v == null || !v.isFinite) throw FormatException('number', text);
+      return v;
+    }
+
+    double? weightKg(String text) {
+      final v = number(text);
+      if (v == null) return null;
+      final kg = double.parse(weightToKg(v, units).toStringAsFixed(2));
+      if (kg < ProfileLimits.minWeightKg || kg > ProfileLimits.maxWeightKg) {
+        throw FormatException('weight', text);
+      }
+      return kg;
+    }
+
+    final nameText = name.trim();
+    if (nameText.length > ProfileLimits.nameMaxLength) {
+      throw FormatException('name', name);
+    }
+
+    int? year;
+    if (birthYear.trim().isNotEmpty) {
+      year = int.tryParse(birthYear.trim());
+      if (year == null ||
+          year < ProfileLimits.minBirthYear ||
+          year > ProfileLimits.maxBirthYear(today)) {
+        throw FormatException('birthYear', birthYear);
+      }
+    }
+
+    final h = number(height);
+    double? heightCm;
+    if (h != null) {
+      heightCm = double.parse(lengthToCm(h, units).toStringAsFixed(1));
+      if (heightCm < ProfileLimits.minHeightCm ||
+          heightCm > ProfileLimits.maxHeightCm) {
+        throw FormatException('height', height);
+      }
+    }
+
+    return ParsedProfile(
+      displayName: nameText.isEmpty ? null : nameText,
+      birthYear: year,
+      heightCm: heightCm,
+      currentWeightKg: weightKg(currentWeight),
+      targetWeightKg: weightKg(targetWeight),
+      waterMl: waterMl.clamp(ProfileLimits.minWaterMl, ProfileLimits.maxWaterMl),
+      sleepMinutes: sleepMinutes.clamp(
+          ProfileLimits.minSleepMinutes, ProfileLimits.maxSleepMinutes),
+      easyDayScale: easyDayScale,
+      easyDaysPerMonth: easyDaysPerMonth,
+    );
+  }
+
+  /// Hepsini kaydeder. [withCurrentWeight] → şimdiki kilo girildiyse vücut
+  /// ölçülerine ilk kilo kaydı olarak eklenir (ilk açılış).
+  /// Hatalı değerde hiçbir şey yazmadan [FormatException] fırlatır.
+  Future<void> save(
+    WidgetRef ref,
+    UnitSystem units, {
+    bool withCurrentWeight = false,
+  }) async {
+    final p = parse(units);
+    final repo = ref.read(settingsRepositoryProvider);
+    await repo.saveProfile(
+      displayName: p.displayName,
+      birthYear: p.birthYear,
+      heightCm: p.heightCm,
+    );
+    await repo.setDailyGoals(
+      waterMl: p.waterMl,
+      sleepMinutes: p.sleepMinutes,
+      targetWeightKg: p.targetWeightKg,
+    );
+    await repo.setEasyDaySettings(
+      scale: p.easyDayScale,
+      perMonth: p.easyDaysPerMonth,
+    );
+    if (withCurrentWeight && p.currentWeightKg != null) {
+      await ref
+          .read(bodyRepositoryProvider)
+          .addMeasurement(BodyMetric.weight, p.currentWeightKg!);
+    }
+  }
+}
+
+final _decimal = [FilteringTextInputFormatter.allow(RegExp(r'[0-9.,]'))];
+final _digits = [FilteringTextInputFormatter.digitsOnly];
+const _decimalKeyboard = TextInputType.numberWithOptions(decimal: true);
+
+/// Ad, doğum yılı, boy (+ ilk açılışta şimdiki kilo).
+class ProfileFields extends StatefulWidget {
+  const ProfileFields({
+    super.key,
+    required this.draft,
+    required this.units,
+    this.showCurrentWeight = false,
+  });
+
+  final ProfileDraft draft;
+  final UnitSystem units;
+  final bool showCurrentWeight;
+
+  @override
+  State<ProfileFields> createState() => _ProfileFieldsState();
+}
+
+class _ProfileFieldsState extends State<ProfileFields> {
+  late final _name = TextEditingController(text: widget.draft.name);
+  late final _year = TextEditingController(text: widget.draft.birthYear);
+  late final _height = TextEditingController(text: widget.draft.height);
+  late final _weight = TextEditingController(text: widget.draft.currentWeight);
+
+  @override
+  void dispose() {
+    for (final c in [_name, _year, _height, _weight]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final metric = widget.units == UnitSystem.metric;
+    final d = widget.draft;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        TextField(
+          key: const Key('profile-name'),
+          controller: _name,
+          textCapitalization: TextCapitalization.words,
+          maxLength: ProfileLimits.nameMaxLength,
+          decoration: InputDecoration(
+            labelText: l10n.profileName,
+            helperText: l10n.profileOptional,
+            counterText: '',
+          ),
+          onChanged: (v) => d.name = v,
+        ),
+        const SizedBox(height: KonsolSpacing.s),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: TextField(
+                key: const Key('profile-birth-year'),
+                controller: _year,
+                keyboardType: TextInputType.number,
+                inputFormatters: _digits,
+                maxLength: 4,
+                decoration: InputDecoration(
+                  labelText: l10n.profileBirthYear,
+                  counterText: '',
+                ),
+                onChanged: (v) => d.birthYear = v,
+              ),
+            ),
+            const SizedBox(width: KonsolSpacing.s),
+            Expanded(
+              child: TextField(
+                key: const Key('profile-height'),
+                controller: _height,
+                keyboardType: _decimalKeyboard,
+                inputFormatters: _decimal,
+                decoration: InputDecoration(
+                  labelText: l10n.profileHeight,
+                  suffixText: metric ? 'cm' : 'in',
+                ),
+                onChanged: (v) => d.height = v,
+              ),
+            ),
+          ],
+        ),
+        if (widget.showCurrentWeight) ...[
+          const SizedBox(height: KonsolSpacing.s),
+          TextField(
+            key: const Key('profile-current-weight'),
+            controller: _weight,
+            keyboardType: _decimalKeyboard,
+            inputFormatters: _decimal,
+            decoration: InputDecoration(
+              labelText: l10n.profileCurrentWeight,
+              helperText: l10n.profileCurrentWeightHint,
+              suffixText: metric ? 'kg' : 'lb',
+            ),
+            onChanged: (v) => d.currentWeight = v,
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// Su, uyku, hedef kilo.
+class GoalFields extends StatefulWidget {
+  const GoalFields({
+    super.key,
+    required this.draft,
+    required this.units,
+    required this.onChanged,
+  });
+
+  final ProfileDraft draft;
+  final UnitSystem units;
+  final VoidCallback onChanged;
+
+  @override
+  State<GoalFields> createState() => _GoalFieldsState();
+}
+
+class _GoalFieldsState extends State<GoalFields> {
+  late final _target = TextEditingController(text: widget.draft.targetWeight);
+
+  @override
+  void dispose() {
+    _target.dispose();
+    super.dispose();
+  }
+
+  void _water(int delta) {
+    final d = widget.draft;
+    d.waterMl = (d.waterMl + delta)
+        .clamp(ProfileLimits.minWaterMl, ProfileLimits.maxWaterMl);
+    HapticFeedback.selectionClick();
+    widget.onChanged();
+  }
+
+  void _sleep(int delta) {
+    final d = widget.draft;
+    d.sleepMinutes = (d.sleepMinutes + delta)
+        .clamp(ProfileLimits.minSleepMinutes, ProfileLimits.maxSleepMinutes);
+    HapticFeedback.selectionClick();
+    widget.onChanged();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final code = Localizations.localeOf(context).languageCode;
+    final k = context.konsol;
+    final d = widget.draft;
+    final metric = widget.units == UnitSystem.metric;
+    const ws = ProfileLimits.waterStepMl;
+    const ss = ProfileLimits.sleepStepMinutes;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        KonsolStepper(
+          key: const Key('goal-water'),
+          label: '${KonsolChannel.water.code} · ${l10n.water}',
+          ledColor: k.water,
+          value: '${formatMl(d.waterMl, code)} ml',
+          decreaseLabel: l10n.decreaseBy('$ws ml'),
+          increaseLabel: l10n.increaseBy('$ws ml'),
+          onDecrease: d.waterMl > ProfileLimits.minWaterMl
+              ? () => _water(-ws)
+              : null,
+          onIncrease: d.waterMl < ProfileLimits.maxWaterMl
+              ? () => _water(ws)
+              : null,
+        ),
+        const KonsolDivider(),
+        KonsolStepper(
+          key: const Key('goal-sleep'),
+          label: '${KonsolChannel.habits.code} · ${l10n.sleep}',
+          ledColor: k.habits,
+          value: formatDuration(l10n, d.sleepMinutes),
+          decreaseLabel: l10n.decreaseBy(formatDuration(l10n, ss)),
+          increaseLabel: l10n.increaseBy(formatDuration(l10n, ss)),
+          onDecrease: d.sleepMinutes > ProfileLimits.minSleepMinutes
+              ? () => _sleep(-ss)
+              : null,
+          onIncrease: d.sleepMinutes < ProfileLimits.maxSleepMinutes
+              ? () => _sleep(ss)
+              : null,
+        ),
+        const KonsolDivider(),
+        TextField(
+          key: const Key('goal-target-weight'),
+          controller: _target,
+          keyboardType: _decimalKeyboard,
+          inputFormatters: _decimal,
+          decoration: InputDecoration(
+            labelText:
+                '${KonsolChannel.body.code} · ${l10n.goalTargetWeight}',
+            helperText: l10n.goalTargetWeightHint,
+            suffixText: metric ? 'kg' : 'lb',
+            suffixIcon: _target.text.isEmpty
+                ? null
+                : IconButton(
+                    icon: const Icon(Icons.close),
+                    tooltip: l10n.remove,
+                    onPressed: () {
+                      _target.clear();
+                      d.targetWeight = '';
+                      setState(() {});
+                      widget.onChanged();
+                    },
+                  ),
+          ),
+          onChanged: (v) {
+            d.targetWeight = v;
+            setState(() {});
+          },
+        ),
+      ],
+    );
+  }
+}
+
+/// Zor gün: hedeflerin ineceği oran + aylık hak.
+class EasyDayFields extends StatelessWidget {
+  const EasyDayFields({
+    super.key,
+    required this.draft,
+    required this.onChanged,
+  });
+
+  final ProfileDraft draft;
+  final VoidCallback onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final code = Localizations.localeOf(context).languageCode;
+    final k = context.konsol;
+    final percent = NumberFormat.percentPattern(code);
+    final scale = ProfileLimits.easyDayScales.firstWhere(
+      (s) => (s - draft.easyDayScale).abs() < 1e-9,
+      orElse: () => 0.5,
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          konsolUpper(l10n.easyDayScaleLabel, Localizations.localeOf(context)),
+          style: KonsolText.label.copyWith(color: k.inkMuted),
+        ),
+        const SizedBox(height: KonsolSpacing.s),
+        KonsolSelectRow<double>(
+          key: const Key('easy-day-scale'),
+          options: [
+            for (final s in ProfileLimits.easyDayScales) (s, percent.format(s)),
+          ],
+          selected: scale,
+          ledColor: k.habits,
+          onSelected: (s) {
+            draft.easyDayScale = s;
+            onChanged();
+          },
+        ),
+        const KonsolDivider(),
+        KonsolStepper(
+          key: const Key('easy-day-per-month'),
+          label: l10n.easyDayPerMonthLabel,
+          value: l10n.easyDaysPerMonthValue(draft.easyDaysPerMonth),
+          decreaseLabel: l10n.decreaseBy('1'),
+          increaseLabel: l10n.increaseBy('1'),
+          onDecrease: draft.easyDaysPerMonth > 0
+              ? () {
+                  draft.easyDaysPerMonth--;
+                  HapticFeedback.selectionClick();
+                  onChanged();
+                }
+              : null,
+          onIncrease:
+              draft.easyDaysPerMonth < ProfileLimits.maxEasyDaysPerMonth
+                  ? () {
+                      draft.easyDaysPerMonth++;
+                      HapticFeedback.selectionClick();
+                      onChanged();
+                    }
+                  : null,
+        ),
+      ],
+    );
+  }
+}

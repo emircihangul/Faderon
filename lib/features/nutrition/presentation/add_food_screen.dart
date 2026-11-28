@@ -145,9 +145,11 @@ class _AddFoodScreenState extends ConsumerState<AddFoodScreen> {
                         child: Column(
                           children: [
                             if (items.isEmpty) ...[
-                              Text(l10n.nutritionNoResults,
-                                  style: TextStyle(color: k.inkMuted)),
-                              const SizedBox(height: KonsolSpacing.m),
+                              KonsolEmptyState(
+                                color: k.nutrition,
+                                title: l10n.nutritionNoResults,
+                                message: l10n.nutritionNoResultsHint,
+                              ),
                             ],
                             KonsolKey(
                               label: l10n.nutritionCreateCustom,

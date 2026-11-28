@@ -234,7 +234,8 @@ class MotivationRepository {
     final target = goalValueOn(
         await _db.habitsDao.goalHistory(GoalType.targetWeightKg), day);
     final weights = await _dao.weights();
-    if (target != null && weights.length >= 2) {
+    // 0 → hedef kilo kaldırıldı.
+    if (target != null && target > 0 && weights.length >= 2) {
       final first = weights.first.value;
       final last = weights.last.value;
       final reached = first > target

@@ -431,5 +431,83 @@
   "challengeCompleted": "Completed",
   "challengeEasy": "Easy",
   "challengeMedium": "Medium",
-  "factNote": "General information, not medical advice."
+  "factNote": "General information, not medical advice.",
+  "emptyNoSignal": "No signal",
+  "exerciseSearchHint": "Try another word, or add your own exercise with the button below.",
+  "nutritionFrequentEmptyTitle": "No pads yet",
+  "nutritionNoResultsHint": "Try a different spelling, or create your own food below.",
+  "settingsProfileGoals": "Profile & goals",
+  "settingsHello": "Hi, {name}",
+  "@settingsHello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unitsMetricKey": "kg · cm",
+  "unitsImperialKey": "lb · in",
+  "edit": "Edit",
+  "settingsAbout": "About",
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsAboutBody": "Workouts, nutrition, water, habits and body measurements on one console. Everything stays on your phone; no account, no internet needed.",
+  "settingsDataSource": "Food values: USDA FoodData Central (SR Legacy, CC0 public domain). Dishes are calculated from recipes.",
+  "settingsFonts": "Typefaces: Geist and Geist Mono (SIL Open Font License 1.1).",
+  "settingsDisclaimer": "This app does not give medical advice.",
+  "settingsLicenses": "Licenses",
+  "profileSection": "Profile",
+  "profileName": "Your name",
+  "profileOptional": "Optional",
+  "profileBirthYear": "Birth year",
+  "profileHeight": "Height",
+  "profileCurrentWeight": "Current weight",
+  "profileCurrentWeightHint": "Saved as your first weigh-in",
+  "profileInvalid": "Some values look off. Check height, weight and birth year.",
+  "goalsDaily": "Daily goals",
+  "goalTargetWeight": "Target weight",
+  "goalTargetWeightHint": "Leave empty for no target",
+  "goalsCalories": "Calories & macros",
+  "goalsCaloriesNote": "Calorie and macro goals live under GOALS on the Nutrition tab.",
+  "goalsOpenNutrition": "Open Nutrition",
+  "goalsFromToday": "New goals apply from today. Past days keep their old goals.",
+  "easyDayInfo": "Streak protected",
+  "easyDayScaleLabel": "On an easy day, goals drop to",
+  "easyDayPerMonthLabel": "Easy days per month",
+  "easyDaysPerMonthValue": "{count, plural, =0{None} =1{1 per month} other{{count} per month}}",
+  "@easyDaysPerMonthValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "welcomeStep": "Step {step}/{total}",
+  "@welcomeStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "welcomeSkip": "Skip",
+  "welcomeBack": "Back",
+  "welcomeNext": "Next",
+  "welcomeStart": "Let's go",
+  "welcomeTitle": "Mix your health.",
+  "welcomeBody": "Five channels on one console: workouts, nutrition, water, habits and body. Push the faders up a little every day. Everything stays on your phone.",
+  "welcomeReady": "Ready",
+  "welcomeProfileTitle": "About you",
+  "welcomeProfileBody": "All optional. You can change these later in Settings.",
+  "welcomeGoalsTitle": "Your daily goals",
+  "welcomeGoalsBody": "The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab."
 }

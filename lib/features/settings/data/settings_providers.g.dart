@@ -101,6 +101,49 @@ final class ProfileProvider
 
 String _$profileHash() => r'04457e35243023187cb62ec7cc1bfe583c40ba0b';
 
+/// Bugün geçerli su / uyku / hedef kilo hedefleri (Profil ve hedefler).
+
+@ProviderFor(dailyGoals)
+final dailyGoalsProvider = DailyGoalsProvider._();
+
+/// Bugün geçerli su / uyku / hedef kilo hedefleri (Profil ve hedefler).
+
+final class DailyGoalsProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<DailyGoals>,
+          DailyGoals,
+          Stream<DailyGoals>
+        >
+    with $FutureModifier<DailyGoals>, $StreamProvider<DailyGoals> {
+  /// Bugün geçerli su / uyku / hedef kilo hedefleri (Profil ve hedefler).
+  DailyGoalsProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'dailyGoalsProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$dailyGoalsHash();
+
+  @$internal
+  @override
+  $StreamProviderElement<DailyGoals> $createElement($ProviderPointer pointer) =>
+      $StreamProviderElement(pointer);
+
+  @override
+  Stream<DailyGoals> create(Ref ref) {
+    return dailyGoals(ref);
+  }
+}
+
+String _$dailyGoalsHash() => r'5c3d09f38cba3364a585cb6272c010421d9472f1';
+
 /// Seçili dil. null → telefonun dili.
 
 @ProviderFor(appLocale)

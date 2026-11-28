@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/db/enums.dart';
+import '../../../core/widgets/konsol/konsol_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../data/workout_models.dart';
 import '../data/workout_providers.dart';
@@ -72,7 +73,17 @@ class _ExerciseLibraryScreenState extends ConsumerState<ExerciseLibraryScreen> {
                 final items =
                     filterExercises(all, query: _query, muscle: _muscle);
                 if (items.isEmpty) {
-                  return Center(child: Text(l10n.noExercisesFound));
+                  return Center(
+                    child: SingleChildScrollView(
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: KonsolSpacing.screen),
+                      child: KonsolEmptyState(
+                        color: context.konsol.workout,
+                        title: l10n.noExercisesFound,
+                        message: l10n.exerciseSearchHint,
+                      ),
+                    ),
+                  );
                 }
                 return ListView.builder(
                   padding: const EdgeInsets.only(bottom: 88), // FAB'ın altı

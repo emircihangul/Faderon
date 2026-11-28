@@ -75,6 +75,8 @@ flutter:
     # Günlük motivasyon içeriği (tool/gen_motivation.py üretir)
     - assets/motivation/tr/
     - assets/motivation/en/
+    # Geist yazı tipi lisansı (Ayarlar → Hakkında → Lisanslar)
+    - assets/fonts/OFL.txt
 
   # Konsol tasarım dili fontları (SIL OFL 1.1 — assets/fonts/OFL.txt)
   fonts:

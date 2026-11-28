@@ -22,7 +22,8 @@ Stream<List<BodyMetricSummary>> bodySummaries(Ref ref) =>
 Stream<List<BodyEntry>> bodyHistory(Ref ref, BodyMetric metric) =>
     ref.watch(bodyRepositoryProvider).watchHistory(metric);
 
-/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemişse null.
+/// Hedef kilo (kg), Ayarlar'daki hedeflerden. Girilmemiş ya da kaldırılmışsa
+/// null.
 @riverpod
 Stream<double?> targetWeightKg(Ref ref) => ref
         .watch(appDatabaseProvider)
@@ -31,7 +32,8 @@ Stream<double?> targetWeightKg(Ref ref) => ref
         .map((goals) {
       for (final g in goals) {
         if (g.type == GoalType.targetWeightKg && g.dayType == DayType.all) {
-          return g.value;
+          // 0 → hedef kilo kaldırıldı.
+          return g.value > 0 ? g.value : null;
         }
       }
       return null;

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -6,6 +7,7 @@ import 'app/app.dart';
 import 'core/db/database_provider.dart';
 import 'core/db/seed/exercise_seed.dart';
 import 'core/db/seed/food_seed.dart';
+import 'features/settings/data/settings_providers.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -33,6 +35,20 @@ Future<void> main() async {
   } catch (e, st) {
     debugPrint('Besin seed hatası: $e\n$st');
   }
+
+  // Profil yüklensin: router ilk açılışta karşılama ekranını göstermeli mi
+  // diye buna bakar.
+  try {
+    await container.read(profileProvider.future);
+  } catch (e, st) {
+    debugPrint('Profil okunamadı: $e\n$st');
+  }
+
+  // Gömülü yazı tipinin lisansı (Ayarlar → Hakkında → Lisanslar).
+  LicenseRegistry.addLicense(() async* {
+    final ofl = await rootBundle.loadString('assets/fonts/OFL.txt');
+    yield LicenseEntryWithLineBreaks(const ['Geist', 'Geist Mono'], ofl);
+  });
 
   runApp(UncontrolledProviderScope(container: container, child: const App()));
 }

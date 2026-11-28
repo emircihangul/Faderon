@@ -1561,6 +1561,288 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'General information, not medical advice.'**
   String get factNote;
+
+  /// No description provided for @emptyNoSignal.
+  ///
+  /// In en, this message translates to:
+  /// **'No signal'**
+  String get emptyNoSignal;
+
+  /// No description provided for @exerciseSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another word, or add your own exercise with the button below.'**
+  String get exerciseSearchHint;
+
+  /// No description provided for @nutritionFrequentEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No pads yet'**
+  String get nutritionFrequentEmptyTitle;
+
+  /// No description provided for @nutritionNoResultsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Try a different spelling, or create your own food below.'**
+  String get nutritionNoResultsHint;
+
+  /// No description provided for @settingsProfileGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile & goals'**
+  String get settingsProfileGoals;
+
+  /// No description provided for @settingsHello.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi, {name}'**
+  String settingsHello(String name);
+
+  /// No description provided for @unitsMetricKey.
+  ///
+  /// In en, this message translates to:
+  /// **'kg · cm'**
+  String get unitsMetricKey;
+
+  /// No description provided for @unitsImperialKey.
+  ///
+  /// In en, this message translates to:
+  /// **'lb · in'**
+  String get unitsImperialKey;
+
+  /// No description provided for @edit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get edit;
+
+  /// No description provided for @settingsAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get settingsAbout;
+
+  /// No description provided for @settingsVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {version}'**
+  String settingsVersion(String version);
+
+  /// No description provided for @settingsAboutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Workouts, nutrition, water, habits and body measurements on one console. Everything stays on your phone; no account, no internet needed.'**
+  String get settingsAboutBody;
+
+  /// No description provided for @settingsDataSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Food values: USDA FoodData Central (SR Legacy, CC0 public domain). Dishes are calculated from recipes.'**
+  String get settingsDataSource;
+
+  /// No description provided for @settingsFonts.
+  ///
+  /// In en, this message translates to:
+  /// **'Typefaces: Geist and Geist Mono (SIL Open Font License 1.1).'**
+  String get settingsFonts;
+
+  /// No description provided for @settingsDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'This app does not give medical advice.'**
+  String get settingsDisclaimer;
+
+  /// No description provided for @settingsLicenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Licenses'**
+  String get settingsLicenses;
+
+  /// No description provided for @profileSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get profileSection;
+
+  /// No description provided for @profileName.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name'**
+  String get profileName;
+
+  /// No description provided for @profileOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional'**
+  String get profileOptional;
+
+  /// No description provided for @profileBirthYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth year'**
+  String get profileBirthYear;
+
+  /// No description provided for @profileHeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Height'**
+  String get profileHeight;
+
+  /// No description provided for @profileCurrentWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Current weight'**
+  String get profileCurrentWeight;
+
+  /// No description provided for @profileCurrentWeightHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved as your first weigh-in'**
+  String get profileCurrentWeightHint;
+
+  /// No description provided for @profileInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Some values look off. Check height, weight and birth year.'**
+  String get profileInvalid;
+
+  /// No description provided for @goalsDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goals'**
+  String get goalsDaily;
+
+  /// No description provided for @goalTargetWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Target weight'**
+  String get goalTargetWeight;
+
+  /// No description provided for @goalTargetWeightHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave empty for no target'**
+  String get goalTargetWeightHint;
+
+  /// No description provided for @goalsCalories.
+  ///
+  /// In en, this message translates to:
+  /// **'Calories & macros'**
+  String get goalsCalories;
+
+  /// No description provided for @goalsCaloriesNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Calorie and macro goals live under GOALS on the Nutrition tab.'**
+  String get goalsCaloriesNote;
+
+  /// No description provided for @goalsOpenNutrition.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Nutrition'**
+  String get goalsOpenNutrition;
+
+  /// No description provided for @goalsFromToday.
+  ///
+  /// In en, this message translates to:
+  /// **'New goals apply from today. Past days keep their old goals.'**
+  String get goalsFromToday;
+
+  /// No description provided for @easyDayInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak protected'**
+  String get easyDayInfo;
+
+  /// No description provided for @easyDayScaleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'On an easy day, goals drop to'**
+  String get easyDayScaleLabel;
+
+  /// No description provided for @easyDayPerMonthLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy days per month'**
+  String get easyDayPerMonthLabel;
+
+  /// No description provided for @easyDaysPerMonthValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{None} =1{1 per month} other{{count} per month}}'**
+  String easyDaysPerMonthValue(int count);
+
+  /// No description provided for @welcomeStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {step}/{total}'**
+  String welcomeStep(int step, int total);
+
+  /// No description provided for @welcomeSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get welcomeSkip;
+
+  /// No description provided for @welcomeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get welcomeBack;
+
+  /// No description provided for @welcomeNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get welcomeNext;
+
+  /// No description provided for @welcomeStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s go'**
+  String get welcomeStart;
+
+  /// No description provided for @welcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mix your health.'**
+  String get welcomeTitle;
+
+  /// No description provided for @welcomeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Five channels on one console: workouts, nutrition, water, habits and body. Push the faders up a little every day. Everything stays on your phone.'**
+  String get welcomeBody;
+
+  /// No description provided for @welcomeReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready'**
+  String get welcomeReady;
+
+  /// No description provided for @welcomeProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About you'**
+  String get welcomeProfileTitle;
+
+  /// No description provided for @welcomeProfileBody.
+  ///
+  /// In en, this message translates to:
+  /// **'All optional. You can change these later in Settings.'**
+  String get welcomeProfileBody;
+
+  /// No description provided for @welcomeGoalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your daily goals'**
+  String get welcomeGoalsTitle;
+
+  /// No description provided for @welcomeGoalsBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The channels on the Today tab fill up against these goals. Set calories later on the Nutrition tab.'**
+  String get welcomeGoalsBody;
 }
 
 class _AppLocalizationsDelegate

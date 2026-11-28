@@ -73,7 +73,7 @@ class AppDatabase extends _$AppDatabase {
 
   /// Her şema değişikliğinde 1 artır ve migration'a adım ekle.
   @override
-  int get schemaVersion => 6;
+  int get schemaVersion => 7;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -117,6 +117,13 @@ class AppDatabase extends _$AppDatabase {
             // v6: günlük motivasyon kartı + kutlamalar
             await m.createTable(dailyMotivation);
             await m.createTable(milestones);
+          }
+          if (from < 7) {
+            // v7: ilk açılış ekranı. Uygulamayı zaten kullananlara bir daha
+            // gösterilmesin diye profilin oluşturulma zamanı yazılır.
+            await m.addColumn(userProfile, userProfile.onboardingDoneAt);
+            await customStatement(
+                'UPDATE user_profile SET onboarding_done_at = created_at');
           }
         },
         beforeOpen: (details) async {

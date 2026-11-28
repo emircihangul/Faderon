@@ -10,6 +10,9 @@ import '../core/db/enums.dart';
 import '../features/nutrition/data/nutrition_models.dart';
 import '../features/nutrition/presentation/add_food_screen.dart';
 import '../features/nutrition/presentation/nutrition_screen.dart';
+import '../features/onboarding/presentation/welcome_screen.dart';
+import '../features/settings/data/settings_providers.dart';
+import '../features/settings/presentation/profile_goals_screen.dart';
 import '../features/settings/presentation/settings_screen.dart';
 import '../features/today/presentation/today_screen.dart';
 import '../features/workout/presentation/exercise_library_screen.dart';
@@ -45,15 +48,27 @@ abstract final class Routes {
   static const sleep = '/habits/sleep';
   static const settings = '/settings';
 
+  /// Ayarlar → Profil ve hedefler.
+  static const profileGoals = '/settings/profile';
+
+  /// İlk açılış (karşılama) ekranı. Tam ekran, alt menü yok.
+  static const welcome = '/welcome';
+
   /// Geliştirici: Konsol bileşen galerisi (sadece debug).
   static const konsolGallery = '/dev/konsol';
 }
 
 @Riverpod(keepAlive: true)
 GoRouter router(Ref ref) {
+  // main.dart profili açılıştan önce yükler. Karşılama tamamlanmadıysa
+  // uygulama oradan başlar (sadece okunur: router yeniden kurulmasın).
+  final profile = ref.read(profileProvider).value;
+  final start = profile != null && !profile.onboardingDone
+      ? Routes.welcome
+      : Routes.today;
   return GoRouter(
     navigatorKey: _rootNavigatorKey,
-    initialLocation: Routes.today,
+    initialLocation: start,
     routes: [
       // 5 sekme; her sekme kendi gezinme geçmişini korur.
       StatefulShellRoute.indexedStack(
@@ -100,6 +115,18 @@ GoRouter router(Ref ref) {
         path: Routes.settings,
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const SettingsScreen(),
+        routes: [
+          GoRoute(
+            path: 'profile',
+            parentNavigatorKey: _rootNavigatorKey,
+            builder: (context, state) => const ProfileGoalsScreen(),
+          ),
+        ],
+      ),
+      GoRoute(
+        path: Routes.welcome,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const WelcomeScreen(),
       ),
       GoRoute(
         path: Routes.workoutSession,
